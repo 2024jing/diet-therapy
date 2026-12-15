@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 6 章 糖尿病｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 6 章 糖尿病 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 6 章 糖尿病</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">病因與分類</a><a href="#p2">診斷與目標</a><a href="#p3">治療</a><a href="#p4">併發症</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 6 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：糖尿病就是<b>胰島素不夠或沒效</b>，葡萄糖進不了細胞、留在血裡；治療靠<b>算醣類、配合藥物和運動</b>，同時防高血糖也防低血糖。</p>
+<h3 class="gh">4 段、15 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 病因與分類</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　胰島素在做什麼">卡 1 胰島素在做什麼</button><button type="button" class="go" data-go="卡 2　第 1 型 vs 第 2 型">卡 2 第 1 型 vs 第 2 型</button><button type="button" class="go" data-go="卡 3　特異型與妊娠糖尿病">卡 3 特異型與妊娠糖尿病</button></div></li><li><div class="rt"><b>② 診斷與目標</b></div><div class="rc"><button type="button" class="go" data-go="卡 4　診斷的四組數字">卡 4 診斷的四組數字</button><button type="button" class="go" data-go="卡 5　控制目標與監測">卡 5 控制目標與監測</button></div></li><li><div class="rt"><b>③ 治療</b></div><div class="rc"><button type="button" class="go" data-go="卡 6　醣類計算">卡 6 醣類計算</button><button type="button" class="go" data-go="卡 7　升糖指數與甜味劑">卡 7 升糖指數與甜味劑</button><button type="button" class="go" data-go="卡 8　口服藥與注射藥">卡 8 口服藥與注射藥</button><button type="button" class="go" data-go="卡 9　胰島素的作用時間">卡 9 胰島素的作用時間</button><button type="button" class="go" data-go="卡 10　運動">卡 10 運動</button><button type="button" class="go" data-go="卡 11　特殊族群">卡 11 特殊族群</button></div></li><li><div class="rt"><b>④ 併發症</b></div><div class="rc"><button type="button" class="go" data-go="卡 12　慢性併發症">卡 12 慢性併發症</button><button type="button" class="go" data-go="卡 13　低血糖">卡 13 低血糖</button><button type="button" class="go" data-go="卡 14　DKA vs HHS">卡 14 DKA vs HHS</button><button type="button" class="go" data-go="卡 15　清晨高血糖">卡 15 清晨高血糖</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>自體抗體、β 細胞、胰島素作用、GLUT4</th><td><button type="button" class="go" data-go="卡 1　胰島素在做什麼">卡 1</button><button type="button" class="go" data-go="卡 2　第 1 型 vs 第 2 型">卡 2</button></td></tr><tr><th>胰島素阻抗、酮酸、肥胖</th><td><button type="button" class="go" data-go="卡 2　第 1 型 vs 第 2 型">卡 2</button></td></tr><tr><th>懷孕、新生兒、OGTT 24～28 週</th><td><button type="button" class="go" data-go="卡 3　特異型與妊娠糖尿病">卡 3</button></td></tr><tr><th>IFG、IGT、HbA1c、前期、減重 5～10%</th><td><button type="button" class="go" data-go="卡 4　診斷的四組數字">卡 4</button></td></tr><tr><th>血脂目標、血壓、驗酮、240</th><td><button type="button" class="go" data-go="卡 5　控制目標與監測">卡 5</button></td></tr><tr><th>醣類計算、份數、鱈魚、半碗飯、三大營養素比例</th><td><button type="button" class="go" data-go="卡 6　醣類計算">卡 6</button></td></tr><tr><th>GI、裸麥麵包、山梨醇、阿斯巴甜</th><td><button type="button" class="go" data-go="卡 7　升糖指數與甜味劑">卡 7</button></td></tr><tr><th>metformin、SU、DPP-4、SGLT2、腎臟</th><td><button type="button" class="go" data-go="卡 8　口服藥與注射藥">卡 8</button></td></tr><tr><th>NPH、4～10 小時、胰島素種類</th><td><button type="button" class="go" data-go="卡 9　胰島素的作用時間">卡 9</button></td></tr><tr><th>運動、GLUT4、酮酸血症時運動</th><td><button type="button" class="go" data-go="卡 10　運動">卡 10</button></td></tr><tr><th>老人、HHS 補水、妊娠飲食</th><td><button type="button" class="go" data-go="卡 11　特殊族群">卡 11</button></td></tr><tr><th>腎病變、糙米、蛋白質</th><td><button type="button" class="go" data-go="卡 12　慢性併發症">卡 12</button></td></tr><tr><th>發抖、冷汗、15-15</th><td><button type="button" class="go" data-go="卡 13　低血糖">卡 13</button></td></tr><tr><th>水果味、酮酸中毒、高滲透壓</th><td><button type="button" class="go" data-go="卡 14　DKA vs HHS">卡 14</button></td></tr><tr><th>黎明現象、Somogyi、清晨高血糖</th><td><button type="button" class="go" data-go="卡 15　清晨高血糖">卡 15</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「病人清晨空腹血糖高，前一晚沒有低血糖，這是什麼？」</b><ol class="howto"><li>關鍵字「清晨高血糖」 → 卡 15</li><li>卡 15 的分法：看半夜有沒有低血糖</li><li>「沒有」低血糖 → <b>黎明現象</b>（105 年）</li></ol><b>這一章的大陷阱</b>：半碗飯是 2 份；鱈魚不算醣；metformin 單用不太低血糖；第 1 型不會 HHS；妊娠糖尿病寶寶是低血糖；Somogyi 要減胰島素不是加；有酮體不能運動。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 230">
+<g font-size="13" text-anchor="middle">
+<rect x="10" y="10" width="140" height="44" rx="10" fill="#fde68a"/><text x="80" y="30" fill="#78350f">6.1 病理、症狀</text><text x="80" y="47" fill="#78350f" font-size="11">胰島素不足或阻抗</text>
+<rect x="170" y="10" width="140" height="44" rx="10" fill="#fde68a"/><text x="240" y="30" fill="#78350f">6.2 分類</text><text x="240" y="47" fill="#78350f" font-size="11">第 1、2 型、特異、妊娠</text>
+<rect x="330" y="10" width="140" height="44" rx="10" fill="#fde68a"/><text x="400" y="30" fill="#78350f">6.3 診斷、篩檢</text><text x="400" y="47" fill="#78350f" font-size="11">FPG、OGTT、HbA1c</text>
+<rect x="10" y="90" width="140" height="44" rx="10" fill="#bfdbfe"/><text x="80" y="110" fill="#1e3a8a">6.4 控制目標</text><text x="80" y="127" fill="#1e3a8a" font-size="11">HbA1c ＜ 7%、自我監測</text>
+<rect x="170" y="80" width="300" height="64" rx="10" fill="#bbf7d0"/><text x="320" y="102" fill="#14532d" font-weight="700">6.5 治療（本章重心）</text><text x="320" y="122" fill="#14532d" font-size="12">營養治療＋藥物＋運動＋特殊族群</text><text x="320" y="138" fill="#14532d" font-size="11">醣類計算、份數分配、胰島素與醣類比</text>
+<rect x="10" y="172" width="460" height="48" rx="10" fill="#fecaca"/><text x="240" y="193" fill="#7f1d1d">6.6 併發症</text><text x="240" y="211" fill="#7f1d1d" font-size="11">慢性：大小血管、神經　｜　急性：低血糖、DKA、HHS　｜　妊娠：巨嬰、新生兒低血糖</text>
+<path d="M150 32h20M310 32h20M400 54v12H80v24M150 112h20M320 144v28" stroke="#6b7280" stroke-width="2" fill="none"/>
+</g></svg></div>
+<h2 id="p1">① 病因與分類</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　胰島素在做什麼">卡 1　胰島素在做什麼</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>胰島素像<b>倉庫管理員</b>：飯後把糖收進肌肉、脂肪倉庫，還叫肝臟先別再放糖；管理員不在，糖就堆在馬路（血液）上</td></tr><tr><th>這張回答</th><td>缺胰島素時身體發生什麼事？<b>肝臟放糖 ↑、肌肉脂肪收不到糖、脂肪和肌肉被拆</b> → 高血糖、酮體</td></tr><tr><th>唯一降血糖</th><td>胰島素（β 細胞）是<b>唯一</b>降血糖的荷爾蒙；升糖的是升糖素、腎上腺素、皮質醇、生長激素（逆調節）</td></tr><tr><th>儲存型</th><td>促進肝醣、脂肪、蛋白質<b>合成</b>；<b>抑制脂肪分解</b>和糖質新生 <span class="q">110 年</span></td></tr><tr><th>GLUT4</th><td>肌肉和脂肪收糖的門；<b>運動不靠胰島素也能開門</b> <span class="q">112 年</span></td></tr><tr><th>三多一少</th><td>血糖 ＞ <b>腎閾 180</b> → 糖尿帶走水 → 多尿、口渴；糖流失 → 多吃卻變瘦</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 270">
+<g font-size="12" text-anchor="middle">
+<rect x="170" y="8" width="140" height="40" rx="10" fill="#fecaca"/><text x="240" y="26" fill="#7f1d1d" font-weight="700">胰島素不足／阻抗</text><text x="240" y="41" fill="#7f1d1d" font-size="11">葡萄糖進不了細胞</text>
+<rect x="8" y="80" width="140" height="70" rx="10" fill="#fde68a"/><text x="78" y="100" fill="#78350f" font-weight="700">肝臟</text><text x="78" y="118" fill="#78350f">肝醣分解 ↑</text><text x="78" y="136" fill="#78350f">糖質新生 ↑</text>
+<rect x="170" y="80" width="140" height="70" rx="10" fill="#fde68a"/><text x="240" y="100" fill="#78350f" font-weight="700">肌肉</text><text x="240" y="118" fill="#78350f">GLUT4 吸收糖 ↓</text><text x="240" y="136" fill="#78350f">蛋白質分解 ↑</text>
+<rect x="332" y="80" width="140" height="70" rx="10" fill="#fde68a"/><text x="402" y="100" fill="#78350f" font-weight="700">脂肪組織</text><text x="402" y="118" fill="#78350f">脂肪分解 ↑</text><text x="402" y="136" fill="#78350f">游離脂肪酸 ↑</text>
+<rect x="60" y="180" width="200" height="40" rx="10" fill="#fca5a5"/><text x="160" y="198" fill="#7f1d1d" font-weight="700">高血糖</text><text x="160" y="213" fill="#7f1d1d" font-size="11">＞180 mg/dL 超過腎閾 → 糖尿</text>
+<rect x="290" y="180" width="180" height="40" rx="10" fill="#fca5a5"/><text x="380" y="198" fill="#7f1d1d" font-weight="700">肝臟產生酮體</text><text x="380" y="213" fill="#7f1d1d" font-size="11">嚴重 → 酮酸中毒 DKA</text>
+<rect x="20" y="236" width="440" height="28" rx="8" fill="#e5e7eb"/><text x="240" y="255" fill="#111827">糖尿帶走水分 → 多尿、口渴多喝；能量流失、組織分解 → 多吃、體重減輕</text>
+<path d="M240 48v14M78 62h324M78 62v18M240 62v18M402 62v18M78 150v30M240 150v30M402 150v30M160 220v16" stroke="#6b7280" stroke-width="2" fill="none"/>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　第 1 型 vs 第 2 型">卡 2　第 1 型 vs 第 2 型</h3></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>第 1 型＝<b>管理員被開除</b>（自體免疫，人沒了）；第 2 型＝<b>管理員還在但大家不聽他的</b>（阻抗），後來也累了</td></tr><tr><th>第 1 型</th><td><b>自體抗體</b>攻擊 β 細胞、胰島素<b>絕對</b>缺乏；兒童青少年、瘦；<b>一定要打胰島素</b>；易 <b>DKA</b> <span class="q">106、110 年</span></td></tr><tr><th>第 2 型</th><td><b>阻抗＋分泌漸減</b>，占 <b>90% 以上</b>；肥胖、中年；先飲食運動減重；老人易 <b>HHS</b></td></tr><tr><th>陷阱</th><td>第 2 型還有一點胰島素壓住脂肪分解 → <b>酮酸中毒和阻抗無關</b> <span class="q">108 年</span></td></tr><tr><th>口訣</th><td><b>一型「沒有」、二型「不聽」</b></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　特異型與妊娠糖尿病">卡 3　特異型與妊娠糖尿病</h3></div><div class="pane ptext"><table class="card"><tr><th>特異型</th><td>有明確原因：MODY 遺傳、胰臟病（胰臟炎、<b>囊性纖維化</b>）、內分泌（庫欣）、<b>類固醇</b></td></tr><tr><th>妊娠型</th><td>懷孕時第一次發現；<b>胎盤荷爾蒙</b>增加阻抗 → <b>第二、三期胰島素需求增加</b> <span class="q">109 年</span></td></tr><tr><th>篩檢</th><td><b>24～28 週</b> 75 g OGTT：<b>92／180／153</b>，任一項達到</td></tr><tr><th>寶寶</th><td>巨嬰、肩難產；出生後<b>低血糖</b>（不是高血糖） <span class="q">111 年</span></td></tr><tr><th>媽媽</th><td>產後 <b>4～12 週</b>再做 OGTT；日後易得第 2 型</td></tr></table></div></div><h2 id="p2">② 診斷與目標</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　診斷的四組數字">卡 4　診斷的四組數字</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>三把尺，每把有兩個刻度：<b>過了第一個是「前期」、過了第二個是「糖尿病」</b></td></tr><tr><th>空腹血糖</th><td><b>100</b>（IFG）／<b>126</b></td></tr><tr><th>OGTT 2 小時</th><td><b>140</b>（IGT）／<b>200</b> <span class="q">106 年</span></td></tr><tr><th>HbA1c</th><td><b>5.7%</b>／<b>6.5%</b>；反映 <b>2～3 個月</b>；貧血、洗腎、懷孕不準</td></tr><tr><th>隨機血糖</th><td>≥ <b>200</b>＋典型症狀</td></tr><tr><th>口訣</th><td><b>「一百兩六、一四兩百、五七六五」</b></td></tr><tr><th>預防</th><td>DPP：<b>減重 5～7%、每週運動 150 分鐘</b> → 降低約 58%；三高減重 5～10% <span class="q">110 年</span></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12">
+<text x="8" y="30" fill="#111827" font-weight="700">空腹血糖</text>
+<rect x="90" y="16" width="120" height="22" fill="#bbf7d0"/><rect x="210" y="16" width="120" height="22" fill="#fde68a"/><rect x="330" y="16" width="140" height="22" fill="#fca5a5"/>
+<text x="210" y="54" text-anchor="middle" fill="#374151">100</text><text x="330" y="54" text-anchor="middle" fill="#374151">126</text>
+<text x="8" y="90" fill="#111827" font-weight="700">OGTT 2 h</text>
+<rect x="90" y="76" width="120" height="22" fill="#bbf7d0"/><rect x="210" y="76" width="120" height="22" fill="#fde68a"/><rect x="330" y="76" width="140" height="22" fill="#fca5a5"/>
+<text x="210" y="114" text-anchor="middle" fill="#374151">140</text><text x="330" y="114" text-anchor="middle" fill="#374151">200</text>
+<text x="8" y="150" fill="#111827" font-weight="700">HbA1c</text>
+<rect x="90" y="136" width="120" height="22" fill="#bbf7d0"/><rect x="210" y="136" width="120" height="22" fill="#fde68a"/><rect x="330" y="136" width="140" height="22" fill="#fca5a5"/>
+<text x="210" y="174" text-anchor="middle" fill="#374151">5.7%</text><text x="330" y="174" text-anchor="middle" fill="#374151">6.5%</text>
+<g text-anchor="middle" font-size="12"><text x="150" y="196" fill="#166534">正常</text><text x="270" y="196" fill="#92400e">糖尿病前期</text><text x="400" y="196" fill="#991b1b">糖尿病（≥ 後面的數字）</text></g>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　控制目標與監測">卡 5　控制目標與監測</h3></div><div class="pane ptext"><table class="card"><tr><th>ABC</th><td><b>A</b>＝HbA1c ＜ 7%、<b>B</b>＝血壓 ＜ 130/80、<b>C</b>＝膽固醇（LDL） <span class="q">110 年</span></td></tr><tr><th>血糖</th><td>餐前 <b>80～130</b>、餐後 ＜ <b>180</b> mg/dL</td></tr><tr><th>放寬</th><td>高齡、常低血糖 → HbA1c ＜ 8%</td></tr><tr><th>驗酮</th><td>血糖 ＞ <b>240</b> mg/dL <span class="q">111 年</span></td></tr><tr><th>ADA 血脂</th><td>用 LDL、HDL、TG 當目標，<b>不含總膽固醇</b> <span class="q">106 年</span></td></tr></table></div></div><h2 id="p3">③ 治療</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　醣類計算">卡 6　醣類計算</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>醣類像<b>錢</b>：一天預算固定，分到每一餐花；豆魚蛋肉和油「不花錢」</td></tr><tr><th>1 份</th><td><b>15 g 醣類</b>＝飯 <b>1/4 碗</b>＝1 份水果＝稀飯 1/2 碗</td></tr><tr><th>陷阱</th><td><b>半碗飯＝2 份</b>（不是 1 份） <span class="q">106 年</span></td></tr><tr><th>不必算</th><td>豆魚蛋肉、油脂（例：<b>鱈魚</b>） <span class="q">105 年</span>；蔬菜量少可不計</td></tr><tr><th>比例</th><td>三大營養素<b>依個人代謝狀況而定</b> <span class="q">111 年</span></td></tr><tr><th>餐次</th><td>打 NPH：<b>三正餐＋午點＋睡前點心</b> <span class="q">105 年</span></td></tr><tr><th>餐盤法</th><td><b>一半蔬菜、1/4 蛋白質、1/4 全穀</b>＋1 份水果＋1 份乳品</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 230">
+<g font-size="13" text-anchor="middle">
+<circle cx="170" cy="115" r="100" fill="#f3f4f6" stroke="#9ca3af" stroke-width="3"/>
+<path d="M170 115V15A100 100 0 0 1 170 215Z" fill="#86efac"/>
+<path d="M170 115V215A100 100 0 0 1 70 115Z" fill="#fde68a"/>
+<path d="M170 115H70A100 100 0 0 1 170 15Z" fill="#fca5a5"/>
+<text x="225" y="110" fill="#14532d" font-weight="700">蔬菜 1/2</text><text x="225" y="128" fill="#14532d" font-size="11">非澱粉類蔬菜</text>
+<text x="128" y="160" fill="#78350f" font-weight="700">全穀雜糧</text><text x="128" y="177" fill="#78350f">1/4</text>
+<text x="128" y="78" fill="#7f1d1d" font-weight="700">豆魚蛋肉</text><text x="128" y="95" fill="#7f1d1d">1/4</text>
+<circle cx="340" cy="60" r="34" fill="#fecdd3"/><text x="340" y="58" fill="#881337">水果</text><text x="340" y="75" fill="#881337" font-size="11">1 份</text>
+<rect x="315" y="120" width="50" height="70" rx="8" fill="#dbeafe"/><text x="340" y="152" fill="#1e3a8a">低脂奶</text><text x="340" y="170" fill="#1e3a8a" font-size="11">1 份</text>
+<text x="420" y="110" fill="#374151" font-size="11">飲料：水</text><text x="420" y="126" fill="#374151" font-size="11">或無糖茶</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　升糖指數與甜味劑">卡 7　升糖指數與甜味劑</h3></div><div class="pane ptext"><table class="card"><tr><th>GI</th><td>和葡萄糖比，同 50 g 醣類血糖升多少；全穀、高纖、加醋、加蛋白質 → GI 低；<b>裸麥麵包</b>最低 <span class="q">109 年</span></td></tr><tr><th>GL</th><td><b>GI × 醣類克數 ÷ 100</b>，連份量一起算</td></tr><tr><th>營養性</th><td>糖、蜂蜜、<b>糖醇（山梨醇、木糖醇）</b>約 2 kcal/g，吃多腹瀉 <span class="q">107 年</span></td></tr><tr><th>非營養性</th><td>阿斯巴甜、蔗糖素、甜菊糖；<b>PKU 不能用阿斯巴甜</b></td></tr><tr><th>蔗糖</th><td>不是完全禁止，<b>算進醣類總量</b>即可</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 8　口服藥與注射藥">卡 8　口服藥與注射藥</h3></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>SU 是<b>催管理員加班</b>（會累出低血糖）；metformin <b>關掉肝臟水龍頭</b>；SGLT2 <b>從腎臟把糖倒掉</b></td></tr><tr><th>Metformin</th><td>雙胍類，<b>減少肝臟糖生成</b>；單用<b>很少低血糖</b>；不刺激分泌；久了缺 <b>B12</b> <span class="q">106、107、109 年</span></td></tr><tr><th>SU、meglitinide</th><td><b>刺激 β 細胞分泌</b> → 會<b>低血糖</b>、增重；不可漏餐 <span class="q">108 年</span></td></tr><tr><th>DPP-4</th><td>依血糖刺激分泌，<b>不增重、少低血糖</b> <span class="q">112 年</span></td></tr><tr><th>SGLT2</th><td>作用在<b>腎臟</b> <span class="q">112 年</span>；體重降；注意泌尿道感染</td></tr><tr><th>Acarbose</th><td>延緩醣類吸收；低血糖時要用<b>葡萄糖</b>不能用蔗糖</td></tr><tr><th>GLP-1</th><td>抑制食慾、延緩胃排空 → <b>明顯減重</b>；噁心</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 9　胰島素的作用時間">卡 9　胰島素的作用時間</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>速效 1、短效 2、中效 4～10、長效平平</b>（高峰小時）</td></tr><tr><th>速效</th><td>lispro、aspart：餐前 0～15 分打，高峰 1～2 h</td></tr><tr><th>短效 RI</th><td>餐前 30 分，高峰 2～3 h；唯一可靜脈注射</td></tr><tr><th>中效 NPH</th><td>高峰 <b>4～10 h</b> <span class="q">108 年</span> → 要點心配合</td></tr><tr><th>長效</th><td>glargine 等：<b>沒有高峰</b>，一天一次當基礎</td></tr><tr><th>ICR</th><td>500 ÷ 每日總量；校正係數 1,800 ÷ 每日總量</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 230">
+<g font-size="12">
+<line x1="40" y1="190" x2="470" y2="190" stroke="#374151"/><line x1="40" y1="20" x2="40" y2="190" stroke="#374151"/>
+<g fill="#6b7280" text-anchor="middle"><text x="40" y="206">0</text><text x="112" y="206">4</text><text x="184" y="206">8</text><text x="256" y="206">12</text><text x="328" y="206">16</text><text x="400" y="206">20</text><text x="460" y="206">24 h</text></g>
+<text x="14" y="100" fill="#374151" transform="rotate(-90 14 100)" text-anchor="middle">作用強度</text>
+<path d="M40 190C52 60 70 50 85 120S110 188 130 190" stroke="#dc2626" stroke-width="3" fill="none"/>
+<path d="M40 190C60 110 80 80 100 110S150 185 185 190" stroke="#ea580c" stroke-width="3" fill="none"/>
+<path d="M40 190C80 170 110 85 160 85S250 170 330 190" stroke="#2563eb" stroke-width="3" fill="none"/>
+<path d="M40 190C60 150 80 140 120 140H440L470 160" stroke="#16a34a" stroke-width="3" fill="none"/>
+<g font-size="12"><text x="88" y="48" fill="#dc2626">速效</text><text x="104" y="76" fill="#ea580c">短效 RI</text><text x="168" y="78" fill="#2563eb">中效 NPH（高峰 4～10 h）</text><text x="300" y="132" fill="#16a34a">長效：平穩無高峰</text></g>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 10　運動">卡 10　運動</h3></div><div class="pane ptext"><table class="card"><tr><th>好處</th><td><b>GLUT4 不靠胰島素上膜</b>、增加敏感性；「降低 GLUT4 效能」是錯的 <span class="q">112 年</span></td></tr><tr><th>建議</th><td>每週 <b>150 分鐘</b>、不連續 2 天不動，加阻力 2～3 次</td></tr><tr><th>先吃</th><td>運動前血糖 ＜ <b>100</b> → 先吃 15～30 g 醣類</td></tr><tr><th>不運動</th><td>血糖 ＞ <b>250 且有酮體</b>（有酮酸還加強運動是錯的） <span class="q">104 年</span></td></tr><tr><th>延遲性低血糖</th><td>運動後數小時、夜間；打胰島素者飯後 1～2 小時運動</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 11　特殊族群">卡 11　特殊族群</h3></div><div class="pane ptext"><table class="card"><tr><th>兒童</th><td>熱量蛋白質<b>要夠長大</b>，不限熱量；注意飲食障礙</td></tr><tr><th>老人</th><td>目標放寬、<b>避免低血糖</b>；口渴感差 → HHS 要<b>補水</b> <span class="q">112 年</span></td></tr><tr><th>懷孕</th><td>目標 空腹 ＜ 95、1 h ＜ 140、2 h ＜ 120；醣類 ≥ <b>175 g</b>；三餐 2～3 點心；<b>早餐醣類少</b></td></tr><tr><th>生病日</th><td><b>不可自行停胰島素</b>；每 3～4 h 測血糖；每小時 15 g 醣類＋補水</td></tr></table></div></div><h2 id="p4">④ 併發症</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 12　慢性併發症">卡 12　慢性併發症</h3></div><div class="pane ptext"><table class="card"><tr><th>小血管</th><td><b>視網膜、腎臟、神經</b>（胃輕癱、無感低血糖）</td></tr><tr><th>大血管</th><td>冠心病、中風 → <b>主要死因</b></td></tr><tr><th>腎病變</th><td>台灣洗腎第一名；<b>血糖控制比限蛋白重要</b> <span class="q">112 年</span>；蛋白 0.8 g/kg；第 4 期不宜<b>糙米</b> <span class="q">108 年</span></td></tr><tr><th>糖尿病足</th><td>神經病變＋循環差，每天看腳</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 13　低血糖">卡 13　低血糖</h3></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>腦袋<b>沒油</b>：先拉警報（發抖、冷汗、心悸），再當機（意識不清）</td></tr><tr><th>定義</th><td>血糖 ＜ <b>70</b> mg/dL</td></tr><tr><th>症狀</th><td><b>發抖、冒冷汗、心悸</b>、飢餓 <span class="q">111 年</span>；嚴重時意識不清</td></tr><tr><th>15-15</th><td>吃 <b>15 g 快速醣類</b>（果汁 120～150 mL、葡萄糖錠 4 片），<b>15 分鐘</b>後再測</td></tr><tr><th>不要用</th><td>巧克力、餅乾、堅果（脂肪延緩吸收）</td></tr><tr><th>昏迷</th><td>不可灌食 → 升糖素或靜脈葡萄糖</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 14　DKA vs HHS">卡 14　DKA vs HHS</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td>DKA：<b>一型、酮、酸、水果味</b>；HHS：<b>二型老人、六百、超乾</b></td></tr><tr><th>DKA</th><td>第 1 型；血糖 ＞ 250；<b>大量酮體</b>、代謝性酸中毒、<b>水果味</b>、Kussmaul 呼吸；補水、胰島素、補鉀</td></tr><tr><th>HHS</th><td>第 2 型老人；血糖 ＞ <b>600</b>、滲透壓 ＞ 320；<b>沒有明顯酮體</b>；嚴重脫水 → 大量補水</td></tr><tr><th>陷阱</th><td>第 1 型控制差「不會」出現 HHS <span class="q">107 年</span>；尿毒症是氨味、不是水果味 <span class="q">104 年</span></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 15　清晨高血糖">卡 15　清晨高血糖</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>黎明現象＝<b>天亮鬧鐘荷爾蒙</b>把糖叫起來；Somogyi＝<b>半夜跌倒後反彈</b></td></tr><tr><th>黎明現象</th><td>清晨生長激素、皮質醇 ↑；<b>夜間沒有低血糖</b> <span class="q">105、114 年</span></td></tr><tr><th>Somogyi</th><td><b>半夜低血糖 → 逆調節荷爾蒙 → 早上反彈</b> <span class="q">109 年</span></td></tr><tr><th>怎麼分</th><td>測<b>凌晨 3 點</b>：低 → Somogyi；不低 → 黎明</td></tr><tr><th>處理</th><td>Somogyi：<b>減少晚上胰島素、加睡前點心</b>（絕不加藥）</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 230">
+<g font-size="12">
+<line x1="50" y1="190" x2="470" y2="190" stroke="#374151"/><line x1="50" y1="20" x2="50" y2="190" stroke="#374151"/>
+<line x1="50" y1="134" x2="470" y2="134" stroke="#f59e0b" stroke-dasharray="5 4"/><text x="472" y="138" fill="#b45309" font-size="10" text-anchor="end">70</text>
+<g fill="#6b7280" text-anchor="middle"><text x="70" y="206">22 時</text><text x="160" y="206">0</text><text x="250" y="206">3</text><text x="340" y="206">6</text><text x="430" y="206">8 時</text></g>
+<path d="M70 90C150 92 230 96 280 92S390 50 440 40" stroke="#2563eb" stroke-width="3" fill="none"/>
+<path d="M70 92C140 110 200 165 250 160S360 55 440 50" stroke="#dc2626" stroke-width="3" fill="none"/>
+<circle cx="250" cy="160" r="5" fill="#dc2626"/><text x="258" y="178" fill="#dc2626">半夜低血糖</text>
+<text x="60" y="34" fill="#2563eb">藍：黎明現象（夜間平穩、清晨上升）</text>
+<text x="60" y="54" fill="#dc2626">紅：Somogyi 現象（先低、後反彈）</text>
+<text x="20" y="105" fill="#374151" transform="rotate(-90 20 105)" text-anchor="middle">血糖</text>
+</g></svg></div></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">第 1 型 vs 第 2 型</p><table><tbody><tr><th>第 1 型</th><td><b>自體免疫</b>、絕對缺乏、兒童、瘦、DKA、一定打胰島素</td></tr><tr><th>第 2 型</th><td><b>阻抗</b>、相對缺乏、90%、肥胖、HHS、先飲食運動</td></tr></tbody></table></div><div class="pair"><p class="pt">IFG vs IGT</p><table><tbody><tr><th>IFG 空腹血糖偏高</th><td>空腹 <b>100～125</b></td></tr><tr><th>IGT 葡萄糖耐受不良</th><td>OGTT 2 h <b>140～199</b></td></tr></tbody></table></div><div class="pair"><p class="pt">DKA vs HHS</p><table><tbody><tr><th>DKA</th><td>第 1 型、<b>酮體＋酸中毒</b>、水果味、血糖 ＞ 250</td></tr><tr><th>HHS</th><td>第 2 型老人、<b>血糖 ＞ 600、高滲透壓、極度脫水</b>、無酮</td></tr></tbody></table></div><div class="pair"><p class="pt">黎明現象 vs Somogyi</p><table><tbody><tr><th>黎明現象</th><td>夜間<b>不低</b>，清晨荷爾蒙升糖</td></tr><tr><th>Somogyi</th><td>夜間<b>先低</b>後反彈；減藥、加點心</td></tr></tbody></table></div><div class="pair"><p class="pt">會不會低血糖的藥</p><table><tbody><tr><th>會</th><td><b>SU、meglitinide、胰島素</b></td></tr><tr><th>單用很少</th><td><b>metformin、DPP-4、SGLT2、GLP-1、TZD、acarbose</b></td></tr></tbody></table></div><div class="pair"><p class="pt">診斷標準 vs 懷孕控制目標</p><table><tbody><tr><th>GDM 診斷</th><td>OGTT <b>92／180／153</b></td></tr><tr><th>懷孕控制目標</th><td>空腹 ＜ <b>95</b>、1 h ＜ <b>140</b>、2 h ＜ <b>120</b></td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="hyper"><span class="rt r1">hyper-</span>過多</button><button type="button" class="rchip" data-root="hypo"><span class="rt r2">hypo-</span>過少</button><button type="button" class="rchip" data-root="glyc"><span class="rt r7">glyc-</span>糖、甜</button><button type="button" class="rchip" data-root="emia"><span class="rt r5">-emia</span>血中</button><button type="button" class="rchip" data-root="uria"><span class="rt r3">-uria</span>尿中</button><button type="button" class="rchip" data-root="keto"><span class="rt r4">keto-</span>酮</button><button type="button" class="rchip" data-root="poly"><span class="rt r6">poly-</span>多</button><button type="button" class="rchip" data-root="pathy"><span class="rt r8">-pathy</span>病變</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>病理與分類</h3><dl class="vocab"><div data-w="diabetes mellitus" data-roots=""><dt><span class="vw">diabetes mellitus</span><button type="button" class="say" aria-label="念 diabetes mellitus" data-say="diabetes mellitus">🔊</button></dt><dd class="zh">糖尿病</dd><dd class="hint">點一下看中文</dd><dd class="nt">DM；mellitus＝甜的</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="insulin" data-roots=""><dt><span class="vw">insulin</span><button type="button" class="say" aria-label="念 insulin" data-say="insulin">🔊</button></dt><dd class="zh">胰島素</dd><dd class="hint">點一下看中文</dd><dd class="nt">β 細胞分泌，唯一降血糖</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glucagon" data-roots="glyc"><dt><span class="vw">glucagon</span><button type="button" class="say" aria-label="念 glucagon" data-say="glucagon">🔊</button></dt><dd class="zh">升糖素</dd><dd class="hint">點一下看中文</dd><dd class="nt">α 細胞分泌，升血糖</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="insulin resistance" data-roots=""><dt><span class="vw">insulin resistance</span><button type="button" class="say" aria-label="念 insulin resistance" data-say="insulin resistance">🔊</button></dt><dd class="zh">胰島素阻抗</dd><dd class="hint">點一下看中文</dd><dd class="nt">第 2 型的主要問題</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="autoantibody" data-roots=""><dt><span class="vw">autoantibody</span><button type="button" class="say" aria-label="念 autoantibody" data-say="autoantibody">🔊</button></dt><dd class="zh">自體抗體</dd><dd class="hint">點一下看中文</dd><dd class="nt">第 1 型的成因</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="gestational diabetes" data-roots=""><dt><span class="vw">gestational diabetes</span><button type="button" class="say" aria-label="念 gestational diabetes" data-say="gestational diabetes">🔊</button></dt><dd class="zh">妊娠糖尿病</dd><dd class="hint">點一下看中文</dd><dd class="nt">GDM；24～28 週篩檢</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="polyuria" data-roots="poly,uria"><dt><span class="vw"><span class="rt r6">poly</span><span class="rt r3">uria</span></span><button type="button" class="say" aria-label="念 polyuria" data-say="polyuria">🔊</button></dt><dd class="zh">多尿</dd><dd class="hint">點一下看中文</dd><dd class="nt">三多之一</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="polydipsia" data-roots="poly"><dt><span class="vw"><span class="rt r6">poly</span>dipsia</span><button type="button" class="say" aria-label="念 polydipsia" data-say="polydipsia">🔊</button></dt><dd class="zh">多渴</dd><dd class="hint">點一下看中文</dd><dd class="nt">dipsia＝口渴</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="polyphagia" data-roots="poly"><dt><span class="vw"><span class="rt r6">poly</span>phagia</span><button type="button" class="say" aria-label="念 polyphagia" data-say="polyphagia">🔊</button></dt><dd class="zh">多食</dd><dd class="hint">點一下看中文</dd><dd class="nt">phagia＝吃</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>診斷與監測</h3><dl class="vocab"><div data-w="hyperglycemia" data-roots="hyper,glyc,emia"><dt><span class="vw"><span class="rt r1">hyper</span><span class="rt r7">glyc</span><span class="rt r5">emia</span></span><button type="button" class="say" aria-label="念 hyperglycemia" data-say="hyperglycemia">🔊</button></dt><dd class="zh">高血糖</dd><dd class="hint">點一下看中文</dd><dd class="nt">hyper＋glyc＋emia</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="hypoglycemia" data-roots="hypo,glyc,emia"><dt><span class="vw"><span class="rt r2">hypo</span><span class="rt r7">glyc</span><span class="rt r5">emia</span></span><button type="button" class="say" aria-label="念 hypoglycemia" data-say="hypoglycemia">🔊</button></dt><dd class="zh">低血糖</dd><dd class="hint">點一下看中文</dd><dd class="nt">＜ 70 mg/dL</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glycated hemoglobin" data-roots="glyc"><dt><span class="vw"><span class="rt r7">glyc</span>ated hemoglobin</span><button type="button" class="say" aria-label="念 glycated hemoglobin" data-say="glycated hemoglobin">🔊</button></dt><dd class="zh">糖化血色素</dd><dd class="hint">點一下看中文</dd><dd class="nt">HbA1c，反映 2～3 個月</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="impaired glucose tolerance" data-roots=""><dt><span class="vw">impaired glucose tolerance</span><button type="button" class="say" aria-label="念 impaired glucose tolerance" data-say="impaired glucose tolerance">🔊</button></dt><dd class="zh">葡萄糖耐受性不良</dd><dd class="hint">點一下看中文</dd><dd class="nt">IGT；OGTT 140～199</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glycosuria" data-roots="glyc,uria"><dt><span class="vw"><span class="rt r7">glyc</span>os<span class="rt r3">uria</span></span><button type="button" class="say" aria-label="念 glycosuria" data-say="glycosuria">🔊</button></dt><dd class="zh">糖尿</dd><dd class="hint">點一下看中文</dd><dd class="nt">血糖 ＞ 腎閾 180</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="ketone bodies" data-roots="keto"><dt><span class="vw"><span class="rt r4">keto</span>ne bodies</span><button type="button" class="say" aria-label="念 ketone bodies" data-say="ketone bodies">🔊</button></dt><dd class="zh">酮體</dd><dd class="hint">點一下看中文</dd><dd class="nt">脂肪分解太多產生</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>治療</h3><dl class="vocab"><div data-w="carbohydrate counting" data-roots=""><dt><span class="vw">carbohydrate counting</span><button type="button" class="say" aria-label="念 carbohydrate counting" data-say="carbohydrate counting">🔊</button></dt><dd class="zh">醣類計算</dd><dd class="hint">點一下看中文</dd><dd class="nt">1 份＝15 g</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glycemic index" data-roots="glyc"><dt><span class="vw"><span class="rt r7">glyc</span>emic index</span><button type="button" class="say" aria-label="念 glycemic index" data-say="glycemic index">🔊</button></dt><dd class="zh">升糖指數</dd><dd class="hint">點一下看中文</dd><dd class="nt">GI</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="sugar alcohol" data-roots=""><dt><span class="vw">sugar alcohol</span><button type="button" class="say" aria-label="念 sugar alcohol" data-say="sugar alcohol">🔊</button></dt><dd class="zh">糖醇</dd><dd class="hint">點一下看中文</dd><dd class="nt">山梨醇、木糖醇</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="sulfonylurea" data-roots=""><dt><span class="vw">sulfonylurea</span><button type="button" class="say" aria-label="念 sulfonylurea" data-say="sulfonylurea">🔊</button></dt><dd class="zh">磺醯尿素類</dd><dd class="hint">點一下看中文</dd><dd class="nt">刺激胰島素分泌，會低血糖</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="biguanide" data-roots=""><dt><span class="vw">biguanide</span><button type="button" class="say" aria-label="念 biguanide" data-say="biguanide">🔊</button></dt><dd class="zh">雙胍類</dd><dd class="hint">點一下看中文</dd><dd class="nt">metformin</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="basal insulin" data-roots=""><dt><span class="vw">basal insulin</span><button type="button" class="say" aria-label="念 basal insulin" data-say="basal insulin">🔊</button></dt><dd class="zh">基礎胰島素</dd><dd class="hint">點一下看中文</dd><dd class="nt">長效，沒有高峰</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>併發症</h3><dl class="vocab"><div data-w="diabetic ketoacidosis" data-roots="keto"><dt><span class="vw">diabetic <span class="rt r4">keto</span>acidosis</span><button type="button" class="say" aria-label="念 diabetic ketoacidosis" data-say="diabetic ketoacidosis">🔊</button></dt><dd class="zh">糖尿病酮酸中毒</dd><dd class="hint">點一下看中文</dd><dd class="nt">DKA</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="hyperosmolar hyperglycemic state" data-roots="hyper,glyc"><dt><span class="vw"><span class="rt r1">hyper</span>osmolar hyper<span class="rt r7">glyc</span>emic state</span><button type="button" class="say" aria-label="念 hyperosmolar hyperglycemic state" data-say="hyperosmolar hyperglycemic state">🔊</button></dt><dd class="zh">高血糖高滲透壓狀態</dd><dd class="hint">點一下看中文</dd><dd class="nt">HHS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="dawn phenomenon" data-roots=""><dt><span class="vw">dawn phenomenon</span><button type="button" class="say" aria-label="念 dawn phenomenon" data-say="dawn phenomenon">🔊</button></dt><dd class="zh">黎明現象</dd><dd class="hint">點一下看中文</dd><dd class="nt">清晨荷爾蒙升糖</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="Somogyi effect" data-roots=""><dt><span class="vw">Somogyi effect</span><button type="button" class="say" aria-label="念 Somogyi effect" data-say="Somogyi effect">🔊</button></dt><dd class="zh">Somogyi 現象</dd><dd class="hint">點一下看中文</dd><dd class="nt">半夜低血糖後反彈</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="retinopathy" data-roots="pathy"><dt><span class="vw">retino<span class="rt r8">pathy</span></span><button type="button" class="say" aria-label="念 retinopathy" data-say="retinopathy">🔊</button></dt><dd class="zh">視網膜病變</dd><dd class="hint">點一下看中文</dd><dd class="nt">retina＋pathy</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="nephropathy" data-roots="pathy"><dt><span class="vw">nephro<span class="rt r8">pathy</span></span><button type="button" class="say" aria-label="念 nephropathy" data-say="nephropathy">🔊</button></dt><dd class="zh">腎病變</dd><dd class="hint">點一下看中文</dd><dd class="nt">nephro＝腎</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="neuropathy" data-roots="pathy"><dt><span class="vw">neuro<span class="rt r8">pathy</span></span><button type="button" class="say" aria-label="念 neuropathy" data-say="neuropathy">🔊</button></dt><dd class="zh">神經病變</dd><dd class="hint">點一下看中文</dd><dd class="nt">neuro＝神經</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="gastroparesis" data-roots=""><dt><span class="vw">gastroparesis</span><button type="button" class="say" aria-label="念 gastroparesis" data-say="gastroparesis">🔊</button></dt><dd class="zh">胃輕癱</dd><dd class="hint">點一下看中文</dd><dd class="nt">自律神經病變</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch06.html">← 回到第 6 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 6 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "第 1 型糖尿病的主要成因是？", "o": ["長期吃太多精製醣類", "自體抗體攻擊胰島 β 細胞", "胰島素受體突變", "肥胖造成胰島素阻抗"], "x": ["和飲食無關", "管理員被開除", "那是罕見的阻抗型", "那是第 2 型"], "a": 1, "e": "第 1 型是自體免疫，大部分病人血中驗得到胰島細胞抗體（106 年）。", "c": "卡 2　第 1 型 vs 第 2 型", "t": "國考 110"}, {"s": "下列何者和第 2 型糖尿病的胰島素阻抗「無關」？", "o": ["肝臟放糖增加", "肌肉吸收葡萄糖減少", "造成酮酸中毒", "和腹部肥胖有關"], "x": ["阻抗讓肝臟停不下來", "GLUT4 上膜變少", "還有胰島素壓住脂肪分解", "內臟脂肪增加阻抗"], "a": 2, "e": "第 2 型很少發生 DKA，老人反而易 HHS。", "c": "卡 2　第 1 型 vs 第 2 型", "t": "國考 108"}, {"s": "有關胰島素的作用，何者正確？", "o": ["促進糖質新生", "抑制脂肪組織的脂肪分解", "促進肌肉蛋白質分解", "抑制肝醣合成"], "x": ["是抑制", "儲存型荷爾蒙", "是促進合成", "是促進"], "a": 1, "e": "胰島素是「儲存型」：促進合成、抑制分解。", "c": "卡 1　胰島素在做什麼", "t": "國考 110"}, {"s": "運動對糖尿病的好處，何者錯誤？", "o": ["增加胰島素敏感性", "幫助控制體重", "降低 GLUT4 的效能", "改善血脂"], "x": ["對", "對", "運動是讓 GLUT4 上膜", "對"], "a": 2, "e": "肌肉收縮不靠胰島素也能讓 GLUT4 移到細胞膜。", "c": "卡 10　運動", "t": "國考 112"}, {"s": "OGTT 2 小時血糖 165 mg/dL 屬於？", "o": ["正常", "空腹血糖偏高 IFG", "葡萄糖耐受性不良 IGT", "糖尿病"], "x": ["正常 ＜ 140", "IFG 看空腹", "140～199", "要 ≥ 200"], "a": 2, "e": "口訣「一四兩百」：過 140 是前期、過 200 是糖尿病。", "c": "卡 4　診斷的四組數字", "t": "國考 106"}, {"s": "空腹血糖 128 mg/dL，隔天複驗 130 mg/dL，判斷？", "o": ["正常", "空腹血糖偏高", "糖尿病", "妊娠糖尿病"], "x": ["", "100～125", "兩次都 ≥ 126", "沒有懷孕"], "a": 2, "e": "口訣「一百兩六」。", "c": "卡 4　診斷的四組數字", "t": ""}, {"s": "肥胖的三高病人，減重多少就能改善血糖、血壓、血脂？", "o": ["1～2%", "5～10%", "30%", "50%"], "x": ["太少", "對", "不必那麼多", "不實際"], "a": 1, "e": "DPP 研究：減重 5～7% 加運動 150 分鐘可降低糖尿病約 58%。", "c": "卡 4　診斷的四組數字", "t": "國考 110"}, {"s": "血糖超過多少要驗酮體？", "o": ["140 mg/dL", "180 mg/dL", "240 mg/dL", "400 mg/dL"], "x": ["", "那是腎糖閾", "對", "太晚"], "a": 2, "e": "生病、嘔吐、懷孕時也要驗。", "c": "卡 5　控制目標與監測", "t": "國考 111"}, {"s": "2014 ADA 的理想血脂目標「不包括」？", "o": ["LDL ＜ 100 mg/dL", "HDL 男 ＞ 40", "TG ＜ 150", "總膽固醇 ＜ 200"], "x": ["有", "有", "有", "ADA 沒訂總膽固醇"], "a": 3, "e": "看 LDL、HDL、TG 三個。", "c": "卡 5　控制目標與監測", "t": "國考 106"}, {"s": "第 2 型病人除了血糖，還要監測什麼？", "o": ["尿酸和肝指數", "血脂和血壓", "骨密度", "甲狀腺"], "x": ["", "ABC 的 B、C", "", ""], "a": 1, "e": "A＝HbA1c、B＝血壓、C＝膽固醇。", "c": "卡 5　控制目標與監測", "t": "國考 110"}, {"s": "有關醣類計算，何者錯誤？", "o": ["1 份水果約 15 g 醣類", "飯 1/4 碗約 1 份", "半碗飯相當於 1 個醣類單位", "豆魚蛋肉不必計算"], "x": ["對", "對", "半碗是 2 份", "對"], "a": 2, "e": "1 份 15 g ＝ 1/4 碗飯。", "c": "卡 6　醣類計算", "t": "國考 106"}, {"s": "醣類計算時「不必」計算的是？", "o": ["地瓜", "牛奶", "鱈魚", "香蕉"], "x": ["全穀雜糧類", "1 份 12 g", "豆魚蛋肉不花錢", "水果類"], "a": 2, "e": "醣類像錢，蛋白質和油不花錢。", "c": "卡 6　醣類計算", "t": "國考 105"}, {"s": "第 2 型糖尿病三大營養素比例，目前建議？", "o": ["醣 60%、蛋白 15%、脂 25%", "醣 40%、蛋白 30%、脂 30%", "極低醣 ＜ 26%", "依病人代謝狀況而定"], "x": ["舊觀念", "", "不是一律", "個別化"], "a": 3, "e": "現在沒有適合所有人的比例。", "c": "卡 6　醣類計算", "t": "國考 111"}, {"s": "1,800 kcal 的病人打中效胰島素，最適合的餐次？", "o": ["一天兩餐", "三正餐不吃點心", "三正餐＋午點＋晚點", "少量多餐 8 次"], "x": ["易低血糖", "NPH 高峰時易低血糖", "配合 NPH 高峰", "太瑣碎"], "a": 2, "e": "NPH 高峰 4～10 小時。", "c": "卡 6　醣類計算", "t": "國考 105"}, {"s": "等量醣類中，血糖反應最小的是？", "o": ["白吐司", "白飯", "裸麥麵包", "糯米飯"], "x": ["精製", "精製", "高纖、低 GI", "GI 高"], "a": 2, "e": "全穀、高纖、加醋、加蛋白質都能降低 GI。", "c": "卡 7　升糖指數與甜味劑", "t": "國考 109"}, {"s": "下列何者是營養性甜味劑？", "o": ["阿斯巴甜", "蔗糖素", "糖精", "山梨醇"], "x": ["非營養性", "非營養性", "非營養性", "糖醇，約 2 kcal/g"], "a": 3, "e": "糖醇吃多會腹瀉。", "c": "卡 7　升糖指數與甜味劑", "t": "國考 107"}, {"s": "Metformin 的敘述，何者錯誤？", "o": ["屬雙胍類", "減少肝臟葡萄糖生成", "易造成血糖過低", "長期可能缺 B12"], "x": ["對", "對（109 年）", "單用很少", "對"], "a": 2, "e": "Metformin 關掉肝臟水龍頭，不催胰島素。", "c": "卡 8　口服藥與注射藥", "t": "國考 106"}, {"s": "下列何者「不能」刺激 β 細胞分泌胰島素？", "o": ["Biguanide", "Sulfonylurea", "Meglitinide", "DPP-4 抑制劑"], "x": ["作用在肝臟", "會刺激", "會刺激", "依血糖刺激"], "a": 0, "e": "SU 和 meglitinide 都是催管理員加班（108 年）。", "c": "卡 8　口服藥與注射藥", "t": "國考 107"}, {"s": "能增加胰島素分泌、不增重、較少低血糖的是？", "o": ["磺醯尿素類", "TZD", "DPP-4 抑制劑", "Meglitinide"], "x": ["會低血糖、增重", "會增重", "依血糖濃度作用", "會低血糖"], "a": 2, "e": "", "c": "卡 8　口服藥與注射藥", "t": "國考 112"}, {"s": "SGLT2 抑制劑作用的主要器官？", "o": ["胰臟", "肝臟", "小腸", "腎臟"], "x": ["", "metformin", "acarbose", "把糖從尿倒掉"], "a": 3, "e": "", "c": "卡 8　口服藥與注射藥", "t": "國考 112"}, {"s": "高峰在注射後 4～10 小時的胰島素？", "o": ["Lispro", "Regular", "NPH", "Glargine"], "x": ["速效 1～2 h", "短效 2～3 h", "中效", "長效沒有高峰"], "a": 2, "e": "口訣：速 1、短 2、中 4～10、長平平。", "c": "卡 9　胰島素的作用時間", "t": "國考 108"}, {"s": "糖尿病人運動注意事項，何者錯誤？", "o": ["運動前血糖 ＜ 100 先吃點心", "注意延遲性低血糖", "有酮酸血症時應加強運動降血糖", "避免在要運動的肢體打針"], "x": ["對", "對", "缺胰島素時越動越高", "對"], "a": 2, "e": "血糖 ＞ 250 且有酮體不運動。", "c": "卡 10　運動", "t": "國考 104"}, {"s": "老年糖尿病照護，何者正確？", "o": ["HbA1c 要 ＜ 6%", "高血糖高滲透壓時要補充足夠水分", "應限水", "低血糖不危險"], "x": ["太嚴，易低血糖", "老人口渴感差", "", "很危險"], "a": 1, "e": "", "c": "卡 11　特殊族群", "t": "國考 112"}, {"s": "有關妊娠糖尿病，何者正確？", "o": ["懷孕初期胰島素需求最高", "懷孕第二、三期胰島素需求增加", "醣類應 ＜ 100 g", "早餐吃最多醣類"], "x": ["", "胎盤荷爾蒙", "至少 175 g", "早餐要少"], "a": 1, "e": "", "c": "卡 3　特異型與妊娠糖尿病", "t": "國考 109"}, {"s": "妊娠糖尿病，何者錯誤？", "o": ["可能巨嬰", "母親日後易得第 2 型", "新生兒出生時常發生高血糖", "產後要再驗 OGTT"], "x": ["對", "對", "是低血糖", "對"], "a": 2, "e": "寶寶自己的胰島素還很高，糖源卻斷了。", "c": "卡 3　特異型與妊娠糖尿病", "t": "國考 111"}, {"s": "糖尿病腎病變，何者最適當？", "o": ["蛋白質降到 0.4 g/kg", "把血糖控制好比降低蛋白質更重要", "多吃糙米", "多喝果汁"], "x": ["太低", "對", "磷鉀高（108 年）", ""], "a": 1, "e": "", "c": "卡 12　慢性併發症", "t": "國考 112"}, {"s": "低血糖的症狀，何者正確？", "o": ["多尿、口渴", "呼吸有水果味", "發抖、冒冷汗、心悸", "皮膚乾熱"], "x": ["那是高血糖", "DKA", "交感神經警報", ""], "a": 2, "e": "", "c": "卡 13　低血糖", "t": "國考 111"}, {"s": "低血糖處理，最適合的是？", "o": ["吃巧克力", "吃一把堅果", "喝果汁 120～150 mL，15 分鐘後再測", "先睡一覺"], "x": ["脂肪延緩吸收", "太慢", "15-15", "危險"], "a": 2, "e": "", "c": "卡 13　低血糖", "t": ""}, {"s": "第 1 型控制不良，下列何者「不是」它常見的併發症？", "o": ["酮酸中毒", "低血糖", "視網膜病變", "高血糖高滲透壓狀態"], "x": ["第 1 型最常見", "打胰島素會", "慢性", "第 2 型老人"], "a": 3, "e": "", "c": "卡 14　DKA vs HHS", "t": "國考 107"}, {"s": "呼吸有水果味，最可能是？", "o": ["尿毒症", "肝昏迷", "糖尿病酮酸中毒", "低血糖"], "x": ["氨味（104 年）", "", "丙酮", ""], "a": 2, "e": "", "c": "卡 14　DKA vs HHS", "t": ""}, {"s": "清晨高血糖，前一晚沒有低血糖，最可能是？", "o": ["Somogyi 現象", "黎明現象", "胃輕癱", "HHS"], "x": ["要先有低血糖", "清晨荷爾蒙", "", ""], "a": 1, "e": "分辨：測凌晨 3 點血糖。", "c": "卡 15　清晨高血糖", "t": "國考 105"}, {"s": "Somogyi 現象的原因？", "o": ["清晨生長激素增加", "晚餐吃太多", "半夜低血糖引發逆調節荷爾蒙，早上反彈", "胰島素抗體"], "x": ["黎明現象", "", "對", ""], "a": 2, "e": "處理：減少晚上的胰島素、加睡前點心。", "c": "卡 15　清晨高血糖", "t": "國考 109"}];
+const KEY="dtcard06";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

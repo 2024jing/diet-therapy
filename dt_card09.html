@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 9 章 生理壓力｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 9 章 生理壓力 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 9 章 生理壓力</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">壓力反應</a><a href="#p2">需要量與照護</a><a href="#p3">燒燙傷</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 9 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：手術、創傷、敗血症、燒傷都是同一套<b>壓力反應：高代謝、高分解、高血糖</b>；營養師要<b>血行動力穩定後早點從腸道給、熱量別餵過頭、蛋白質要夠</b>。</p>
+<h3 class="gh">3 段、7 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 壓力反應</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　退潮期與漲潮期">卡 1 退潮期與漲潮期</button><button type="button" class="go" data-go="卡 2　SIRS、敗血症、MODS">卡 2 SIRS、敗血症、MODS</button></div></li><li><div class="rt"><b>② 需要量與照護</b></div><div class="rc"><button type="button" class="go" data-go="卡 3　熱量與蛋白質">卡 3 熱量與蛋白質</button><button type="button" class="go" data-go="卡 4　開始時機與途徑">卡 4 開始時機與途徑</button><button type="button" class="go" data-go="卡 5　再餵食、頭部外傷、手術">卡 5 再餵食、頭部外傷、手術</button></div></li><li><div class="rt"><b>③ 燒燙傷</b></div><div class="rc"><button type="button" class="go" data-go="卡 6　面積與輸液">卡 6 面積與輸液</button><button type="button" class="go" data-go="卡 7　燒傷的代謝與需要量">卡 7 燒傷的代謝與需要量</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>flow 期、糖質新生、肝醣、insulin/glucagon、BCAA、白蛋白</th><td><button type="button" class="go" data-go="卡 1　退潮期與漲潮期">卡 1</button></td></tr><tr><th>SIRS、腸道假說、細菌移位</th><td><button type="button" class="go" data-go="卡 2　SIRS、敗血症、MODS">卡 2</button></td></tr><tr><th>20～25 kcal、過多熱量、肥胖、精胺酸、LCT</th><td><button type="button" class="go" data-go="卡 3　熱量與蛋白質">卡 3</button></td></tr><tr><th>血行動力、24～48 小時、胃殘餘量、免疫配方</th><td><button type="button" class="go" data-go="卡 4　開始時機與途徑">卡 4</button></td></tr><tr><th>再餵食、低血鈉、ERAS、空腸灌食、短腸</th><td><button type="button" class="go" data-go="卡 5　再餵食、頭部外傷、手術">卡 5</button></td></tr><tr><th>九法則、Parkland、前 24 小時</th><td><button type="button" class="go" data-go="卡 6　面積與輸液">卡 6</button></td></tr><tr><th>燒傷蛋白 24%、維生素 C、硝酸銀、鼻十二指腸</th><td><button type="button" class="go" data-go="卡 7　燒傷的代謝與需要量">卡 7</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「減少重症管灌病人吸入，何者不是最好的方法？」</b><ol class="howto"><li>關鍵字「吸入、管灌」 → 卡 4</li><li>卡 4：床頭抬高、持續灌、幽門後；<b>不是靠胃殘餘量</b></li><li>答案：檢查胃殘餘量（110 年）</li></ol><b>這一章的大陷阱</b>：漲潮期不增加肝醣合成；胰島素／升糖素比值是下降；白蛋白不是重症營養指標；過度餵食不會低血糖；肥胖用實際體重；再餵食不是低鈉；燒傷前 24 小時不急著給熱量。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 190">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="10" width="460" height="44" rx="10" fill="#fecaca"/><text x="240" y="30" fill="#7f1d1d" font-weight="700">共同的壓力反應：退潮期 → 漲潮期</text><text x="240" y="46" fill="#7f1d1d" font-size="11">兒茶酚胺、升糖素、皮質醇 ↑ → 糖質新生、脂肪分解、蛋白質分解、胰島素阻抗</text>
+<rect x="10" y="70" width="225" height="110" rx="10" fill="#fde68a"/><text x="122" y="92" fill="#78350f" font-weight="700">9.1 手術、創傷、敗血症</text><text x="122" y="114" fill="#78350f" font-size="11">SIRS → 敗血症 → MODS</text><text x="122" y="132" fill="#78350f" font-size="11">需要量：25～30 kcal/kg、蛋白 1.2～2.0</text><text x="122" y="150" fill="#78350f" font-size="11">早期腸道營養、免疫營養</text><text x="122" y="168" fill="#78350f" font-size="11">頭部外傷、手術與 ERAS</text>
+<rect x="245" y="70" width="225" height="110" rx="10" fill="#fdba74"/><text x="357" y="92" fill="#7c2d12" font-weight="700">9.2 燒燙傷</text><text x="357" y="114" fill="#7c2d12" font-size="11">面積（九法則）、深度</text><text x="357" y="132" fill="#7c2d12" font-size="11">先輸液復甦（Parkland）</text><text x="357" y="150" fill="#7c2d12" font-size="11">代謝最高、Curreri 公式</text><text x="357" y="168" fill="#7c2d12" font-size="11">蛋白 20～25%、C、鋅、A</text>
+</g></svg></div>
+<h2 id="p1">① 壓力反應</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　退潮期與漲潮期">卡 1　退潮期與漲潮期</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>退潮＝<b>先救火</b>（關燈省電）；漲潮＝<b>拆房子蓋醫院</b>（把肌肉拆來修傷口）</td></tr><tr><th>退潮期</th><td>24～48 h；<b>代謝、體溫、氧耗 ↓</b>；先輸液</td></tr><tr><th>漲潮期</th><td><b>糖質新生、脂肪分解、蛋白質分解 ↑</b> <span class="q">106 年</span>；胰島素阻抗</td></tr><tr><th>陷阱</th><td><b>不會增加肝醣合成</b> <span class="q">107 年</span>；胰島素／升糖素比值<b>下降</b> <span class="q">112 年</span></td></tr><tr><th>蛋白質</th><td>尿素合成 ↑ <span class="q">104 年</span>；<b>BCAA</b> 在肌肉當能量 <span class="q">106 年</span></td></tr><tr><th>急性期蛋白</th><td>CRP ↑；白蛋白 ↓ → <b>白蛋白不是好指標</b> <span class="q">108 年</span>；不是用來合成瘦體 <span class="q">112 年</span></td></tr><tr><th>流失</th><td>瘦體流失帶走鉀磷鎂氮，<b>不帶鈉</b> <span class="q">107 年</span></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 220">
+<g font-size="12">
+<line x1="40" y1="180" x2="470" y2="180" stroke="#374151"/><line x1="40" y1="20" x2="40" y2="180" stroke="#374151"/>
+<line x1="40" y1="120" x2="470" y2="120" stroke="#9ca3af" stroke-dasharray="5 4"/><text x="466" y="114" fill="#6b7280" text-anchor="end" font-size="11">正常代謝率</text>
+<path d="M40 120C60 120 70 150 100 150S130 150 150 120S200 45 250 45S330 70 380 105S440 120 470 118" stroke="#dc2626" stroke-width="3" fill="none"/>
+<rect x="42" y="22" width="88" height="20" fill="#dbeafe"/><text x="86" y="36" text-anchor="middle" fill="#1e3a8a">退潮期 24～48 h</text>
+<rect x="150" y="22" width="190" height="20" fill="#fee2e2"/><text x="245" y="36" text-anchor="middle" fill="#7f1d1d">漲潮期：急性分解期（數天～數週）</text>
+<rect x="345" y="22" width="122" height="20" fill="#dcfce7"/><text x="406" y="36" text-anchor="middle" fill="#14532d">合成恢復期</text>
+<text x="96" y="168" text-anchor="middle" fill="#1e3a8a" font-size="11">代謝↓、體溫↓、休克</text>
+<text x="250" y="100" text-anchor="middle" fill="#7f1d1d" font-size="11">高代謝、高分解、高血糖</text>
+<text x="255" y="200" text-anchor="middle" fill="#374151">時間（受傷後）</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　SIRS、敗血症、MODS">卡 2　SIRS、敗血症、MODS</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>38、90、20、12,000</b>（四項中兩項）</td></tr><tr><th>SIRS</th><td>體溫 ＞ 38 或 ＜ 36、心跳 ＞ 90、呼吸 ＞ 20、白血球 ＞ 12,000 或 ＜ 4,000</td></tr><tr><th>不是 SIRS</th><td>呼吸 ＜ 20 <span class="q">112 年</span>、低心輸出 <span class="q">109 年</span>、血小板 <span class="q">110 年</span></td></tr><tr><th>進展</th><td>SIRS → 敗血症 → 敗血性休克 → <b>MODS</b></td></tr><tr><th>腸道假說</th><td><b>腸屏障損毀 → 細菌移位</b> <span class="q">105 年</span> → 所以要早期腸道營養</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 170">
+<g font-size="12" text-anchor="middle">
+<rect x="8" y="50" width="90" height="56" rx="10" fill="#e5e7eb"/><text x="53" y="74" fill="#111827" font-weight="700">傷害</text><text x="53" y="92" fill="#111827" font-size="11">創傷、燒傷、感染</text>
+<rect x="110" y="50" width="90" height="56" rx="10" fill="#fde68a"/><text x="155" y="74" fill="#78350f" font-weight="700">SIRS</text><text x="155" y="92" fill="#78350f" font-size="11">4 項中 ≥ 2 項</text>
+<rect x="212" y="50" width="90" height="56" rx="10" fill="#fdba74"/><text x="257" y="74" fill="#7c2d12" font-weight="700">敗血症</text><text x="257" y="92" fill="#7c2d12" font-size="11">感染＋器官異常</text>
+<rect x="314" y="50" width="70" height="56" rx="10" fill="#fca5a5"/><text x="349" y="74" fill="#7f1d1d" font-weight="700">休克</text><text x="349" y="92" fill="#7f1d1d" font-size="11">需升壓藥</text>
+<rect x="396" y="50" width="76" height="56" rx="10" fill="#f87171"/><text x="434" y="74" fill="#fff" font-weight="700">MODS</text><text x="434" y="92" fill="#fff" font-size="11">多器官衰竭</text>
+<path d="M98 78h12M200 78h12M302 78h12M384 78h12" stroke="#374151" stroke-width="2"/>
+<text x="240" y="138" fill="#166534">早期腸道營養 → 維持腸黏膜屏障，減少細菌移位</text>
+<text x="240" y="30" fill="#7f1d1d" font-size="11">死亡率逐級上升 →</text>
+</g></svg></div></div></div><h2 id="p2">② 需要量與照護</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　熱量與蛋白質">卡 3　熱量與蛋白質</h3></div><div class="pane ptext"><table class="card"><tr><th>熱量</th><td>IC 最好；沒有 IC 用 <b>25～30 kcal/kg</b>（20～25 是錯的） <span class="q">104 年</span>；前幾天約 70%</td></tr><tr><th>蛋白質</th><td><b>1.2～2.0 g/kg</b></td></tr><tr><th>過度餵食</th><td>高血糖、脂肪肝、<b>CO2 過多</b>；<b>不會低血糖</b> <span class="q">107 年</span></td></tr><tr><th>肥胖</th><td>BMI 30～50：<b>11～14 kcal/kg 實際體重</b> <span class="q">112 年</span>；蛋白 2.0～2.5 g/kg 理想體重</td></tr><tr><th>條件必需</th><td><b>精胺酸、麩醯胺酸</b> <span class="q">105 年</span></td></tr><tr><th>脂肪</th><td>大豆油 LCT <b>促發炎</b> <span class="q">108 年</span>；魚油、橄欖油較好</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　開始時機與途徑">卡 4　開始時機與途徑</h3></div><div class="pane ptext"><table class="card"><tr><th>優先</th><td><b>血行動力穩定</b> <span class="q">107 年</span></td></tr><tr><th>時機</th><td><b>24～48 小時內</b>早期腸道營養 <span class="q">104 年</span></td></tr><tr><th>暫緩</th><td><b>血行動力不穩的敗血性休克</b> <span class="q">108 年</span></td></tr><tr><th>減少吸入</th><td>床頭 30～45 度、持續灌、幽門後；<b>不是靠胃殘餘量</b> <span class="q">110 年</span></td></tr><tr><th>起步</th><td>敗血性休克：<b>1,400 kcal、125 g 蛋白</b>（低熱量高蛋白） <span class="q">110 年</span></td></tr><tr><th>免疫配方</th><td>手術、創傷、燒傷可用；<b>不是人人適用</b> <span class="q">111 年</span></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　再餵食、頭部外傷、手術">卡 5　再餵食、頭部外傷、手術</h3></div><div class="pane ptext"><table class="card"><tr><th>再餵食</th><td><b>低磷、低鉀、低鎂、缺 B1</b>；<b>不是低鈉</b> <span class="q">105 年</span>；兩週沒吃是高風險 <span class="q">110 年</span></td></tr><tr><th>頭部外傷</th><td>高代謝、胃排空慢；24～48 h 灌食；蛋白 1.5～2.5</td></tr><tr><th>propofol</th><td><b>1.1 kcal/mL</b>，要扣掉</td></tr><tr><th>ERAS</th><td>術前 6 h 固體、<b>2 h 清流質</b>、醣類負荷、術後早期吃</td></tr><tr><th>全胃切除</th><td><b>空腸灌食</b>提早腸道營養 <span class="q">106 年</span></td></tr><tr><th>短腸症</th><td><b>不要</b>一直靠全靜脈營養 <span class="q">109 年</span></td></tr></table></div></div><h2 id="p3">③ 燒燙傷</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　面積與輸液">卡 6　面積與輸液</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>九法則</th><td>頭頸 9、每臂 9、前 18、後 18、每腳 18、會陰 1</td></tr><tr><th>Parkland</th><td><b>4 mL × kg × %TBSA</b>，前 8 h 給一半</td></tr><tr><th>前 24 小時</th><td>先輸液、呼吸道、電解質；<b>不急著給熱量</b> <span class="q">110 年</span></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 240">
+<g font-size="12" text-anchor="middle">
+<circle cx="160" cy="34" r="22" fill="#fde68a"/><text x="160" y="39" fill="#78350f" font-weight="700">9</text>
+<rect x="130" y="60" width="60" height="80" rx="8" fill="#fca5a5"/><text x="160" y="96" fill="#7f1d1d" font-weight="700">前 18</text><text x="160" y="114" fill="#7f1d1d" font-size="11">後 18</text>
+<rect x="92" y="60" width="32" height="86" rx="8" fill="#fdba74"/><text x="108" y="108" fill="#7c2d12" font-weight="700">9</text>
+<rect x="196" y="60" width="32" height="86" rx="8" fill="#fdba74"/><text x="212" y="108" fill="#7c2d12" font-weight="700">9</text>
+<rect x="132" y="146" width="26" height="86" rx="8" fill="#93c5fd"/><text x="145" y="194" fill="#1e3a8a" font-weight="700">18</text>
+<rect x="162" y="146" width="26" height="86" rx="8" fill="#93c5fd"/><text x="175" y="194" fill="#1e3a8a" font-weight="700">18</text>
+<text x="160" y="152" fill="#374151" font-size="10">會陰 1</text>
+<g text-anchor="start" font-size="12"><text x="270" y="50" fill="#111827">頭頸 9%</text><text x="270" y="74" fill="#111827">雙手臂 各 9%</text><text x="270" y="98" fill="#111827">軀幹前 18%、後 18%</text><text x="270" y="122" fill="#111827">雙下肢 各 18%</text><text x="270" y="146" fill="#111827">會陰 1%</text><text x="270" y="174" fill="#7f1d1d" font-weight="700">合計 100%</text><text x="270" y="200" fill="#374151" font-size="11">Parkland 輸液：</text><text x="270" y="218" fill="#374151" font-size="11">4 mL × kg × %TBSA／24 h</text></g>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　燒傷的代謝與需要量">卡 7　燒傷的代謝與需要量</h3></div><div class="pane ptext"><table class="card"><tr><th>高峰</th><td>第 <b>7～10 天</b>，可達 1.5～2 倍；敗血症發燒「增加到 2 倍以上」是錯的 <span class="q">110 年</span></td></tr><tr><th>Curreri</th><td><b>25 × kg ＋ 40 × %TBSA</b></td></tr><tr><th>蛋白質</th><td>1.5～2.0 g/kg，<b>占熱量 20～25%</b> <span class="q">105 年</span>（<b>24%</b> <span class="q">109 年</span>）</td></tr><tr><th>例題</th><td>60% 三度：<b>2,400 kcal、150 g</b> <span class="q">106 年</span></td></tr><tr><th>營養素</th><td><b>維生素 C</b>（傷口） <span class="q">104 年</span>、鋅、A</td></tr><tr><th>硝酸銀</th><td>低鈉、<b>低鉀、低鈣</b> <span class="q">111 年</span></td></tr><tr><th>腸阻塞</th><td><b>鼻十二指腸灌食</b> <span class="q">109 年</span></td></tr></table></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">退潮期 vs 漲潮期</p><table><tbody><tr><th>退潮 ebb</th><td>24～48 h、<b>代謝 ↓</b>、休克、先輸液</td></tr><tr><th>漲潮 flow</th><td><b>高代謝高分解</b>、高血糖、負氮平衡</td></tr></tbody></table></div><div class="pair"><p class="pt">正急性期 vs 負急性期蛋白</p><table><tbody><tr><th>上升</th><td><b>CRP、纖維蛋白原</b></td></tr><tr><th>下降</th><td><b>白蛋白、前白蛋白、運鐵蛋白</b></td></tr></tbody></table></div><div class="pair"><p class="pt">Parkland vs Curreri</p><table><tbody><tr><th>Parkland</th><td><b>輸液</b> 4 mL × kg × %TBSA</td></tr><tr><th>Curreri</th><td><b>熱量</b> 25 × kg ＋ 40 × %TBSA</td></tr></tbody></table></div><div class="pair"><p class="pt">肥胖重症：實際 vs 理想體重</p><table><tbody><tr><th>熱量</th><td>11～14 kcal × <b>實際</b>體重</td></tr><tr><th>蛋白質</th><td>2.0～2.5 g × <b>理想</b>體重</td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="hyper"><span class="rt r1">hyper-</span>過多</button><button type="button" class="rchip" data-root="hypo"><span class="rt r2">hypo-</span>過少</button><button type="button" class="rchip" data-root="emia"><span class="rt r5">-emia</span>血中</button><button type="button" class="rchip" data-root="meta"><span class="rt r3">meta-</span>變化</button><button type="button" class="rchip" data-root="cata"><span class="rt r4">cata-</span>分解</button><button type="button" class="rchip" data-root="ana"><span class="rt r6">ana-</span>合成</button><button type="button" class="rchip" data-root="plasia"><span class="rt r7">-plasia</span>生長</button><button type="button" class="rchip" data-root="sept"><span class="rt r8">sept-</span>腐敗、感染</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>壓力代謝</h3><dl class="vocab"><div data-w="hypermetabolism" data-roots="hyper,meta"><dt><span class="vw"><span class="rt r1">hyper</span><span class="rt r3">meta</span>bolism</span><button type="button" class="say" aria-label="念 hypermetabolism" data-say="hypermetabolism">🔊</button></dt><dd class="zh">高代謝</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="catabolism" data-roots="cata"><dt><span class="vw"><span class="rt r4">cata</span>bolism</span><button type="button" class="say" aria-label="念 catabolism" data-say="catabolism">🔊</button></dt><dd class="zh">分解代謝</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="anabolism" data-roots="ana"><dt><span class="vw"><span class="rt r6">ana</span>bolism</span><button type="button" class="say" aria-label="念 anabolism" data-say="anabolism">🔊</button></dt><dd class="zh">合成代謝</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="gluconeogenesis" data-roots=""><dt><span class="vw">gluconeogenesis</span><button type="button" class="say" aria-label="念 gluconeogenesis" data-say="gluconeogenesis">🔊</button></dt><dd class="zh">糖質新生</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="acute-phase protein" data-roots=""><dt><span class="vw">acute-phase protein</span><button type="button" class="say" aria-label="念 acute-phase protein" data-say="acute-phase protein">🔊</button></dt><dd class="zh">急性期蛋白</dd><dd class="hint">點一下看中文</dd><dd class="nt">CRP</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="negative nitrogen balance" data-roots=""><dt><span class="vw">negative nitrogen balance</span><button type="button" class="say" aria-label="念 negative nitrogen balance" data-say="negative nitrogen balance">🔊</button></dt><dd class="zh">負氮平衡</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>重症</h3><dl class="vocab"><div data-w="systemic inflammatory response syndrome" data-roots=""><dt><span class="vw">systemic inflammatory response syndrome</span><button type="button" class="say" aria-label="念 systemic inflammatory response syndrome" data-say="systemic inflammatory response syndrome">🔊</button></dt><dd class="zh">全身性發炎反應症候群</dd><dd class="hint">點一下看中文</dd><dd class="nt">SIRS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="sepsis" data-roots="sept"><dt><span class="vw">sepsis</span><button type="button" class="say" aria-label="念 sepsis" data-say="sepsis">🔊</button></dt><dd class="zh">敗血症</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="septic shock" data-roots="sept"><dt><span class="vw"><span class="rt r8">sept</span>ic shock</span><button type="button" class="say" aria-label="念 septic shock" data-say="septic shock">🔊</button></dt><dd class="zh">敗血性休克</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="multiple organ dysfunction syndrome" data-roots=""><dt><span class="vw">multiple organ dysfunction syndrome</span><button type="button" class="say" aria-label="念 multiple organ dysfunction syndrome" data-say="multiple organ dysfunction syndrome">🔊</button></dt><dd class="zh">多重器官功能不良症候群</dd><dd class="hint">點一下看中文</dd><dd class="nt">MODS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="bacterial translocation" data-roots=""><dt><span class="vw">bacterial translocation</span><button type="button" class="say" aria-label="念 bacterial translocation" data-say="bacterial translocation">🔊</button></dt><dd class="zh">細菌移位</dd><dd class="hint">點一下看中文</dd><dd class="nt">腸道假說</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="indirect calorimetry" data-roots=""><dt><span class="vw">indirect calorimetry</span><button type="button" class="say" aria-label="念 indirect calorimetry" data-say="indirect calorimetry">🔊</button></dt><dd class="zh">間接熱量測定</dd><dd class="hint">點一下看中文</dd><dd class="nt">黃金標準</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="refeeding syndrome" data-roots=""><dt><span class="vw">refeeding syndrome</span><button type="button" class="say" aria-label="念 refeeding syndrome" data-say="refeeding syndrome">🔊</button></dt><dd class="zh">再餵食症候群</dd><dd class="hint">點一下看中文</dd><dd class="nt">低磷低鉀低鎂</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="hypophosphatemia" data-roots="hypo,emia"><dt><span class="vw"><span class="rt r2">hypo</span>phosphat<span class="rt r5">emia</span></span><button type="button" class="say" aria-label="念 hypophosphatemia" data-say="hypophosphatemia">🔊</button></dt><dd class="zh">低血磷</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="immunonutrition" data-roots=""><dt><span class="vw">immunonutrition</span><button type="button" class="say" aria-label="念 immunonutrition" data-say="immunonutrition">🔊</button></dt><dd class="zh">免疫營養</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>燒傷與手術</h3><dl class="vocab"><div data-w="total body surface area" data-roots=""><dt><span class="vw">total body surface area</span><button type="button" class="say" aria-label="念 total body surface area" data-say="total body surface area">🔊</button></dt><dd class="zh">體表面積</dd><dd class="hint">點一下看中文</dd><dd class="nt">TBSA</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="rule of nines" data-roots=""><dt><span class="vw">rule of nines</span><button type="button" class="say" aria-label="念 rule of nines" data-say="rule of nines">🔊</button></dt><dd class="zh">九法則</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="fluid resuscitation" data-roots=""><dt><span class="vw">fluid resuscitation</span><button type="button" class="say" aria-label="念 fluid resuscitation" data-say="fluid resuscitation">🔊</button></dt><dd class="zh">輸液復甦</dd><dd class="hint">點一下看中文</dd><dd class="nt">Parkland</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glutamine" data-roots=""><dt><span class="vw">glutamine</span><button type="button" class="say" aria-label="念 glutamine" data-say="glutamine">🔊</button></dt><dd class="zh">麩醯胺酸</dd><dd class="hint">點一下看中文</dd><dd class="nt">條件式必需</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="arginine" data-roots=""><dt><span class="vw">arginine</span><button type="button" class="say" aria-label="念 arginine" data-say="arginine">🔊</button></dt><dd class="zh">精胺酸</dd><dd class="hint">點一下看中文</dd><dd class="nt">條件式必需</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="enhanced recovery after surgery" data-roots=""><dt><span class="vw">enhanced recovery after surgery</span><button type="button" class="say" aria-label="念 enhanced recovery after surgery" data-say="enhanced recovery after surgery">🔊</button></dt><dd class="zh">加速康復外科</dd><dd class="hint">點一下看中文</dd><dd class="nt">ERAS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch09.html">← 回到第 9 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 9 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "漲潮期急性反應「不會」發生？", "o": ["糖質新生增加", "蛋白質分解增加", "肝醣合成增加", "胰島素阻抗"], "x": ["會", "會", "不會", "會"], "a": 2, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 107"}, {"s": "重症荷爾蒙反應，何者正確？", "o": ["胰島素增加血糖下降", "糖質新生及脂肪分解增加", "升糖素減少", "脂肪合成增加"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 106"}, {"s": "壓力性高血糖原因，何者錯誤？", "o": ["糖質新生增加", "胰島素阻抗", "兒茶酚胺增加", "insulin/glucagon 比值增加"], "x": ["對", "對", "對", "是下降"], "a": 3, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 112"}, {"s": "創傷敗血症時肌肉當能量的胺基酸？", "o": ["芳香族", "支鏈胺基酸", "含硫", "甘胺酸"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 106"}, {"s": "重症營養評估何者錯誤？", "o": ["看體重變化", "看攝取量", "白蛋白是蛋白質營養的好指標", "看肌肉量"], "x": ["對", "對", "受發炎影響", "對"], "a": 2, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 108"}, {"s": "瘦體組織流失時「不會」增加流失？", "o": ["鉀", "磷", "氮", "鈉"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 1　退潮期與漲潮期", "t": "國考 107"}, {"s": "何者「不是」SIRS 的條件？", "o": ["體溫 ＞ 38", "心跳 ＞ 90", "白血球 ＞ 12,000", "呼吸 ＜ 20"], "x": ["是", "是", "是", "應 ＞ 20"], "a": 3, "e": "", "c": "卡 2　SIRS、敗血症、MODS", "t": "國考 112"}, {"s": "腸道假說解釋 SIRS 的方式？", "o": ["吸收太多", "腸屏障損毀、細菌移位", "蠕動太快", "胃酸太多"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 2　SIRS、敗血症、MODS", "t": "國考 105"}, {"s": "重症沒有 IC 時，何者錯誤（104 年）？", "o": ["可用預測公式", "可用 25～30 kcal/kg", "直接用 20～25 kcal/kg", "IC 是黃金標準"], "x": ["對", "對", "當年判錯", "對"], "a": 2, "e": "", "c": "卡 3　熱量與蛋白質", "t": "國考 104"}, {"s": "過多熱量「不會」造成？", "o": ["高血糖", "脂肪肝", "CO2 過多", "低血糖"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 3　熱量與蛋白質", "t": "國考 107"}, {"s": "BMI 35 的重症病人熱量？", "o": ["11～14 kcal/kg 實際體重", "11～14 kcal/kg 理想體重", "25～30 kcal/kg 實際體重", "35 kcal/kg"], "x": ["對", "112 年判錯", "", ""], "a": 0, "e": "", "c": "卡 3　熱量與蛋白質", "t": "國考 112"}, {"s": "較促發炎的脂肪乳劑？", "o": ["魚油", "橄欖油", "大豆油 LCT", "MCT/LCT"], "x": ["抗發炎", "", "ω-6 多", ""], "a": 2, "e": "", "c": "卡 3　熱量與蛋白質", "t": "國考 108"}, {"s": "燒傷的條件式必需胺基酸？", "o": ["白胺酸、異白胺酸", "精胺酸、麩醯胺酸", "甘胺酸、絲胺酸", "苯丙胺酸、酪胺酸"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 3　熱量與蛋白質", "t": "國考 105"}, {"s": "ICU 開始營養支持最優先考量？", "o": ["血行動力穩定", "白蛋白正常", "有排便", "體重下降"], "x": ["對", "", "", ""], "a": 0, "e": "", "c": "卡 4　開始時機與途徑", "t": "國考 107"}, {"s": "嚴重創傷最有利的腸道營養策略？", "o": ["24～48 小時內早期開始", "一週後", "先 TPN 兩週", "等能吃"], "x": ["對", "", "", ""], "a": 0, "e": "", "c": "卡 4　開始時機與途徑", "t": "國考 104"}, {"s": "不適合腸道營養的是？", "o": ["穩定的頭部外傷", "術後第 1 天", "血行動力不穩的敗血性休克", "燒傷 30%"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 4　開始時機與途徑", "t": "國考 108"}, {"s": "減少吸入，何者「不是」最好的方法？", "o": ["床頭抬高", "持續灌", "幽門後", "檢查胃殘餘量"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 4　開始時機與途徑", "t": "國考 110"}, {"s": "免疫營養配方，何者錯誤？", "o": ["含精胺酸和 ω-3", "可用於大手術", "燒傷可用", "適合所有手術創傷燒傷敗血症"], "x": ["對", "對", "對（110）", "錯"], "a": 3, "e": "", "c": "卡 4　開始時機與途徑", "t": "國考 111"}, {"s": "何者不是再餵食症候群的主要表現？", "o": ["低磷", "低鉀", "低鎂", "低鈉"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 5　再餵食、頭部外傷、手術", "t": "國考 105"}, {"s": "ERAS 何者錯誤？", "o": ["術前 2 h 清流質", "醣類負荷", "術後早期吃", "前一天午夜開始禁食禁水"], "x": ["對", "對", "對", "舊做法"], "a": 3, "e": "", "c": "卡 5　再餵食、頭部外傷、手術", "t": ""}, {"s": "全胃切除後何者正確？", "o": ["禁食兩週", "空腸灌食提早腸道營養", "只能 TPN", "立刻一般飲食"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　再餵食、頭部外傷、手術", "t": "國考 106"}, {"s": "60 kg、燒傷 30%，Parkland 24 小時輸液？", "o": ["3,600 mL", "7,200 mL", "9,600 mL", "1,800 mL"], "x": ["", "4×60×30", "", ""], "a": 1, "e": "", "c": "卡 6　面積與輸液", "t": ""}, {"s": "嚴重燒傷前 24 小時最不重要？", "o": ["輸液", "呼吸道", "電解質", "足夠熱量蛋白質"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 6　面積與輸液", "t": "國考 110"}, {"s": "燒傷蛋白質占熱量最適（109 年）？", "o": ["10%", "15%", "24%", "40%"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 7　燒傷的代謝與需要量", "t": "國考 109"}, {"s": "60 kg、燒傷 40%，Curreri 熱量？", "o": ["2,100", "2,600", "3,100 kcal", "3,600"], "x": ["", "", "1,500＋1,600", ""], "a": 2, "e": "", "c": "卡 7　燒傷的代謝與需要量", "t": ""}, {"s": "與燒傷傷口癒合有關？", "o": ["維生素 D", "維生素 K", "維生素 C", "B12"], "x": ["", "", "膠原蛋白", ""], "a": 2, "e": "", "c": "卡 7　燒傷的代謝與需要量", "t": "國考 104"}, {"s": "燒傷合併麻痺性腸阻塞？", "o": ["鼻胃管批式", "由口", "鼻十二指腸灌食", "禁食觀察"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 7　燒傷的代謝與需要量", "t": "國考 109"}, {"s": "硝酸銀濕敷可能造成？", "o": ["高鉀", "低鉀、可能低鈣", "高鈉", "高鈣"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 7　燒傷的代謝與需要量", "t": "國考 111"}];
+const KEY="dtcard09";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

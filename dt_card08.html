@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 8 章 癌症｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 8 章 癌症 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 8 章 癌症</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">病理與預防</a><a href="#p2">癌症對營養的影響</a><a href="#p3">治療的副作用</a><a href="#p4">營養照護</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 8 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：癌症病人變瘦不只是吃太少，而是<b>發炎＋代謝改變＋吃不下</b>（惡病質）；營養照護要<b>早篩檢、熱量 25～30、蛋白質 1.0～1.5 g/kg、依症狀調整</b>。</p>
+<h3 class="gh">4 段、10 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 病理與預防</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　致癌三階段與分期">卡 1 致癌三階段與分期</button><button type="button" class="go" data-go="卡 2　食物致癌物">卡 2 食物致癌物</button><button type="button" class="go" data-go="卡 3　飲食預防">卡 3 飲食預防</button></div></li><li><div class="rt"><b>② 癌症對營養的影響</b></div><div class="rc"><button type="button" class="go" data-go="卡 4　惡病質">卡 4 惡病質</button><button type="button" class="go" data-go="卡 5　代謝與味覺改變">卡 5 代謝與味覺改變</button></div></li><li><div class="rt"><b>③ 治療的副作用</b></div><div class="rc"><button type="button" class="go" data-go="卡 6　放療與化療">卡 6 放療與化療</button><button type="button" class="go" data-go="卡 7　手術、骨髓移植與其他">卡 7 手術、骨髓移植與其他</button></div></li><li><div class="rt"><b>④ 營養照護</b></div><div class="rc"><button type="button" class="go" data-go="卡 8　需要量與介入順序">卡 8 需要量與介入順序</button><button type="button" class="go" data-go="卡 9　依症狀吃">卡 9 依症狀吃</button><button type="button" class="go" data-go="卡 10　另類療法與末期">卡 10 另類療法與末期</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>TNM、起始、促進</th><td><button type="button" class="go" data-go="卡 1　致癌三階段與分期">卡 1</button></td></tr><tr><th>黃麴、亞硝胺、燒烤、可樂</th><td><button type="button" class="go" data-go="卡 2　食物致癌物">卡 2</button></td></tr><tr><th>蔬果、黃豆、乳癌、預防</th><td><button type="button" class="go" data-go="卡 3　飲食預防">卡 3</button></td></tr><tr><th>惡病質、初期、低血脂</th><td><button type="button" class="go" data-go="卡 4　惡病質">卡 4</button></td></tr><tr><th>BMR、代謝、Cori、苦味</th><td><button type="button" class="go" data-go="卡 5　代謝與味覺改變">卡 5</button></td></tr><tr><th>cisplatin、高油、麩醯胺酸、放射性腸炎</th><td><button type="button" class="go" data-go="卡 6　放療與化療">卡 6</button></td></tr><tr><th>大腸手術、GVHD、骨轉移、高血鈣</th><td><button type="button" class="go" data-go="卡 7　手術、骨髓移植與其他">卡 7</button></td></tr><tr><th>熱量、蛋白質、PG-SGA、介入時機</th><td><button type="button" class="go" data-go="卡 8　需要量與介入順序">卡 8</button></td></tr><tr><th>噁心、口乾、黏膜炎、低菌</th><td><button type="button" class="go" data-go="卡 9　依症狀吃">卡 9</button></td></tr><tr><th>末期、舒緩、肺惡病質、斷食</th><td><button type="button" class="go" data-go="卡 10　另類療法與末期">卡 10</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「化療病人食慾不佳，飲食策略何者錯誤？」選項有「多攝取高油食物」</b><ol class="howto"><li>關鍵字「化療、食慾不佳」 → 卡 6、卡 9</li><li>高油延緩胃排空、加重噁心飽脹</li><li>所以「多吃高油食物」是錯的（104 年）</li></ol><b>這一章的大陷阱</b>：惡病質多在晚期；癌症代謝不會下降；惡病質不會低血脂；黃豆食物不增加乳癌；黏膜炎不能靠麩醯胺酸粉；化療食慾差不吃高油；骨轉移是高血鈣。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="10" width="220" height="54" rx="10" fill="#bbf7d0"/><text x="120" y="30" fill="#14532d" font-weight="700">8.1～8.3 病理、致癌物、預防</text><text x="120" y="48" fill="#14532d" font-size="11">加工肉、酒、燒烤；蔬果、全穀、體重</text>
+<rect x="250" y="10" width="220" height="54" rx="10" fill="#fecaca"/><text x="360" y="30" fill="#7f1d1d" font-weight="700">8.4 癌症對營養的影響</text><text x="360" y="48" fill="#7f1d1d" font-size="11">惡病質、免疫、代謝、味覺</text>
+<rect x="10" y="80" width="460" height="48" rx="10" fill="#fde68a"/><text x="240" y="100" fill="#78350f" font-weight="700">8.5 抗癌治療對營養的影響</text><text x="240" y="118" fill="#78350f" font-size="11">放射治療（看部位）、化學治療（全身）、手術（看切哪裡）、骨髓移植</text>
+<rect x="10" y="144" width="460" height="48" rx="10" fill="#bfdbfe"/><text x="240" y="164" fill="#1e3a8a" font-weight="700">8.6 癌症病患營養照護</text><text x="240" y="182" fill="#1e3a8a" font-size="11">熱量 25～30 kcal/kg、蛋白質 1.0～1.5 g/kg；由口 → 管灌 → 靜脈</text>
+</g></svg></div>
+<h2 id="p1">① 病理與預防</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　致癌三階段與分期">卡 1　致癌三階段與分期</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>起始＝<b>種子掉下去</b>（DNA 受損）；促進＝<b>施肥澆水</b>（可逆）；進展＝<b>長成大樹到處撒種</b></td></tr><tr><th>起始</th><td>DNA 受損，<b>不可逆</b></td></tr><tr><th>促進</th><td><b>可逆</b>，時間長，<b>飲食最能介入</b></td></tr><tr><th>TNM</th><td><b>T＝原發腫瘤大小</b> <span class="q">112 年</span>、N＝淋巴結、M＝遠處轉移</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 190">
+<g font-size="12" text-anchor="middle">
+<circle cx="50" cy="70" r="30" fill="#bbf7d0"/><text x="50" y="67" fill="#14532d" font-size="11">正常</text><text x="50" y="81" fill="#14532d" font-size="11">細胞</text>
+<rect x="100" y="45" width="100" height="50" rx="10" fill="#fde68a"/><text x="150" y="66" fill="#78350f" font-weight="700">起始</text><text x="150" y="84" fill="#78350f" font-size="11">DNA 受損、不可逆</text>
+<rect x="215" y="45" width="110" height="50" rx="10" fill="#fdba74"/><text x="270" y="66" fill="#7c2d12" font-weight="700">促進</text><text x="270" y="84" fill="#7c2d12" font-size="11">增生、可逆、時間長</text>
+<rect x="340" y="45" width="130" height="50" rx="10" fill="#fca5a5"/><text x="405" y="66" fill="#7f1d1d" font-weight="700">進展</text><text x="405" y="84" fill="#7f1d1d" font-size="11">惡性化、侵犯、轉移</text>
+<path d="M76 70h24M200 70h15M325 70h15" stroke="#6b7280" stroke-width="2"/>
+<text x="240" y="122" fill="#166534" font-size="12">防起始：抗氧化（蔬果、維生素 C、E）、避免燒烤和黴菌毒素</text>
+<text x="240" y="146" fill="#166534" font-size="12">擋促進：控制體重、少酒、少紅肉加工肉、多纖維、運動</text>
+<text x="240" y="176" fill="#374151">飲食最能介入的是「起始」前的防護和「促進」期</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　食物致癌物">卡 2　食物致癌物</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>黃麴—肝、亞硝—胃、燒烤—腸、酒精—到處</b></td></tr><tr><th>黃麴毒素</th><td>發霉花生、玉米 → <b>肝癌</b></td></tr><tr><th>亞硝胺</th><td>醃燻肉 → 胃、食道癌；<b>維生素 C、E 可抑制</b></td></tr><tr><th>HCAs、PAHs</th><td>高溫燒烤、燒焦 → 大腸癌；<b>燒烤牛肉串＋可樂</b> <span class="q">111 年</span></td></tr><tr><th>IARC</th><td><b>加工肉一級</b>、紅肉 2A；酒精沒有安全量</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　飲食預防">卡 3　飲食預防</h3></div><div class="pane ptext"><table class="card"><tr><th>WCRF</th><td>健康體重、多動、全穀蔬果豆類、少紅肉加工肉、少含糖飲料、限酒、<b>不靠補充劑</b></td></tr><tr><th>蔬果</th><td>預防大腸直腸癌最有幫助 <span class="q">105 年</span></td></tr><tr><th>黃豆</th><td>食物中的黃豆<b>不增加</b>乳癌 <span class="q">110 年</span></td></tr><tr><th>陷阱</th><td>吸菸者大劑量 β-胡蘿蔔素反而增加肺癌</td></tr></table></div></div><h2 id="p2">② 癌症對營養的影響</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　惡病質">卡 4　惡病質</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>飢餓是<b>省電模式</b>（先燒脂肪）；惡病質是<b>電器短路</b>（肌肉脂肪一起燒，還關不掉）</td></tr><tr><th>定義</th><td>6 個月體重降 ＞ <b>5%</b>；骨骼肌持續流失；一般營養支持<b>無法完全逆轉</b></td></tr><tr><th>原因</th><td>TNF-α、IL-1、IL-6、PIF、LMF</td></tr><tr><th>何時</th><td>多在<b>晚期</b>（不是初期） <span class="q">106 年</span>；胰臟、胃、肺癌常見</td></tr><tr><th>陷阱</th><td>惡病質常<b>高 TG</b>，「低血脂」不是症狀 <span class="q">104 年</span></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 250">
+<g font-size="12" text-anchor="middle">
+<rect x="170" y="10" width="140" height="40" rx="10" fill="#fecaca"/><text x="240" y="28" fill="#7f1d1d" font-weight="700">腫瘤＋免疫反應</text><text x="240" y="43" fill="#7f1d1d" font-size="11">TNF-α、IL-1、IL-6、PIF、LMF</text>
+<rect x="330" y="80" width="140" height="44" rx="10" fill="#fde68a"/><text x="400" y="98" fill="#78350f" font-weight="700">食慾不振</text><text x="400" y="114" fill="#78350f" font-size="11">味覺改變、早飽、噁心</text>
+<rect x="330" y="160" width="140" height="44" rx="10" fill="#fde68a"/><text x="400" y="178" fill="#78350f" font-weight="700">攝取量 ↓</text><text x="400" y="194" fill="#78350f" font-size="11">加上治療副作用</text>
+<rect x="10" y="80" width="140" height="44" rx="10" fill="#fdba74"/><text x="80" y="98" fill="#7c2d12" font-weight="700">代謝改變</text><text x="80" y="114" fill="#7c2d12" font-size="11">耗能 ↑、胰島素阻抗</text>
+<rect x="10" y="160" width="140" height="44" rx="10" fill="#fdba74"/><text x="80" y="178" fill="#7c2d12" font-weight="700">肌肉＋脂肪分解</text><text x="80" y="194" fill="#7c2d12" font-size="11">蛋白質分解 ↑、合成 ↓</text>
+<rect x="160" y="210" width="160" height="36" rx="10" fill="#e5e7eb"/><text x="240" y="232" fill="#111827" font-weight="700">體重和功能 ↓、存活 ↓</text>
+<path d="M310 40L370 80M400 124v36M330 200L320 220M80 124v36M150 200L160 220M170 40L110 80" stroke="#6b7280" stroke-width="2" fill="none"/>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　代謝與味覺改變">卡 5　代謝與味覺改變</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>醣類</th><td>Warburg、<b>Cori 循環耗能</b>、糖質新生 ↑、胰島素阻抗</td></tr><tr><th>蛋白質</th><td>肌肉分解 ↑、合成 ↓；急性期蛋白 ↑、白蛋白 ↓</td></tr><tr><th>能量</th><td><b>代謝不降反升</b>（BMR 下降是錯的） <span class="q">105 年</span></td></tr><tr><th>味覺</th><td><b>苦味敏感（怕紅肉）、甜味遲鈍</b>；學習性嫌惡 → 化療前後<b>不吃最愛</b></td></tr><tr><th>免疫</th><td>骨髓抑制、嗜中性球 ↓ → 注意食品衛生</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12" text-anchor="middle">
+<rect x="20" y="60" width="140" height="70" rx="12" fill="#fecaca"/><text x="90" y="88" fill="#7f1d1d" font-weight="700">腫瘤</text><text x="90" y="106" fill="#7f1d1d" font-size="11">無氧糖解</text><text x="90" y="121" fill="#7f1d1d" font-size="11">葡萄糖 → 乳酸（產 2 ATP）</text>
+<rect x="320" y="60" width="140" height="70" rx="12" fill="#bfdbfe"/><text x="390" y="88" fill="#1e3a8a" font-weight="700">肝臟</text><text x="390" y="106" fill="#1e3a8a" font-size="11">糖質新生</text><text x="390" y="121" fill="#1e3a8a" font-size="11">乳酸 → 葡萄糖（耗 6 ATP）</text>
+<path d="M160 75C230 30 270 30 320 75" stroke="#dc2626" stroke-width="3" fill="none" marker-end="url(#a8)"/>
+<path d="M320 115C270 160 230 160 160 115" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#b8)"/>
+<defs><marker id="a8" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#dc2626"/></marker><marker id="b8" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#2563eb"/></marker></defs>
+<text x="240" y="34" fill="#dc2626">乳酸</text><text x="240" y="170" fill="#2563eb">葡萄糖</text>
+<text x="240" y="194" fill="#374151">每轉一圈淨耗約 4 ATP → 能量浪費、體重下降</text>
+</g></svg></div></div></div><h2 id="p3">③ 治療的副作用</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　放療與化療">卡 6　放療與化療</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>放療看部位、化療看全身</b>（快分裂細胞）</td></tr><tr><th>頭頸放療</th><td>黏膜炎、<b>口乾</b>、味覺喪失、牙關緊閉</td></tr><tr><th>腹部放療</th><td><b>放射性腸炎</b>腹瀉 → <b>元素或預解配方</b> <span class="q">111 年</span></td></tr><tr><th>化療</th><td>噁心、黏膜炎、骨髓抑制；<b>cisplatin 低鈣低鎂</b> <span class="q">107 年</span>；methotrexate 抗葉酸</td></tr><tr><th>陷阱</th><td>食慾差<b>不要多吃高油</b> <span class="q">104 年</span>；黏膜炎<b>不能用麩醯胺酸粉當主要蛋白</b> <span class="q">108 年</span></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　手術、骨髓移植與其他">卡 7　手術、骨髓移植與其他</h3></div><div class="pane ptext"><table class="card"><tr><th>大腸直腸手術</th><td>鈉鉀鎂鈣吸收不良 <span class="q">109 年</span>；脹氣腹痛 <span class="q">111 年</span></td></tr><tr><th>胃切除</th><td>最不常見的是高血脂 <span class="q">108 年</span></td></tr><tr><th>骨髓移植</th><td>強烈黏膜炎、常靜脈營養；白血球低 → 低菌飲食</td></tr><tr><th>GVHD</th><td>捐贈者免疫攻擊<b>皮膚、肝、腸</b>；腸道 GVHD 水瀉 → 分階段恢復</td></tr><tr><th>增加食慾</th><td>megestrol、類固醇</td></tr><tr><th>骨轉移</th><td><b>高血鈣</b> <span class="q">104 年</span></td></tr></table></div></div><h2 id="p4">④ 營養照護</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 8　需要量與介入順序">卡 8　需要量與介入順序</h3></div><div class="pane ptext"><table class="card"><tr><th>篩檢</th><td>一診斷就篩；腫瘤科常用 <b>PG-SGA</b></td></tr><tr><th>熱量</th><td><b>25～30 kcal/kg</b></td></tr><tr><th>蛋白質</th><td><b>＞ 1.0，可到 1.5 g/kg</b></td></tr><tr><th>順序</th><td>飲食諮詢 → <b>口服營養品</b> → 管灌 → 靜脈</td></tr><tr><th>何時介入</th><td><b>≥ 7 天</b>吃不下，或 1～2 週攝取 ＜ 60%</td></tr><tr><th>惡病質</th><td>補充 <b>EPA</b>（ω-3）＋運動</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 9　依症狀吃">卡 9　依症狀吃</h3></div><div class="pane ptext"><table class="card"><tr><th>食慾差</th><td>少量多餐、先吃主菜、<b>加料增能</b>、營養品當點心</td></tr><tr><th>噁心</th><td><b>乾、冷、清淡</b>（蘇打餅、吐司）；飯後坐著</td></tr><tr><th>黏膜炎</th><td><b>軟、細、濕、室溫</b>；避燙酸辣粗硬酒</td></tr><tr><th>口乾</th><td>勾芡醬汁、小口喝水、酸梅刺激唾液</td></tr><tr><th>腹瀉</th><td>補水電解質、低渣、限乳糖、低脂</td></tr><tr><th>白血球低</th><td>全部煮熟、不吃生魚片生菜、殺菌乳品</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 10　另類療法與末期">卡 10　另類療法與末期</h3></div><div class="pane ptext"><table class="card"><tr><th>另類療法</th><td><b>「餓死癌細胞」先餓死病人</b>；生食感染；高劑量抗氧化劑可能干擾治療</td></tr><tr><th>態度</th><td>不批判、先了解，告知醫療團隊</td></tr><tr><th>末期目標</th><td><b>舒適、症狀緩解、生活品質</b></td></tr><tr><th>人工營養</th><td><b>依病人與家屬意願</b>決定舒緩治療 <span class="q">106 年</span></td></tr><tr><th>肺癌</th><td><b>維持體重</b>避免肺惡病質 <span class="q">109 年</span></td></tr></table></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">飢餓 vs 惡病質</p><table><tbody><tr><th>飢餓</th><td><b>代謝下降</b>、先燒脂肪保肌肉、吃了就恢復</td></tr><tr><th>惡病質</th><td><b>代謝不降</b>、肌肉脂肪一起掉、難逆轉</td></tr></tbody></table></div><div class="pair"><p class="pt">頭頸放療 vs 腹部放療</p><table><tbody><tr><th>頭頸</th><td><b>黏膜炎、口乾、味覺</b></td></tr><tr><th>腹部骨盆</th><td><b>放射性腸炎、腹瀉</b></td></tr></tbody></table></div><div class="pair"><p class="pt">起始 vs 促進</p><table><tbody><tr><th>起始</th><td>DNA 受損、<b>不可逆</b></td></tr><tr><th>促進</th><td>增生、<b>可逆</b>、飲食可介入</td></tr></tbody></table></div><div class="pair"><p class="pt">加工肉 vs 紅肉</p><table><tbody><tr><th>加工肉</th><td>IARC <b>一級</b></td></tr><tr><th>紅肉</th><td><b>2A</b> 很可能致癌</td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="carcin"><span class="rt r1">carcin-</span>癌</button><button type="button" class="rchip" data-root="onco"><span class="rt r2">onco-</span>腫瘤</button><button type="button" class="rchip" data-root="itis"><span class="rt r3">-itis</span>發炎</button><button type="button" class="rchip" data-root="cachex"><span class="rt r4">cachex-</span>惡病質</button><button type="button" class="rchip" data-root="penia"><span class="rt r5">-penia</span>缺少</button><button type="button" class="rchip" data-root="chemo"><span class="rt r6">chemo-</span>化學</button><button type="button" class="rchip" data-root="radi"><span class="rt r7">radi-</span>放射</button><button type="button" class="rchip" data-root="muc"><span class="rt r8">muc-</span>黏膜</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>病理與預防</h3><dl class="vocab"><div data-w="carcinogen" data-roots="carcin"><dt><span class="vw"><span class="rt r1">carcin</span>ogen</span><button type="button" class="say" aria-label="念 carcinogen" data-say="carcinogen">🔊</button></dt><dd class="zh">致癌物</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="carcinogenesis" data-roots="carcin"><dt><span class="vw"><span class="rt r1">carcin</span>ogenesis</span><button type="button" class="say" aria-label="念 carcinogenesis" data-say="carcinogenesis">🔊</button></dt><dd class="zh">致癌作用</dd><dd class="hint">點一下看中文</dd><dd class="nt">起始、促進、進展</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="aflatoxin" data-roots=""><dt><span class="vw">aflatoxin</span><button type="button" class="say" aria-label="念 aflatoxin" data-say="aflatoxin">🔊</button></dt><dd class="zh">黃麴毒素</dd><dd class="hint">點一下看中文</dd><dd class="nt">肝癌</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="nitrosamine" data-roots=""><dt><span class="vw">nitrosamine</span><button type="button" class="say" aria-label="念 nitrosamine" data-say="nitrosamine">🔊</button></dt><dd class="zh">亞硝胺</dd><dd class="hint">點一下看中文</dd><dd class="nt">胃癌</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="metastasis" data-roots=""><dt><span class="vw">metastasis</span><button type="button" class="say" aria-label="念 metastasis" data-say="metastasis">🔊</button></dt><dd class="zh">轉移</dd><dd class="hint">點一下看中文</dd><dd class="nt">TNM 的 M</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="oncology" data-roots="onco"><dt><span class="vw"><span class="rt r2">onco</span>logy</span><button type="button" class="say" aria-label="念 oncology" data-say="oncology">🔊</button></dt><dd class="zh">腫瘤學</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>癌症的影響</h3><dl class="vocab"><div data-w="cancer cachexia" data-roots="cachex"><dt><span class="vw">cancer <span class="rt r4">cachex</span>ia</span><button type="button" class="say" aria-label="念 cancer cachexia" data-say="cancer cachexia">🔊</button></dt><dd class="zh">癌症惡病質</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="anorexia" data-roots=""><dt><span class="vw">anorexia</span><button type="button" class="say" aria-label="念 anorexia" data-say="anorexia">🔊</button></dt><dd class="zh">食慾不振</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="sarcopenia" data-roots="penia"><dt><span class="vw">sarco<span class="rt r5">penia</span></span><button type="button" class="say" aria-label="念 sarcopenia" data-say="sarcopenia">🔊</button></dt><dd class="zh">肌少症</dd><dd class="hint">點一下看中文</dd><dd class="nt">sarco＝肉</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="neutropenia" data-roots="penia"><dt><span class="vw">neutro<span class="rt r5">penia</span></span><button type="button" class="say" aria-label="念 neutropenia" data-say="neutropenia">🔊</button></dt><dd class="zh">嗜中性球低下</dd><dd class="hint">點一下看中文</dd><dd class="nt">要低菌飲食</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="taste alteration" data-roots=""><dt><span class="vw">taste alteration</span><button type="button" class="say" aria-label="念 taste alteration" data-say="taste alteration">🔊</button></dt><dd class="zh">味覺改變</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>治療</h3><dl class="vocab"><div data-w="chemotherapy" data-roots="chemo"><dt><span class="vw"><span class="rt r6">chemo</span>therapy</span><button type="button" class="say" aria-label="念 chemotherapy" data-say="chemotherapy">🔊</button></dt><dd class="zh">化學治療</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="radiation therapy" data-roots="radi"><dt><span class="vw"><span class="rt r7">radi</span>ation therapy</span><button type="button" class="say" aria-label="念 radiation therapy" data-say="radiation therapy">🔊</button></dt><dd class="zh">放射治療</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="mucositis" data-roots="muc,itis"><dt><span class="vw"><span class="rt r8">muc</span>os<span class="rt r3">itis</span></span><button type="button" class="say" aria-label="念 mucositis" data-say="mucositis">🔊</button></dt><dd class="zh">黏膜炎</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="xerostomia" data-roots=""><dt><span class="vw">xerostomia</span><button type="button" class="say" aria-label="念 xerostomia" data-say="xerostomia">🔊</button></dt><dd class="zh">口乾症</dd><dd class="hint">點一下看中文</dd><dd class="nt">xero＝乾、stoma＝口</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="radiation enteritis" data-roots="radi,itis"><dt><span class="vw"><span class="rt r7">radi</span>ation enter<span class="rt r3">itis</span></span><button type="button" class="say" aria-label="念 radiation enteritis" data-say="radiation enteritis">🔊</button></dt><dd class="zh">放射性腸炎</dd><dd class="hint">點一下看中文</dd><dd class="nt">entero＝腸</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="graft-versus-host disease" data-roots=""><dt><span class="vw">graft-versus-host disease</span><button type="button" class="say" aria-label="念 graft-versus-host disease" data-say="graft-versus-host disease">🔊</button></dt><dd class="zh">移植物對抗宿主疾病</dd><dd class="hint">點一下看中文</dd><dd class="nt">GVHD</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="palliative care" data-roots=""><dt><span class="vw">palliative care</span><button type="button" class="say" aria-label="念 palliative care" data-say="palliative care">🔊</button></dt><dd class="zh">安寧緩和療護</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch08.html">← 回到第 8 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 8 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "TNM 分期中 T1～T4 代表？", "o": ["淋巴結轉移", "原發腫瘤大小與範圍", "遠處轉移", "細胞分化"], "x": ["那是 N", "對", "那是 M", ""], "a": 1, "e": "", "c": "卡 1　致癌三階段與分期", "t": "國考 112"}, {"s": "致癌過程中可逆、飲食最能介入的是？", "o": ["起始", "促進", "進展", "轉移"], "x": ["不可逆", "對", "已惡性化", ""], "a": 1, "e": "", "c": "卡 1　致癌三階段與分期", "t": ""}, {"s": "最可能增加罹癌風險的組合？", "o": ["蒸魚、白開水", "燒烤牛肉串、可樂", "燙青菜、無糖豆漿", "糙米、蘋果"], "x": ["", "燒烤＋含糖飲料", "", ""], "a": 1, "e": "", "c": "卡 2　食物致癌物", "t": "國考 111"}, {"s": "可抑制亞硝胺生成的營養素？", "o": ["維生素 A", "維生素 C", "鐵", "維生素 B12"], "x": ["", "對（E 也可以）", "", ""], "a": 1, "e": "", "c": "卡 2　食物致癌物", "t": ""}, {"s": "黃麴毒素主要和哪種癌症有關？", "o": ["胃癌", "肝癌", "大腸癌", "乳癌"], "x": ["亞硝胺", "對", "燒烤", ""], "a": 1, "e": "", "c": "卡 2　食物致癌物", "t": ""}, {"s": "預防大腸直腸癌最有幫助？", "o": ["增加紅肉", "減少纖維", "增加蔬果", "大劑量 β-胡蘿蔔素"], "x": ["錯", "錯", "對", "不靠補充劑"], "a": 2, "e": "", "c": "卡 3　飲食預防", "t": "國考 105"}, {"s": "美國癌症協會對黃豆，何者錯誤？", "o": ["黃豆食物對乳癌存活者安全", "黃豆會增加停經後乳癌風險", "不建議高劑量異黃酮補充劑", "是好的植物蛋白"], "x": ["對", "錯", "對", "對"], "a": 1, "e": "", "c": "卡 3　飲食預防", "t": "國考 110"}, {"s": "癌症惡病質何者錯誤？", "o": ["骨骼肌持續流失", "一般營養支持難完全逆轉", "和發炎激素有關", "大部分發生在初期未治療前"], "x": ["對", "對", "對", "是晚期"], "a": 3, "e": "", "c": "卡 4　惡病質", "t": "國考 106"}, {"s": "何者「不是」惡病質的症狀？", "o": ["體重減輕", "肌肉萎縮", "食慾不振", "低血脂"], "x": ["是", "是", "是", "常高 TG"], "a": 3, "e": "", "c": "卡 4　惡病質", "t": "國考 104"}, {"s": "癌症代謝何者錯誤？", "o": ["糖質新生增加", "蛋白質分解增加", "胰島素阻抗", "基礎代謝率下降以保留需求"], "x": ["對", "對", "對", "那是飢餓"], "a": 3, "e": "", "c": "卡 5　代謝與味覺改變", "t": "國考 105"}, {"s": "癌症病人常排斥紅肉，因為？", "o": ["甜味閾值降低", "苦味變敏感，覺得肉苦或金屬味", "嗅覺喪失", "消化不良"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　代謝與味覺改變", "t": ""}, {"s": "Cori 循環對癌症病人的影響？", "o": ["節省能量", "耗能，體重下降", "增加肌肉合成", "降血糖"], "x": ["", "每圈淨耗 ATP", "", ""], "a": 1, "e": "", "c": "卡 5　代謝與味覺改變", "t": ""}, {"s": "放射性腸炎腹瀉的管灌病人，最適合？", "o": ["元素或預解配方", "高纖配方", "一般配方加牛奶", "天然攪打"], "x": ["好吸收", "", "乳糖", ""], "a": 0, "e": "", "c": "卡 6　放療與化療", "t": "國考 111"}, {"s": "Cisplatin 對電解質的影響？", "o": ["低血鈣", "高血鈣", "高血鎂", "高血鉀"], "x": ["也會低血鎂", "", "", ""], "a": 0, "e": "", "c": "卡 6　放療與化療", "t": "國考 107"}, {"s": "化療副作用的飲食策略，何者錯誤？", "o": ["噁心吃乾冷食物", "少量多餐", "食慾不佳多吃高油", "腹瀉補水"], "x": ["對", "對", "加重飽脹噁心", "對"], "a": 2, "e": "", "c": "卡 6　放療與化療", "t": "國考 104"}, {"s": "口腔黏膜炎，何者最不適當？", "o": ["軟、濕潤", "避燙酸辣", "用吸管", "以麩醯胺酸粉當主要蛋白質"], "x": ["適當", "適當", "適當", "單一胺基酸"], "a": 3, "e": "", "c": "卡 6　放療與化療", "t": "國考 108"}, {"s": "最容易造成鈉鉀鎂鈣吸收不良的手術？", "o": ["大腸直腸癌手術", "乳癌", "甲狀腺癌", "肺癌"], "x": ["大腸吸收水電解質", "", "", ""], "a": 0, "e": "", "c": "卡 7　手術、骨髓移植與其他", "t": "國考 109"}, {"s": "癌症骨轉移最常見的血液異常？", "o": ["低血鈣", "高血鈣", "高血鉀", "低血糖"], "x": ["", "骨頭被破壞", "", ""], "a": 1, "e": "", "c": "卡 7　手術、骨髓移植與其他", "t": "國考 104"}, {"s": "GVHD 主要攻擊的器官「不包括」？", "o": ["皮膚", "肝", "腸", "腎臟"], "x": ["", "", "", ""], "a": 3, "e": "", "c": "卡 7　手術、骨髓移植與其他", "t": ""}, {"s": "ESPEN 癌症病人蛋白質建議？", "o": ["0.6～0.8", "＞ 1.0，可到 1.5 g/kg", "2.5～3.0", "0.4"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 8　需要量與介入順序", "t": ""}, {"s": "預期多久無法進食就該考慮人工營養？", "o": ["1 天", "3 天", "7 天", "30 天"], "x": ["", "", "對", "太晚"], "a": 2, "e": "", "c": "卡 8　需要量與介入順序", "t": ""}, {"s": "噁心嘔吐的病人最適合？", "o": ["熱濃湯", "油炸", "乾的清淡蘇打餅或吐司", "飯後馬上躺"], "x": ["味道重", "", "對", ""], "a": 2, "e": "", "c": "卡 9　依症狀吃", "t": ""}, {"s": "白血球低下時可以吃？", "o": ["生魚片", "生菜沙拉", "全熟蒸蛋", "未殺菌生乳"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 9　依症狀吃", "t": ""}, {"s": "末期大腸直腸癌病人何者正確？", "o": ["一定要放鼻胃管", "一定要全靜脈營養", "依病人與家屬意願決定舒緩治療", "繼續嚴格糖尿病飲食"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 10　另類療法與末期", "t": "國考 106"}, {"s": "肺癌病人的營養與預後何者正確？", "o": ["應減重減輕呼吸負擔", "應維持體重避免肺惡病質", "限制蛋白質", "不需評估"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 10　另類療法與末期", "t": "國考 109"}];
+const KEY="dtcard08";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

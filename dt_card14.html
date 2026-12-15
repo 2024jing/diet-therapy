@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 14 章 藥物交互作用｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 14 章 藥物交互作用 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 14 章 藥物交互作用</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">基本觀念</a><a href="#p2">藥物影響營養</a><a href="#p3">食物影響藥物</a><a href="#p4">管灌給藥</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 14 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：藥物和食物走<b>同一條路（吸收、分布、代謝、排泄）</b>，所以會互相影響；記住<b>八組經典配對</b>和<b>管灌給藥的四種不相容</b>就夠了。</p>
+<h3 class="gh">4 段、7 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 基本觀念</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　ADME">卡 1 ADME</button></div></li><li><div class="rt"><b>② 藥物影響營養</b></div><div class="rc"><button type="button" class="go" data-go="卡 2　食慾與吸收">卡 2 食慾與吸收</button><button type="button" class="go" data-go="卡 3　代謝與排泄">卡 3 代謝與排泄</button></div></li><li><div class="rt"><b>③ 食物影響藥物</b></div><div class="rc"><button type="button" class="go" data-go="卡 4　吸收：螯合與空腹">卡 4 吸收：螯合與空腹</button><button type="button" class="go" data-go="卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa">卡 5 代謝：葡萄柚、MAOI、warfarin、L-dopa</button><button type="button" class="go" data-go="卡 6　排泄、酒精、老人">卡 6 排泄、酒精、老人</button></div></li><li><div class="rt"><b>④ 管灌給藥</b></div><div class="rc"><button type="button" class="go" data-go="卡 7　四種不相容">卡 7 四種不相容</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>口服、唾液、白蛋白、治療範圍窄</th><td><button type="button" class="go" data-go="卡 1　ADME">卡 1</button></td></tr><tr><th>化療藥、ranitidine、PPI、metformin、orlistat</th><td><button type="button" class="go" data-go="卡 2　食慾與吸收">卡 2</button></td></tr><tr><th>phenytoin、INH、methotrexate、利尿劑</th><td><button type="button" class="go" data-go="卡 3　代謝與排泄">卡 3</button></td></tr><tr><th>四環黴素、digoxin、高麩皮、空腹</th><td><button type="button" class="go" data-go="卡 4　吸收：螯合與空腹">卡 4</button></td></tr><tr><th>葡萄柚、MAOI、乳酪、warfarin、L-dopa、B6</th><td><button type="button" class="go" data-go="卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa">卡 5</button></td></tr><tr><th>鹼性食物、鋰鹽、酒精、老人肝質量</th><td><button type="button" class="go" data-go="卡 6　排泄、酒精、老人">卡 6</button></td></tr><tr><th>管灌給藥、磨碎、山梨醇、停灌</th><td><button type="button" class="go" data-go="卡 7　四種不相容">卡 7</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「服用 L-dopa 的帕金森氏症病人，何者錯誤？」選項有「多攝取富含 B6 的食物提高療效」</b><ol class="howto"><li>關鍵字「L-dopa」 → 卡 5</li><li>B6 讓 L-dopa 在周邊就變成多巴胺，進不了腦</li><li>所以「多吃 B6」是錯的（105 年）</li></ol><b>這一章的大陷阱</b>：L-dopa 不能多吃 B6；warfarin 不是禁綠色蔬菜而是要穩定；葡萄柚錯開時間沒用；老人肝質量是減少；鹼性食物讓弱鹼藥再吸收增加；緩釋錠不能磨。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="30" width="105" height="70" rx="12" fill="#fde68a"/><text x="62" y="54" fill="#78350f" font-weight="700">吸收 A</text><text x="62" y="72" fill="#78350f" font-size="11">胃腸 pH、排空</text><text x="62" y="88" fill="#78350f" font-size="11">螯合、纖維</text>
+<rect x="125" y="30" width="105" height="70" rx="12" fill="#bfdbfe"/><text x="177" y="54" fill="#1e3a8a" font-weight="700">分布 D</text><text x="177" y="72" fill="#1e3a8a" font-size="11">白蛋白結合</text><text x="177" y="88" fill="#1e3a8a" font-size="11">體脂、體水</text>
+<rect x="240" y="30" width="105" height="70" rx="12" fill="#fecaca"/><text x="292" y="54" fill="#7f1d1d" font-weight="700">代謝 M</text><text x="292" y="72" fill="#7f1d1d" font-size="11">肝臟 CYP 酵素</text><text x="292" y="88" fill="#7f1d1d" font-size="11">葡萄柚、燒烤</text>
+<rect x="355" y="30" width="115" height="70" rx="12" fill="#bbf7d0"/><text x="412" y="54" fill="#14532d" font-weight="700">排泄 E</text><text x="412" y="72" fill="#14532d" font-size="11">腎臟、尿液 pH</text><text x="412" y="88" fill="#14532d" font-size="11">鈉與鋰鹽</text>
+<path d="M115 65h10M230 65h10M345 65h10" stroke="#374151" stroke-width="2"/>
+<text x="240" y="130" fill="#374151">藥物 → 營養：食慾、吸收、代謝、排泄營養素（14.2）</text>
+<text x="240" y="152" fill="#374151">食物 → 藥物：改變吸收、代謝、排泄，藥效變強或變弱（14.3）</text>
+<text x="240" y="174" fill="#374151">管灌：物理性、製藥性、生理性、藥物動力性不相容（14.4）</text>
+</g></svg></div>
+<h2 id="p1">① 基本觀念</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　ADME">卡 1　ADME</h3></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>藥物像<b>搭車旅行</b>：上車（吸收）、坐位子（分布，白蛋白是座位）、轉運站（肝臟代謝）、下車（腎臟排出）</td></tr><tr><th>口服</th><td><b>最容易</b>和食物交互作用 <span class="q">106 年</span></td></tr><tr><th>吸收</th><td>胃排空、pH、蠕動、血流；<b>唾液量</b>最不影響 <span class="q">106 年</span></td></tr><tr><th>分布</th><td><b>白蛋白低</b> → 游離藥 ↑、作用和毒性 ↑</td></tr><tr><th>代謝</th><td>肝臟 <b>CYP</b>；首渡效應</td></tr><tr><th>治療範圍窄</th><td>warfarin、digoxin、phenytoin、theophylline、鋰鹽、cyclosporine</td></tr></table></div></div><h2 id="p2">② 藥物影響營養</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　食慾與吸收">卡 2　食慾與吸收</h3></div><div class="pane ptext"><table class="card"><tr><th>增加食慾</th><td>類固醇、<b>megestrol</b>、cyproheptadine、抗精神病藥</td></tr><tr><th>降低食慾</th><td>化療、digoxin、methylphenidate、GLP-1</td></tr><tr><th>化療藥</th><td>傷腸黏膜，<b>最易影響吸收</b> <span class="q">105 年</span></td></tr><tr><th>PPI、H2 阻斷劑</th><td><b>減少胃酸</b> <span class="q">110 年</span> → <b>B12、鐵、鈣</b></td></tr><tr><th>metformin</th><td><b>B12</b></td></tr><tr><th>cholestyramine、orlistat</th><td><b>脂溶性維生素</b></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　代謝與排泄">卡 3　代謝與排泄</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>抗癲癇缺 D 和葉酸、INH 缺 B6、MTX 抗葉酸、利尿劑丟鉀鎂</b></td></tr><tr><th>抗癲癇藥</th><td>phenytoin → <b>維生素 D、葉酸</b></td></tr><tr><th>INH</th><td><b>B6</b></td></tr><tr><th>methotrexate</th><td>葉酸拮抗劑</td></tr><tr><th>利尿劑</th><td>環利尿劑、thiazide → <b>低鉀、低鎂</b>；保鉀利尿劑、ACEI → <b>高鉀</b>（不用低鈉鹽）</td></tr><tr><th>類固醇</th><td>留鈉排鉀、骨鬆、高血糖、肌肉分解</td></tr></table></div></div><h2 id="p3">③ 食物影響藥物</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　吸收：螯合與空腹">卡 4　吸收：螯合與空腹</h3></div><div class="pane ptext"><table class="card"><tr><th>螯合</th><td><b>四環黴素、quinolone</b> ⟂ 牛奶、鈣、鐵、制酸劑（間隔 2 小時）</td></tr><tr><th>digoxin</th><td><b>高麩皮</b> → 藥效下降 <span class="q">104 年</span></td></tr><tr><th>空腹吃</th><td>甲狀腺素、雙磷酸鹽、INH、rifampin、鐵劑</td></tr><tr><th>隨餐吃</th><td>碳酸鈣、metformin、NSAIDs、類固醇、脂溶性藥</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa">卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>葡萄柚</th><td>抑制<b>小腸 CYP3A4</b> → felodipine、simvastatin、cyclosporine 濃度 ↑；持續 24～72 h，錯開沒用</td></tr><tr><th>MAOI＋酪胺</th><td>陳年起司、醃燻肉、醬油 → <b>高血壓危象</b> <span class="q">104 年</span></td></tr><tr><th>warfarin</th><td><b>維生素 K</b> <span class="q">111 年</span>；綠色蔬菜<b>量要穩定</b>，不是禁止</td></tr><tr><th>L-dopa</th><td><b>避免過量 B6</b> <span class="q">104、108 年</span>（多吃 B6 是錯的 <span class="q">105 年</span>）；蛋白質競爭 → 飯前吃</td></tr><tr><th>誘導代謝</th><td>炭烤、十字花科 → theophylline ↓</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="40" width="100" height="56" rx="10" fill="#fde68a"/><text x="60" y="64" fill="#78350f" font-weight="700">口服藥</text><text x="60" y="82" fill="#78350f" font-size="11">如 felodipine</text>
+<rect x="140" y="30" width="150" height="76" rx="10" fill="#fecaca"/><text x="215" y="52" fill="#7f1d1d" font-weight="700">小腸細胞 CYP3A4</text><text x="215" y="70" fill="#7f1d1d" font-size="11">平常：先代謝掉一大部分</text><text x="215" y="88" fill="#7f1d1d" font-size="11">葡萄柚：酵素被抑制</text>
+<rect x="320" y="40" width="150" height="56" rx="10" fill="#c4b5fd"/><text x="395" y="64" fill="#3b0764" font-weight="700">進入血液的藥量 ↑↑</text><text x="395" y="82" fill="#3b0764" font-size="11">低血壓、肌肉病變、中毒</text>
+<path d="M110 68h30M290 68h30" stroke="#374151" stroke-width="2"/>
+<rect x="140" y="130" width="150" height="40" rx="10" fill="#fef9c3"/><text x="215" y="148" fill="#713f12" font-weight="700">葡萄柚（呋喃香豆素）</text><text x="215" y="163" fill="#713f12" font-size="11">作用持續 24～72 小時</text>
+<path d="M215 130V106" stroke="#dc2626" stroke-width="2.5"/><text x="240" y="122" fill="#dc2626" font-size="11">抑制</text>
+<text x="395" y="150" fill="#374151" font-size="11">錯開時間沒有用，</text><text x="395" y="166" fill="#374151" font-size="11">服藥期間避免吃</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　排泄、酒精、老人">卡 6　排泄、酒精、老人</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>尿液 pH</th><td><b>未解離才再吸收</b>；鹼性食物 → 弱鹼性藥<b>再吸收增加</b> <span class="q">106 年</span></td></tr><tr><th>鋰鹽</th><td><b>低鈉、脫水 → 鋰中毒</b>；鈉和水要穩定</td></tr><tr><th>酒精</th><td>metronidazole → <b>類戒酒反應</b>；胰島素 → 低血糖；acetaminophen → 肝毒</td></tr><tr><th>老人</th><td>多重用藥；<b>肝質量和血流減少</b>（增加是錯的） <span class="q">109 年</span>、腎功能 ↓、白蛋白 ↓</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 170">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="20" width="220" height="130" rx="12" fill="#dbeafe"/><text x="120" y="44" fill="#1e3a8a" font-weight="700">鹼性尿（多蔬果、牛奶）</text><text x="120" y="70" fill="#1e3a8a">弱鹼性藥：不解離</text><text x="120" y="88" fill="#1e3a8a" font-weight="700">→ 再吸收 ↑、作用延長</text><text x="120" y="114" fill="#1e3a8a">弱酸性藥（阿斯匹靈）：解離</text><text x="120" y="132" fill="#1e3a8a" font-weight="700">→ 排出 ↑</text>
+<rect x="250" y="20" width="220" height="130" rx="12" fill="#fee2e2"/><text x="360" y="44" fill="#7f1d1d" font-weight="700">酸性尿（多肉、蛋、穀類）</text><text x="360" y="70" fill="#7f1d1d">弱酸性藥：不解離</text><text x="360" y="88" fill="#7f1d1d" font-weight="700">→ 再吸收 ↑</text><text x="360" y="114" fill="#7f1d1d">弱鹼性藥：解離</text><text x="360" y="132" fill="#7f1d1d" font-weight="700">→ 排出 ↑</text>
+<text x="240" y="166" fill="#374151" font-size="11">原則：不帶電（未解離）的形式才能被腎小管再吸收</text>
+</g></svg></div></div></div><h2 id="p4">④ 管灌給藥</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　四種不相容">卡 7　四種不相容</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>結塊是物理、磨錯是製藥、拉肚子是生理、看不出來是動力</b></td></tr><tr><th>物理性</th><td>混合後<b>結塊沉澱塞管</b> → 不和配方混合、前後沖水</td></tr><tr><th>製藥性</th><td><b>磨碎緩釋錠、腸溶錠</b> → 改液體劑型，問藥師</td></tr><tr><th>生理性</th><td><b>山梨醇、高滲透壓</b>液體藥 → 腹瀉（先查藥）</td></tr><tr><th>藥物動力性</th><td><b>phenytoin</b> 和配方結合 → <b>停灌前後 1～2 h</b>、測濃度；quinolone、warfarin</td></tr><tr><th>給藥步驟</th><td>停灌 → 沖 15～30 mL → 一藥一次、中間沖水 → 最後沖水 → 不加入灌食袋</td></tr></table></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">空腹 vs 隨餐</p><table><tbody><tr><th>空腹</th><td>甲狀腺素、雙磷酸鹽、INH、rifampin、鐵劑</td></tr><tr><th>隨餐</th><td>碳酸鈣、metformin、NSAIDs、類固醇</td></tr></tbody></table></div><div class="pair"><p class="pt">抑制 vs 誘導代謝</p><table><tbody><tr><th>抑制（濃度 ↑）</th><td><b>葡萄柚</b>（CYP3A4）</td></tr><tr><th>誘導（濃度 ↓）</th><td><b>炭烤、十字花科</b>（CYP1A2）、聖約翰草</td></tr></tbody></table></div><div class="pair"><p class="pt">四種不相容</p><table><tbody><tr><th>看得到</th><td>物理性（結塊）</td></tr><tr><th>看不到</th><td>藥物動力性（濃度下降）</td></tr></tbody></table></div><div class="pair"><p class="pt">MAOI vs warfarin</p><table><tbody><tr><th>MAOI</th><td>避<b>酪胺</b>（發酵陳化食物）→ 高血壓</td></tr><tr><th>warfarin</th><td><b>維生素 K 穩定</b> → 避免血栓或出血</td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="pharmaco"><span class="rt r1">pharmaco-</span>藥</button><button type="button" class="rchip" data-root="kinetic"><span class="rt r2">-kinetic</span>動力</button><button type="button" class="rchip" data-root="dynamic"><span class="rt r3">-dynamic</span>作用</button><button type="button" class="rchip" data-root="anti"><span class="rt r4">anti-</span>對抗</button><button type="button" class="rchip" data-root="poly"><span class="rt r5">poly-</span>多</button><button type="button" class="rchip" data-root="bio"><span class="rt r6">bio-</span>生物</button><button type="button" class="rchip" data-root="avail"><span class="rt r7">-avail</span>可用</button><button type="button" class="rchip" data-root="incompat"><span class="rt r8">incompat</span>不相容</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>基本觀念</h3><dl class="vocab"><div data-w="pharmacokinetics" data-roots="pharmaco,kinetic"><dt><span class="vw"><span class="rt r1">pharmaco</span><span class="rt r2">kinetic</span>s</span><button type="button" class="say" aria-label="念 pharmacokinetics" data-say="pharmacokinetics">🔊</button></dt><dd class="zh">藥物動力學</dd><dd class="hint">點一下看中文</dd><dd class="nt">ADME</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="pharmacodynamics" data-roots="pharmaco,dynamic"><dt><span class="vw"><span class="rt r1">pharmaco</span><span class="rt r3">dynamic</span>s</span><button type="button" class="say" aria-label="念 pharmacodynamics" data-say="pharmacodynamics">🔊</button></dt><dd class="zh">藥效學</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="bioavailability" data-roots="bio,avail"><dt><span class="vw"><span class="rt r6">bio</span><span class="rt r7">avail</span>ability</span><button type="button" class="say" aria-label="念 bioavailability" data-say="bioavailability">🔊</button></dt><dd class="zh">生體可用率</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="first-pass effect" data-roots=""><dt><span class="vw">first-pass effect</span><button type="button" class="say" aria-label="念 first-pass effect" data-say="first-pass effect">🔊</button></dt><dd class="zh">首渡效應</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="polypharmacy" data-roots="poly"><dt><span class="vw"><span class="rt r5">poly</span>pharmacy</span><button type="button" class="say" aria-label="念 polypharmacy" data-say="polypharmacy">🔊</button></dt><dd class="zh">多重用藥</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>交互作用</h3><dl class="vocab"><div data-w="chelation" data-roots=""><dt><span class="vw">chelation</span><button type="button" class="say" aria-label="念 chelation" data-say="chelation">🔊</button></dt><dd class="zh">螯合</dd><dd class="hint">點一下看中文</dd><dd class="nt">四環黴素＋鈣</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cytochrome P450" data-roots=""><dt><span class="vw">cytochrome P450</span><button type="button" class="say" aria-label="念 cytochrome P450" data-say="cytochrome P450">🔊</button></dt><dd class="zh">細胞色素 P450</dd><dd class="hint">點一下看中文</dd><dd class="nt">CYP</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="monoamine oxidase inhibitor" data-roots=""><dt><span class="vw">monoamine oxidase inhibitor</span><button type="button" class="say" aria-label="念 monoamine oxidase inhibitor" data-say="monoamine oxidase inhibitor">🔊</button></dt><dd class="zh">單胺氧化酶抑制劑</dd><dd class="hint">點一下看中文</dd><dd class="nt">MAOI</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="tyramine" data-roots=""><dt><span class="vw">tyramine</span><button type="button" class="say" aria-label="念 tyramine" data-say="tyramine">🔊</button></dt><dd class="zh">酪胺</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="anticoagulant" data-roots="anti"><dt><span class="vw"><span class="rt r4">anti</span>coagulant</span><button type="button" class="say" aria-label="念 anticoagulant" data-say="anticoagulant">🔊</button></dt><dd class="zh">抗凝血劑</dd><dd class="hint">點一下看中文</dd><dd class="nt">warfarin</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="anticonvulsant" data-roots="anti"><dt><span class="vw"><span class="rt r4">anti</span>convulsant</span><button type="button" class="say" aria-label="念 anticonvulsant" data-say="anticonvulsant">🔊</button></dt><dd class="zh">抗癲癇藥</dd><dd class="hint">點一下看中文</dd><dd class="nt">phenytoin</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="diuretic" data-roots=""><dt><span class="vw">diuretic</span><button type="button" class="say" aria-label="念 diuretic" data-say="diuretic">🔊</button></dt><dd class="zh">利尿劑</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="disulfiram-like reaction" data-roots=""><dt><span class="vw">disulfiram-like reaction</span><button type="button" class="say" aria-label="念 disulfiram-like reaction" data-say="disulfiram-like reaction">🔊</button></dt><dd class="zh">類戒酒反應</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>管灌給藥</h3><dl class="vocab"><div data-w="physical incompatibility" data-roots="incompat"><dt><span class="vw">physical <span class="rt r8">incompat</span>ibility</span><button type="button" class="say" aria-label="念 physical incompatibility" data-say="physical incompatibility">🔊</button></dt><dd class="zh">物理性不相容</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="pharmaceutical incompatibility" data-roots="incompat"><dt><span class="vw">pharmaceutical <span class="rt r8">incompat</span>ibility</span><button type="button" class="say" aria-label="念 pharmaceutical incompatibility" data-say="pharmaceutical incompatibility">🔊</button></dt><dd class="zh">製藥性不相容</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="physiologic incompatibility" data-roots="incompat"><dt><span class="vw">physiologic <span class="rt r8">incompat</span>ibility</span><button type="button" class="say" aria-label="念 physiologic incompatibility" data-say="physiologic incompatibility">🔊</button></dt><dd class="zh">生理性不相容</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="pharmacokinetic incompatibility" data-roots="pharmaco,kinetic,incompat"><dt><span class="vw"><span class="rt r1">pharmaco</span><span class="rt r2">kinetic</span> <span class="rt r8">incompat</span>ibility</span><button type="button" class="say" aria-label="念 pharmacokinetic incompatibility" data-say="pharmacokinetic incompatibility">🔊</button></dt><dd class="zh">藥物動力性不相容</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="enteric-coated" data-roots=""><dt><span class="vw">enteric-coated</span><button type="button" class="say" aria-label="念 enteric-coated" data-say="enteric-coated">🔊</button></dt><dd class="zh">腸溶的</dd><dd class="hint">點一下看中文</dd><dd class="nt">不可磨碎</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="extended-release" data-roots=""><dt><span class="vw">extended-release</span><button type="button" class="say" aria-label="念 extended-release" data-say="extended-release">🔊</button></dt><dd class="zh">緩釋的</dd><dd class="hint">點一下看中文</dd><dd class="nt">不可磨碎</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch14.html">← 回到第 14 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 14 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "最易和食物交互作用的給藥途徑？", "o": ["靜脈", "口服", "肌肉", "吸入"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　ADME", "t": "國考 106"}, {"s": "最不影響腸道藥物吸收的是？", "o": ["胃排空", "腸道 pH", "腸道血流", "唾液量"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 1　ADME", "t": "國考 106"}, {"s": "白蛋白低時，高結合率藥物會？", "o": ["作用減弱", "游離量增加，作用毒性變強", "不受影響", "排出增加"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　ADME", "t": ""}, {"s": "最容易造成營養素吸收問題的藥物？", "o": ["降血壓藥", "化療藥物", "維生素", "安眠藥"], "x": ["", "傷黏膜", "", ""], "a": 1, "e": "", "c": "卡 2　食慾與吸收", "t": "國考 105"}, {"s": "ranitidine 的機轉？", "o": ["中和胃酸", "減少胃酸生成", "保護黏膜", "促進排空"], "x": ["制酸劑", "H2 阻斷劑", "", ""], "a": 1, "e": "", "c": "卡 2　食慾與吸收", "t": "國考 110"}, {"s": "長期 PPI 最可能缺乏？", "o": ["C", "B12", "K", "鈉"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 2　食慾與吸收", "t": ""}, {"s": "長期服用 phenytoin 易缺乏？", "o": ["A、C", "D、葉酸", "B12、鐵", "鈉"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 3　代謝與排泄", "t": ""}, {"s": "furosemide 常造成？", "o": ["高鉀", "低鉀低鎂", "高鈣", "高鈉"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 3　代謝與排泄", "t": ""}, {"s": "服用四環黴素應避免同時？", "o": ["白開水", "白飯", "牛奶和鈣片", "蘋果"], "x": ["", "", "螯合", ""], "a": 2, "e": "", "c": "卡 4　吸收：螯合與空腹", "t": ""}, {"s": "digoxin 和哪一種飲食一起吃藥效下降？", "o": ["高蛋白", "高麩皮", "低鈉", "高脂"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 4　吸收：螯合與空腹", "t": "國考 104"}, {"s": "葡萄柚使藥物濃度上升的機轉？", "o": ["增加腎排泄", "抑制小腸 CYP3A4", "螯合", "增加胃酸"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": ""}, {"s": "MAOI 時避陳年乳酪臘腸，是為了防？", "o": ["低血糖", "高血壓", "低鉀", "腹瀉"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": "國考 104"}, {"s": "服用 warfarin 要注意？", "o": ["C", "B12", "鐵", "維生素 K"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": "國考 111"}, {"s": "warfarin 病人吃綠色蔬菜的正確做法？", "o": ["完全不吃", "越多越好", "每天量要穩定", "只生吃"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": ""}, {"s": "L-dopa 不宜過量的維生素？", "o": ["A", "C", "B6", "D"], "x": ["", "", "周邊脫羧", ""], "a": 2, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": "國考 104、108"}, {"s": "L-dopa 何者錯誤？", "o": ["飯前吃較好", "蛋白質競爭吸收", "多吃 B6 提高療效", "用於帕金森"], "x": ["", "", "錯", ""], "a": 2, "e": "", "c": "卡 5　代謝：葡萄柚、MAOI、warfarin、L-dopa", "t": "國考 105"}, {"s": "鹼性食物對弱鹼性藥的腎臟排泄？", "o": ["增加排泄", "增加再吸收", "不影響", "增加代謝"], "x": ["", "未解離", "", ""], "a": 1, "e": "", "c": "卡 6　排泄、酒精、老人", "t": "國考 106"}, {"s": "鋰鹽病人突然低鈉飲食？", "o": ["藥效下降", "鋰滯留中毒", "高鉀", "低血糖"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 6　排泄、酒精、老人", "t": ""}, {"s": "metronidazole 期間喝酒？", "o": ["高血壓危象", "類戒酒反應", "低鉀", "出血"], "x": ["MAOI", "對", "", ""], "a": 1, "e": "", "c": "卡 6　排泄、酒精、老人", "t": ""}, {"s": "老人交互作用風險高，何者錯誤？", "o": ["多重用藥", "腎功能下降", "體水減少", "肝質量增加"], "x": ["", "", "", "是減少"], "a": 3, "e": "", "c": "卡 6　排泄、酒精、老人", "t": "國考 109"}, {"s": "藥物和配方混合結塊塞管屬於？", "o": ["物理性", "製藥性", "生理性", "藥物動力性"], "x": ["對", "", "", ""], "a": 0, "e": "", "c": "卡 7　四種不相容", "t": ""}, {"s": "磨碎緩釋錠管灌屬於？", "o": ["物理性", "製藥性", "生理性", "藥物動力性"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 7　四種不相容", "t": ""}, {"s": "液體藥的山梨醇造成腹瀉屬於？", "o": ["物理性", "製藥性", "生理性", "藥物動力性"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 7　四種不相容", "t": ""}, {"s": "管灌病人服 phenytoin 正確做法？", "o": ["加入灌食袋", "給藥前後停灌 1～2 小時並測濃度", "一起連續灌", "不需調整"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 7　四種不相容", "t": ""}];
+const KEY="dtcard14";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

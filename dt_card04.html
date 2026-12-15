@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 4 章 心血管疾病｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 4 章 心血管疾病 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 4 章 心血管疾病</h1>
+<nav><a href="#guide">導讀</a><a href="#p1">高血壓</a><a href="#p2">血脂與冠心病</a><a href="#p3">心衰竭與移植</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 4 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：高血壓靠<b>限鈉、DASH、減重</b>；高血脂看<b>脂蛋白</b>，降 LDL 靠<b>少飽和與反式脂肪、多纖維</b>；心衰竭<b>限鈉限水、防惡病質</b>；心臟移植後注意類固醇副作用。</p>
+<h3 class="gh">3 段、7 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 高血壓</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　定義與機轉">卡 1 定義與機轉</button><button type="button" class="go" data-go="卡 2　飲食治療">卡 2 飲食治療</button></div></li><li><div class="rt"><b>② 血脂與冠心病</b></div><div class="rc"><button type="button" class="go" data-go="卡 3　脂蛋白">卡 3 脂蛋白</button><button type="button" class="go" data-go="卡 4　影響血脂的飲食">卡 4 影響血脂的飲食</button><button type="button" class="go" data-go="卡 5　動脈粥狀硬化">卡 5 動脈粥狀硬化</button></div></li><li><div class="rt"><b>③ 心衰竭與移植</b></div><div class="rc"><button type="button" class="go" data-go="卡 6　心臟衰竭">卡 6 心臟衰竭</button><button type="button" class="go" data-go="卡 7　心臟移植">卡 7 心臟移植</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>130/80、722、RAAS、左心室</th><td><button type="button" class="go" data-go="卡 1　定義與機轉">卡 1</button></td></tr><tr><th>鈉、DASH、低鈉鹽、醬油換算</th><td><button type="button" class="go" data-go="卡 2　飲食治療">卡 2</button></td></tr><tr><th>乳糜微粒、VLDL、LDL、HDL、apoC-II</th><td><button type="button" class="go" data-go="卡 3　脂蛋白">卡 3</button></td></tr><tr><th>反式脂肪、植物固醇、TLC、statin</th><td><button type="button" class="go" data-go="卡 4　影響血脂的飲食">卡 4</button></td></tr><tr><th>泡沫細胞、脂肪紋、危險因子</th><td><button type="button" class="go" data-go="卡 5　動脈粥狀硬化">卡 5</button></td></tr><tr><th>心衰竭、限水、惡病質、乳糜胸</th><td><button type="button" class="go" data-go="卡 6　心臟衰竭">卡 6</button></td></tr><tr><th>心臟移植、類固醇、體重</th><td><button type="button" class="go" data-go="卡 7　心臟移植">卡 7</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「活化脂蛋白脂解酶（LPL）的表面蛋白？」</b><ol class="howto"><li>關鍵字「LPL、表面蛋白」 → 卡 3</li><li>apoC-II 活化 LPL；apoA-I 活化 LCAT</li><li>答案：<b>apoC-II</b></li></ol><b>這一章的大陷阱</b>：反式脂肪升 LDL 又降 HDL；乳糜微粒載的是吃進來的 TG；心衰竭體重突然增加是水；心臟移植後是體重增加；ACEI 不用低鈉鹽。</div>
+</section>
+
+<h2 id="p1">① 高血壓</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　定義與機轉">卡 1　定義與機轉</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>切點</th><td>2022 台灣：<b>≥ 130/80</b>（舊 140/90）；居家「<b>722</b>」量</td></tr><tr><th>RAAS</th><td>腎素 → 血管收縮素 II → 醛固酮：<b>收縮血管、留鈉留水</b></td></tr><tr><th>原發性</th><td>約 90～95%</td></tr><tr><th>併發症</th><td><b>左心室肥大</b>、中風、腎病、視網膜</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/></marker></defs>
+    <rect x="10" y="10" width="140" height="38" rx="8" fill="#fde68a"/><text x="80" y="34" font-size="13" text-anchor="middle" fill="#78350f">血壓下降、腎血流少</text>
+    <line x1="80" y1="48" x2="80" y2="68" stroke="#6b7280" marker-end="url(#ar)"/>
+    <rect x="10" y="70" width="140" height="38" rx="8" fill="#fecaca"/><text x="80" y="94" font-size="13" text-anchor="middle" fill="#7f1d1d">腎臟分泌腎素</text>
+    <line x1="150" y1="89" x2="180" y2="89" stroke="#6b7280" marker-end="url(#ar)"/>
+    <rect x="182" y="70" width="130" height="38" rx="8" fill="#e5e7eb"/><text x="247" y="88" font-size="12" text-anchor="middle" fill="#374151">血管收縮素原（肝）</text><text x="247" y="102" font-size="12" text-anchor="middle" fill="#374151">→ 血管收縮素 I</text>
+    <line x1="312" y1="89" x2="338" y2="89" stroke="#6b7280" marker-end="url(#ar)"/>
+    <text x="325" y="80" font-size="11" text-anchor="middle" fill="#2563eb">ACE</text>
+    <rect x="340" y="70" width="130" height="38" rx="8" fill="#fca5a5"/><text x="405" y="94" font-size="13" text-anchor="middle" fill="#7f1d1d">血管收縮素 II</text>
+    <line x1="380" y1="108" x2="330" y2="150" stroke="#6b7280" marker-end="url(#ar)"/>
+    <line x1="430" y1="108" x2="430" y2="150" stroke="#6b7280" marker-end="url(#ar)"/>
+    <rect x="230" y="152" width="130" height="38" rx="8" fill="#bfdbfe"/><text x="295" y="176" font-size="13" text-anchor="middle" fill="#1e3a8a">血管收縮 → 阻力↑</text>
+    <rect x="370" y="152" width="105" height="38" rx="8" fill="#bfdbfe"/><text x="422" y="170" font-size="12" text-anchor="middle" fill="#1e3a8a">腎上腺分泌</text><text x="422" y="184" font-size="12" text-anchor="middle" fill="#1e3a8a">醛固酮</text>
+    <line x1="422" y1="190" x2="422" y2="208" stroke="#6b7280" marker-end="url(#ar)"/>
+    <rect x="330" y="210" width="145" height="38" rx="8" fill="#bbf7d0"/><text x="402" y="234" font-size="12" text-anchor="middle" fill="#14532d">腎臟留鈉留水 → 血量↑</text>
+    <rect x="10" y="152" width="200" height="96" rx="8" fill="#f3f4f6"/>
+    <text x="20" y="174" font-size="12" fill="#374151">藥物怎麼打斷這條路：</text>
+    <text x="20" y="194" font-size="12" fill="#374151">・ACEI：擋住 ACE</text>
+    <text x="20" y="212" font-size="12" fill="#374151">・ARB：擋住血管收縮素 II 受體</text>
+    <text x="20" y="230" font-size="12" fill="#374151">・兩者都會讓血鉀升高</text>
+  </svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　飲食治療">卡 2　飲食治療</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>減重、限鈉、DASH、限酒、運動</b></td></tr><tr><th>鈉</th><td>1 g 鹽 ≈ <b>400 mg 鈉</b>；6 g 鹽 ≈ 2,400 mg</td></tr><tr><th>DASH</th><td><b>蔬果多、低脂乳品、全穀</b>；鉀鈣鎂纖維多</td></tr><tr><th>換算</th><td>1 g 鹽＝6 mL 醬油＝3 g 味精（臺大）</td></tr><tr><th>ACEI／保鉀利尿劑</th><td><b>高鉀</b>，不用低鈉鹽</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <g font-size="12">
+    <text x="240" y="16" text-anchor="middle" fill="#374151" font-weight="bold">每 100 公克食物的鈉含量（mg）</text>
+    <g fill="#374151" text-anchor="end">
+    <text x="96" y="42">臘肉</text><text x="96" y="66">雞絲麵</text><text x="96" y="90">罐頭醬瓜</text><text x="96" y="114">火腿</text><text x="96" y="138">香腸</text><text x="96" y="162">醃蘿蔔</text><text x="96" y="186">油麵</text>
+    <text x="96" y="214">雞胸肉</text><text x="96" y="238">高麗菜</text><text x="96" y="262">五穀米</text></g>
+    <g fill="#f87171">
+    <rect x="102" y="30" width="330" height="16"/><rect x="102" y="54" width="251" height="16"/><rect x="102" y="78" width="157" height="16"/><rect x="102" y="102" width="123" height="16"/><rect x="102" y="126" width="105" height="16"/><rect x="102" y="150" width="85" height="16"/><rect x="102" y="174" width="73" height="16"/></g>
+    <g fill="#4ade80"><rect x="102" y="202" width="7" height="16"/><rect x="102" y="226" width="2" height="16"/><rect x="102" y="250" width="1" height="16"/></g>
+    <g fill="#374151"><text x="436" y="43">3,220</text><text x="357" y="67">2,450</text><text x="263" y="91">1,530</text><text x="229" y="115">1,200</text><text x="211" y="139">1,026</text><text x="191" y="163">830</text><text x="179" y="187">712</text>
+    <text x="114" y="215">67</text><text x="110" y="239">11</text><text x="108" y="263">2</text></g>
+    </g>
+  </svg></div></div></div><h2 id="p2">② 血脂與冠心病</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　脂蛋白">卡 3　脂蛋白</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>脂蛋白是<b>貨車</b>：乳糜微粒載吃進來的油、VLDL 載肝臟做的油、LDL 把膽固醇<b>送出去</b>、HDL <b>收回來</b></td></tr><tr><th>乳糜微粒</th><td>最大、密度最低、運<b>飲食 TG</b></td></tr><tr><th>VLDL</th><td>運<b>肝臟合成的 TG</b></td></tr><tr><th>LDL</th><td>送膽固醇到周邊（壞）</td></tr><tr><th>HDL</th><td><b>逆向運輸</b>回肝（好）</td></tr><tr><th>表面蛋白</th><td><b>apoC-II 活化 LPL</b>、apoA-I 活化 LCAT、apoB-100 是 LDL 的</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <circle cx="60" cy="90" r="50" fill="#fde68a" stroke="#d97706"/><text x="60" y="86" font-size="13" text-anchor="middle" fill="#78350f" font-weight="bold">CM</text><text x="60" y="104" font-size="11" text-anchor="middle" fill="#78350f">TG 最多</text>
+    <circle cx="160" cy="90" r="32" fill="#fef3c7" stroke="#d97706"/><text x="160" y="86" font-size="13" text-anchor="middle" fill="#78350f" font-weight="bold">VLDL</text><text x="160" y="102" font-size="11" text-anchor="middle" fill="#78350f">內源 TG</text>
+    <circle cx="235" cy="90" r="22" fill="#fee2e2" stroke="#dc2626"/><text x="235" y="94" font-size="12" text-anchor="middle" fill="#7f1d1d">IDL</text>
+    <circle cx="300" cy="90" r="18" fill="#fca5a5" stroke="#dc2626"/><text x="300" y="94" font-size="12" text-anchor="middle" fill="#7f1d1d" font-weight="bold">LDL</text>
+    <circle cx="365" cy="90" r="11" fill="#bbf7d0" stroke="#16a34a"/><text x="365" y="122" font-size="12" text-anchor="middle" fill="#14532d" font-weight="bold">HDL</text>
+    <line x1="20" y1="160" x2="440" y2="160" stroke="#6b7280" marker-end="url(#ar2)"/>
+    <defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/></marker></defs>
+    <text x="230" y="180" font-size="12" text-anchor="middle" fill="#374151">密度越來越高、蛋白質比例越來越多、顆粒越來越小</text>
+    <text x="60" y="210" font-size="11" text-anchor="middle" fill="#374151">apoB-48</text>
+    <text x="160" y="210" font-size="11" text-anchor="middle" fill="#374151">apoB-100</text>
+    <text x="300" y="210" font-size="11" text-anchor="middle" fill="#374151">apoB-100</text>
+    <text x="365" y="210" font-size="11" text-anchor="middle" fill="#374151">apoA-I</text>
+    <text x="470" y="146" font-size="11" text-anchor="end" fill="#6b7280">（圖中大小只示意）</text>
+  </svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　影響血脂的飲食">卡 4　影響血脂的飲食</h3></div><div class="pane ptext"><table class="card"><tr><th>升 LDL</th><td><b>飽和脂肪、反式脂肪</b>（反式還降 HDL）</td></tr><tr><th>降 LDL</th><td><b>水溶性纖維、植物固醇</b>、單元不飽和脂肪</td></tr><tr><th>降 TG</th><td><b>ω-3</b>、減糖減酒減重</td></tr><tr><th>TLC 飲食</th><td>飽和脂肪 ＜ <b>7%</b></td></tr><tr><th>Statin</th><td>抑制 <b>HMG-CoA 還原酶</b>；不配葡萄柚</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　動脈粥狀硬化">卡 5　動脈粥狀硬化</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>過程</th><td>LDL 進血管壁被氧化 → 巨噬細胞吞 → <b>泡沫細胞</b> → 脂肪紋 → 斑塊</td></tr><tr><th>危險因子</th><td>吸菸、高血壓、糖尿病、LDL 高、HDL 低、年齡、家族史</td></tr><tr><th>保護</th><td>HDL ≥ 60</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 190" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <defs><marker id="ar3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/></marker></defs>
+    <g font-size="12" text-anchor="middle">
+    <rect x="5" y="20" width="85" height="60" rx="8" fill="#e0f2fe"/><text x="47" y="44" fill="#0c4a6e">① 內皮受損</text><text x="47" y="62" fill="#0c4a6e" font-size="10">高血壓、菸、糖</text>
+    <line x1="90" y1="50" x2="100" y2="50" stroke="#6b7280" marker-end="url(#ar3)"/>
+    <rect x="102" y="20" width="85" height="60" rx="8" fill="#fee2e2"/><text x="144" y="44" fill="#7f1d1d">② LDL 進入</text><text x="144" y="62" fill="#7f1d1d" font-size="10">被氧化</text>
+    <line x1="187" y1="50" x2="197" y2="50" stroke="#6b7280" marker-end="url(#ar3)"/>
+    <rect x="199" y="20" width="85" height="60" rx="8" fill="#fef3c7"/><text x="241" y="44" fill="#78350f">③ 泡沫細胞</text><text x="241" y="62" fill="#78350f" font-size="10">巨噬細胞吞 ox-LDL</text>
+    <line x1="284" y1="50" x2="294" y2="50" stroke="#6b7280" marker-end="url(#ar3)"/>
+    <rect x="296" y="20" width="85" height="60" rx="8" fill="#fde68a"/><text x="338" y="44" fill="#78350f">④ 脂肪紋</text><text x="338" y="62" fill="#78350f" font-size="10">年輕時就出現</text>
+    <line x1="381" y1="50" x2="391" y2="50" stroke="#6b7280" marker-end="url(#ar3)"/>
+    <rect x="393" y="20" width="82" height="60" rx="8" fill="#fdba74"/><text x="434" y="44" fill="#7c2d12">⑤ 纖維斑塊</text><text x="434" y="62" fill="#7c2d12" font-size="10">平滑肌、纖維帽</text>
+    <line x1="434" y1="80" x2="434" y2="110" stroke="#6b7280" marker-end="url(#ar3)"/>
+    <rect x="300" y="112" width="175" height="60" rx="8" fill="#fca5a5"/><text x="387" y="136" fill="#7f1d1d">⑥ 斑塊破裂 → 血栓</text><text x="387" y="156" fill="#7f1d1d" font-size="11">心肌梗塞、中風</text>
+    <rect x="5" y="112" width="270" height="60" rx="8" fill="#f3f4f6"/><text x="140" y="136" fill="#374151">斑塊慢慢變大 → 管徑狹窄</text><text x="140" y="156" fill="#374151" font-size="11">運動時供血不足 → 穩定型心絞痛</text>
+    </g>
+  </svg></div></div></div><h2 id="p3">③ 心衰竭與移植</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　心臟衰竭">卡 6　心臟衰竭</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>惡性循環</th><td>心輸出 ↓ → <b>RAAS 留鈉留水</b> → 水腫、心臟更累</td></tr><tr><th>飲食</th><td><b>限鈉、限水</b>（1,500 mL 分時段）、少量多餐</td></tr><tr><th>心臟惡病質</th><td>肌肉流失被<b>水腫掩蓋</b> → 用乾體重</td></tr><tr><th>症狀</th><td>喘、下肢水腫、疲倦；體重短期增加是<b>積水</b></td></tr><tr><th>乳糜胸</th><td>術後：低長鏈脂肪、用 <b>MCT</b></td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif">
+    <defs><marker id="ar4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6b7280"/></marker></defs>
+    <g font-size="12" text-anchor="middle">
+    <rect x="170" y="8" width="140" height="40" rx="8" fill="#fca5a5"/><text x="240" y="33" fill="#7f1d1d">心輸出量下降</text>
+    <line x1="240" y1="48" x2="240" y2="70" stroke="#6b7280" marker-end="url(#ar4)"/>
+    <rect x="20" y="72" width="130" height="44" rx="8" fill="#fde68a"/><text x="85" y="92" fill="#78350f">交感神經活化</text><text x="85" y="108" fill="#78350f" font-size="10">心跳快、血管收縮</text>
+    <rect x="175" y="72" width="130" height="44" rx="8" fill="#fde68a"/><text x="240" y="92" fill="#78350f">RAAS、ADH</text><text x="240" y="108" fill="#78350f" font-size="10">留鈉留水</text>
+    <rect x="330" y="72" width="130" height="44" rx="8" fill="#fde68a"/><text x="395" y="92" fill="#78350f">細胞激素</text><text x="395" y="108" fill="#78350f" font-size="10">TNF-α、IL-6</text>
+    <line x1="85" y1="116" x2="200" y2="148" stroke="#6b7280" marker-end="url(#ar4)"/>
+    <line x1="240" y1="116" x2="240" y2="146" stroke="#6b7280" marker-end="url(#ar4)"/>
+    <line x1="395" y1="116" x2="395" y2="146" stroke="#6b7280" marker-end="url(#ar4)"/>
+    <rect x="120" y="148" width="210" height="44" rx="8" fill="#bfdbfe"/><text x="225" y="168" fill="#1e3a8a">前、後負荷增加，心肌重塑</text><text x="225" y="184" fill="#1e3a8a" font-size="10">水腫、喘 → 心臟更累</text>
+    <rect x="340" y="148" width="130" height="44" rx="8" fill="#e9d5ff"/><text x="405" y="168" fill="#581c87">肌肉分解</text><text x="405" y="184" fill="#581c87" font-size="10">心臟惡病質</text>
+    <path d="M120,170 C 30,170 30,28 168,28" fill="none" stroke="#dc2626" stroke-dasharray="5" marker-end="url(#ar4)"/>
+    <text x="40" y="150" fill="#dc2626" font-size="11">惡性循環</text>
+    </g>
+  </svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　心臟移植">卡 7　心臟移植</h3></div><div class="pane ptext"><table class="card"><tr><th>移植前</th><td>肥胖者適度減重；112 年考移植前體重計算（46.4 kg）</td></tr><tr><th>移植後</th><td>類固醇 → <b>高血糖、高血壓、高血脂、骨鬆、增重</b></td></tr><tr><th>陷阱</th><td>長期併發症<b>不是體重減輕</b> <span class="q">110 年</span></td></tr></table></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">LDL vs HDL</p><table><tbody><tr><th>LDL</th><td>把膽固醇<b>送出去</b>（壞）</td></tr><tr><th>HDL</th><td><b>收回</b>肝臟（好）</td></tr></tbody></table></div><div class="pair"><p class="pt">乳糜微粒 vs VLDL</p><table><tbody><tr><th>乳糜微粒</th><td><b>飲食</b> TG、最大</td></tr><tr><th>VLDL</th><td><b>肝臟</b>合成的 TG</td></tr></tbody></table></div><div class="pair"><p class="pt">apoC-II vs apoA-I</p><table><tbody><tr><th>apoC-II</th><td>活化 <b>LPL</b></td></tr><tr><th>apoA-I</th><td>活化 <b>LCAT</b></td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="hyper"><span class="rt r1">hyper-</span>過多</button><button type="button" class="rchip" data-root="tension"><span class="rt r2">-tension</span>壓力</button><button type="button" class="rchip" data-root="lipo"><span class="rt r3">lipo</span>脂</button><button type="button" class="rchip" data-root="emia"><span class="rt r4">-emia</span>血中</button><button type="button" class="rchip" data-root="athero"><span class="rt r5">athero</span>粥</button><button type="button" class="rchip" data-root="sclerosis"><span class="rt r6">sclerosis</span>硬化</button><button type="button" class="rchip" data-root="cardi"><span class="rt r7">cardi</span>心</button><button type="button" class="rchip" data-root="angio"><span class="rt r8">angio</span>血管</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>高血壓</h3><dl class="vocab"><div data-w="hypertension" data-roots="hyper,tension"><dt><span class="vw"><span class="rt r1">hyper</span><span class="rt r2">tension</span></span><button type="button" class="say" aria-label="念 hypertension" data-say="hypertension">🔊</button></dt><dd class="zh">高血壓</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="renin-angiotensin-aldosterone system" data-roots="angio"><dt><span class="vw">renin-<span class="rt r8">angio</span>tensin-aldosterone system</span><button type="button" class="say" aria-label="念 renin-angiotensin-aldosterone system" data-say="renin-angiotensin-aldosterone system">🔊</button></dt><dd class="zh">腎素-血管收縮素-醛固酮系統</dd><dd class="hint">點一下看中文</dd><dd class="nt">RAAS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="left ventricular hypertrophy" data-roots=""><dt><span class="vw">left ventricular hypertrophy</span><button type="button" class="say" aria-label="念 left ventricular hypertrophy" data-say="left ventricular hypertrophy">🔊</button></dt><dd class="zh">左心室肥大</dd><dd class="hint">點一下看中文</dd><dd class="nt">LVH</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="Dietary Approaches to Stop Hypertension" data-roots="hyper,tension"><dt><span class="vw">Dietary Approaches to Stop Hyper<span class="rt r2">tension</span></span><button type="button" class="say" aria-label="念 Dietary Approaches to Stop Hypertension" data-say="Dietary Approaches to Stop Hypertension">🔊</button></dt><dd class="zh">得舒飲食</dd><dd class="hint">點一下看中文</dd><dd class="nt">DASH</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>血脂</h3><dl class="vocab"><div data-w="hyperlipidemia" data-roots="hyper,lipo,emia"><dt><span class="vw"><span class="rt r1">hyper</span>lipid<span class="rt r4">emia</span></span><button type="button" class="say" aria-label="念 hyperlipidemia" data-say="hyperlipidemia">🔊</button></dt><dd class="zh">高脂血症</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="lipoprotein" data-roots="lipo"><dt><span class="vw"><span class="rt r3">lipo</span>protein</span><button type="button" class="say" aria-label="念 lipoprotein" data-say="lipoprotein">🔊</button></dt><dd class="zh">脂蛋白</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="chylomicron" data-roots=""><dt><span class="vw">chylomicron</span><button type="button" class="say" aria-label="念 chylomicron" data-say="chylomicron">🔊</button></dt><dd class="zh">乳糜微粒</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="apolipoprotein" data-roots="lipo"><dt><span class="vw">apo<span class="rt r3">lipo</span>protein</span><button type="button" class="say" aria-label="念 apolipoprotein" data-say="apolipoprotein">🔊</button></dt><dd class="zh">表面蛋白（脂蛋白元）</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="lipoprotein lipase" data-roots="lipo"><dt><span class="vw"><span class="rt r3">lipo</span>protein lipase</span><button type="button" class="say" aria-label="念 lipoprotein lipase" data-say="lipoprotein lipase">🔊</button></dt><dd class="zh">脂蛋白脂解酶</dd><dd class="hint">點一下看中文</dd><dd class="nt">LPL</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="trans fatty acid" data-roots=""><dt><span class="vw">trans fatty acid</span><button type="button" class="say" aria-label="念 trans fatty acid" data-say="trans fatty acid">🔊</button></dt><dd class="zh">反式脂肪酸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="plant sterol" data-roots=""><dt><span class="vw">plant sterol</span><button type="button" class="say" aria-label="念 plant sterol" data-say="plant sterol">🔊</button></dt><dd class="zh">植物固醇</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="atherosclerosis" data-roots="athero,sclerosis"><dt><span class="vw"><span class="rt r5">athero</span><span class="rt r6">sclerosis</span></span><button type="button" class="say" aria-label="念 atherosclerosis" data-say="atherosclerosis">🔊</button></dt><dd class="zh">動脈粥狀硬化</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="foam cell" data-roots=""><dt><span class="vw">foam cell</span><button type="button" class="say" aria-label="念 foam cell" data-say="foam cell">🔊</button></dt><dd class="zh">泡沫細胞</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>心衰竭</h3><dl class="vocab"><div data-w="heart failure" data-roots=""><dt><span class="vw">heart failure</span><button type="button" class="say" aria-label="念 heart failure" data-say="heart failure">🔊</button></dt><dd class="zh">心臟衰竭</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cardiac cachexia" data-roots="cardi"><dt><span class="vw"><span class="rt r7">cardi</span>ac cachexia</span><button type="button" class="say" aria-label="念 cardiac cachexia" data-say="cardiac cachexia">🔊</button></dt><dd class="zh">心臟惡病質</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="chylothorax" data-roots=""><dt><span class="vw">chylothorax</span><button type="button" class="say" aria-label="念 chylothorax" data-say="chylothorax">🔊</button></dt><dd class="zh">乳糜胸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="heart transplantation" data-roots=""><dt><span class="vw">heart transplantation</span><button type="button" class="say" aria-label="念 heart transplantation" data-say="heart transplantation">🔊</button></dt><dd class="zh">心臟移植</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch04.html">← 回到第 4 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 4 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "2022 台灣高血壓指引的切點？", "o": ["140/90", "130/80 mmHg", "120/70", "160/100"], "x": ["舊標準", "對", "", ""], "a": 1, "e": "", "c": "卡 1　定義與機轉", "t": ""}, {"s": "RAAS 活化的結果？", "o": ["降壓", "收縮血管、留鈉留水", "排鈉", "心跳變慢"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　定義與機轉", "t": ""}, {"s": "長期高血壓對心臟的影響？", "o": ["心臟變小", "左心室肥大", "右心萎縮", "心跳變慢"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　定義與機轉", "t": ""}, {"s": "1 g 鹽約含多少鈉？", "o": ["100 mg", "400 mg", "1,000 mg", "2,400 mg"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 2　飲食治療", "t": ""}, {"s": "DASH 飲食特點？", "o": ["高鈉高脂", "蔬果多、低脂乳品、全穀", "只吃肉", "低蛋白"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 2　飲食治療", "t": ""}, {"s": "運送飲食中 TG 的脂蛋白？", "o": ["乳糜微粒", "LDL", "HDL", "IDL"], "x": ["對", "", "", ""], "a": 0, "e": "", "c": "卡 3　脂蛋白", "t": ""}, {"s": "活化 LPL 的表面蛋白？", "o": ["apoB-100", "apoA-I", "apoC-II", "apoE"], "x": ["", "LCAT", "對", ""], "a": 2, "e": "", "c": "卡 3　脂蛋白", "t": ""}, {"s": "把膽固醇運回肝臟的是？", "o": ["LDL", "VLDL", "HDL", "乳糜微粒"], "x": ["送出去", "", "對", ""], "a": 2, "e": "", "c": "卡 3　脂蛋白", "t": ""}, {"s": "最會升 LDL 又降 HDL 的脂肪？", "o": ["單元不飽和", "ω-3", "反式脂肪", "植物固醇"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 4　影響血脂的飲食", "t": ""}, {"s": "TLC 飲食飽和脂肪？", "o": ["＜ 20%", "＜ 7%", "＜ 30%", "不限"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 4　影響血脂的飲食", "t": ""}, {"s": "Statin 的作用？", "o": ["抑制脂肪吸收", "抑制 HMG-CoA 還原酶", "增加 HDL 分解", "結合膽酸"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 4　影響血脂的飲食", "t": ""}, {"s": "動脈粥狀硬化最早的病變？", "o": ["血栓", "脂肪紋（泡沫細胞）", "血管破裂", "鈣化"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　動脈粥狀硬化", "t": ""}, {"s": "心衰竭病人限水 1,500 mL，最好？", "o": ["早上一次喝完", "分時段分配，含湯飲料", "晚上多喝", "不算湯"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 6　心臟衰竭", "t": ""}, {"s": "心臟手術後乳糜胸的飲食？", "o": ["高長鏈脂肪", "低長鏈脂肪、用 MCT", "高纖", "禁水"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 6　心臟衰竭", "t": ""}, {"s": "心臟移植後長期併發症「不包括」？", "o": ["高血壓", "高血脂", "糖尿病", "體重減輕"], "x": ["", "", "", "常增重"], "a": 3, "e": "", "c": "卡 7　心臟移植", "t": "國考 110"}];
+const KEY="dtcard04";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

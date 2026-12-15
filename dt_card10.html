@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 10 章 肺部疾病｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 10 章 肺部疾病 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 10 章 肺部疾病</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">營養與肺</a><a href="#p2">肺炎與肺結核</a><a href="#p3">COPD 與其他</a><a href="#p4">呼吸衰竭</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 10 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：肺和營養<b>互相拖累</b>；肺病病人熱量和蛋白質要夠，但<b>不要餵過頭（CO2）</b>；肺結核<b>高蛋白</b>，COPD <b>少量多餐</b>。</p>
+<h3 class="gh">4 段、6 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 營養與肺</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　互相拖累與呼吸商">卡 1 互相拖累與呼吸商</button><button type="button" class="go" data-go="卡 2　營養素和肺的代謝">卡 2 營養素和肺的代謝</button></div></li><li><div class="rt"><b>② 肺炎與肺結核</b></div><div class="rc"><button type="button" class="go" data-go="卡 3　肺結核">卡 3 肺結核</button></div></li><li><div class="rt"><b>③ COPD 與其他</b></div><div class="rc"><button type="button" class="go" data-go="卡 4　COPD">卡 4 COPD</button><button type="button" class="go" data-go="卡 5　氣喘、囊性纖維化">卡 5 氣喘、囊性纖維化</button></div></li><li><div class="rt"><b>④ 呼吸衰竭</b></div><div class="rc"><button type="button" class="go" data-go="卡 6　呼吸衰竭與 ARDS">卡 6 呼吸衰竭與 ARDS</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>RQ、醣類、CO2、磷</th><td><button type="button" class="go" data-go="卡 1　互相拖累與呼吸商">卡 1</button></td></tr><tr><th>BPD、維生素 A、類固醇、ω-6、肺代謝</th><td><button type="button" class="go" data-go="卡 2　營養素和肺的代謝">卡 2</button></td></tr><tr><th>結核、INH、B6、蛋白 1.2～1.5</th><td><button type="button" class="go" data-go="卡 3　肺結核">卡 3</button></td></tr><tr><th>COPD、10 倍、leptin、腹水、少量多餐</th><td><button type="button" class="go" data-go="卡 4　COPD">卡 4</button></td></tr><tr><th>氣喘、囊性纖維化、鈉、脂肪痢</th><td><button type="button" class="go" data-go="卡 5　氣喘、囊性纖維化">卡 5</button></td></tr><tr><th>ARDS、呼吸衰竭、院內感染、限水</th><td><button type="button" class="go" data-go="卡 6　呼吸衰竭與 ARDS">卡 6</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「開放性肺結核病人的敘述，何者錯誤？」選項有「蛋白質 0.8～1.0 g/kg」</b><ol class="howto"><li>關鍵字「肺結核」 → 卡 3</li><li>卡 3：蛋白質 <b>1.2～1.5 g/kg</b></li><li>所以 0.8～1.0 錯（111 年）</li></ol><b>這一章的大陷阱</b>：提高醣類不會減輕呼吸負擔；COPD 急性惡化瘦體素升高；CF 要補鈉；結核熱量不是 25～30；補 ω-6 不能降喘鳴；ARDS 餵太少會感染。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 230">
+<g font-size="12" text-anchor="middle">
+<rect x="20" y="20" width="180" height="70" rx="12" fill="#fecaca"/><text x="110" y="42" fill="#7f1d1d" font-weight="700">營養不良</text><text x="110" y="60" fill="#7f1d1d" font-size="11">呼吸肌（橫膈）變弱</text><text x="110" y="76" fill="#7f1d1d" font-size="11">免疫 ↓、表面張力素 ↓</text>
+<rect x="280" y="20" width="180" height="70" rx="12" fill="#bfdbfe"/><text x="370" y="42" fill="#1e3a8a" font-weight="700">肺功能不良</text><text x="370" y="60" fill="#1e3a8a" font-size="11">換氣差、易感染</text><text x="370" y="76" fill="#1e3a8a" font-size="11">難以脫離呼吸器</text>
+<rect x="280" y="140" width="180" height="70" rx="12" fill="#fde68a"/><text x="370" y="162" fill="#78350f" font-weight="700">呼吸耗能 ↑</text><text x="370" y="180" fill="#78350f" font-size="11">COPD 呼吸耗能約正常 10 倍</text><text x="370" y="196" fill="#78350f" font-size="11">發炎、藥物</text>
+<rect x="20" y="140" width="180" height="70" rx="12" fill="#fde68a"/><text x="110" y="162" fill="#78350f" font-weight="700">攝取量 ↓</text><text x="110" y="180" fill="#78350f" font-size="11">吃飯就喘、早飽、缺氧</text><text x="110" y="196" fill="#78350f" font-size="11">食慾差、疲倦</text>
+<path d="M200 55h80M370 90v50M280 175h-80M110 140V90" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+<text x="240" y="48" fill="#6b7280">→</text><text x="382" y="120" fill="#6b7280">↓</text><text x="240" y="170" fill="#6b7280">←</text><text x="98" y="120" fill="#6b7280">↑</text>
+</g></svg></div>
+<h2 id="p1">① 營養與肺</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　互相拖累與呼吸商">卡 1　互相拖累與呼吸商</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>肺病病人像<b>邊爬山邊吃飯</b>：呼吸很累、一吃就喘，越吃不下越沒力氣呼吸</td></tr><tr><th>營養不良對肺</th><td>呼吸肌弱、表面張力素 ↓、免疫 ↓、難脫離呼吸器</td></tr><tr><th>RQ</th><td><b>醣 1.0、蛋白 0.8、脂肪 0.7</b>；＞ 1 ＝過度餵食</td></tr><tr><th>重點</th><td><b>總熱量別過量</b>比調比例重要；「提高醣類減輕呼吸負擔」是錯的 <span class="q">105 年</span></td></tr><tr><th>礦物質</th><td><b>磷</b>（低磷 → 呼吸肌無力、難脫離呼吸器）、鎂、鈣、鉀</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 200">
+<g font-size="12" text-anchor="middle">
+<line x1="40" y1="160" x2="460" y2="160" stroke="#374151"/>
+<rect x="70" y="60" width="70" height="100" fill="#fbbf24"/><text x="105" y="52" fill="#78350f" font-weight="700">1.0</text><text x="105" y="178" fill="#374151">醣類</text>
+<rect x="170" y="80" width="70" height="80" fill="#f87171"/><text x="205" y="72" fill="#7f1d1d" font-weight="700">0.8</text><text x="205" y="178" fill="#374151">蛋白質</text>
+<rect x="270" y="90" width="70" height="70" fill="#60a5fa"/><text x="305" y="82" fill="#1e3a8a" font-weight="700">0.7</text><text x="305" y="178" fill="#374151">脂肪</text>
+<rect x="370" y="30" width="70" height="130" fill="#a78bfa"/><text x="405" y="22" fill="#4c1d95" font-weight="700">＞ 1.0</text><text x="405" y="178" fill="#374151">過度餵食</text>
+<text x="240" y="196" fill="#374151" font-size="11">RQ ＝ CO₂ 產生 ÷ O₂ 消耗；RQ ＞ 1 表示脂肪新生、熱量過多</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　營養素和肺的代謝">卡 2　營養素和肺的代謝</h3></div><div class="pane ptext"><table class="card"><tr><th>維生素 A</th><td><b>支氣管肺發育不良（BPD）</b> <span class="q">104 年</span></td></tr><tr><th>類固醇</th><td>氣喘長期用 → 補<b>鈣</b> <span class="q">112 年</span>、維生素 D</td></tr><tr><th>ω-3 vs ω-6</th><td>ω-3 抗發炎；<b>補 ω-6 降喘鳴是錯的</b> <span class="q">110 年</span></td></tr><tr><th>肺的代謝</th><td>ACE 轉換血管收縮素；<b>腎上腺素、組織胺不被清除</b> <span class="q">108 年</span></td></tr></table></div></div><h2 id="p2">② 肺炎與肺結核</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　肺結核">卡 3　肺結核</h3></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>結核是<b>慢慢耗的戰爭</b>：要長期補給（高熱量高蛋白）</td></tr><tr><th>熱量</th><td><b>35～40 kcal/kg</b>（25～30 是錯的） <span class="q">108 年</span></td></tr><tr><th>蛋白質</th><td><b>1.2～1.5 g/kg IBW</b> <span class="q">110 年</span>（0.8～1.0 錯 <span class="q">111 年</span>）</td></tr><tr><th>INH</th><td><b>補 B6</b>（神經炎）；避不新鮮紅肉魚（組織胺）、陳年起司；<b>空腹吃</b></td></tr><tr><th>肺炎</th><td>熱量、蛋白、水分 ↑；預防吸入性肺炎（床頭抬高、質地調整）</td></tr></table></div></div><h2 id="p3">③ COPD 與其他</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　COPD">卡 4　COPD</h3></div><div class="pane ptext"><table class="card"><tr><th>呼吸耗能</th><td>約正常 <b>10 倍</b> <span class="q">109 年</span></td></tr><tr><th>兩型</th><td><b>紅喘型</b>（肺氣腫、瘦）、<b>藍腫型</b>（慢支、發紺、肺心症）</td></tr><tr><th>預後</th><td><b>體重下降、BMI 低</b> → 死亡率高</td></tr><tr><th>陷阱</th><td>急性惡化瘦體素<b>升高</b>（不是降低） <span class="q">107 年</span>；晚期不典型的是腹水 <span class="q">110 年</span></td></tr><tr><th>需要量</th><td>30～35 kcal/kg、蛋白 1.2～1.5、脂肪可 35～45%</td></tr><tr><th>吃法</th><td><b>少量多餐、餐前休息、避產氣、湯水在兩餐間</b></td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　氣喘、囊性纖維化">卡 5　氣喘、囊性纖維化</h3></div><div class="pane ptext"><table class="card"><tr><th>氣喘</th><td><b>支氣管過度反應</b> <span class="q">105 年</span>；減重；類固醇補鈣</td></tr><tr><th>CF</th><td>外分泌黏稠 → <b>脂肪痢</b> <span class="q">109 年</span>；熱量 120～150%、胰臟酶、ADEK</td></tr><tr><th>CF 陷阱</th><td>汗流失鈉 → <b>要補鈉</b>（限鈉是錯的） <span class="q">112 年</span>；大孩子篩<b>糖尿病</b> <span class="q">107 年</span></td></tr></table></div></div><h2 id="p4">④ 呼吸衰竭</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　呼吸衰竭與 ARDS">卡 6　呼吸衰竭與 ARDS</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>不要太多、也不要太少</b></td></tr><tr><th>太多</th><td>CO2 ↑、脫離呼吸器失敗</td></tr><tr><th>太少</th><td><b>院內感染</b>、呼吸肌無力 <span class="q">111 年</span></td></tr><tr><th>需要量</th><td>IC 最好；約 25 kcal/kg、蛋白 1.2～2.0</td></tr><tr><th>限水</th><td>用 <b>1.5～2.0 kcal/mL</b> 高濃度配方</td></tr><tr><th>配方</th><td><b>不需常規</b>高脂低醣肺病配方；<b>補磷</b></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 190">
+<g font-size="12" text-anchor="middle">
+<line x1="40" y1="160" x2="460" y2="160" stroke="#374151"/>
+<rect x="80" y="68" width="80" height="92" fill="#fbbf24"/><text x="120" y="62" fill="#78350f" font-weight="700">370 L</text><text x="120" y="178" fill="#374151">A 2,000 高醣</text>
+<rect x="200" y="74" width="80" height="86" fill="#60a5fa"/><text x="240" y="68" fill="#1e3a8a" font-weight="700">350 L</text><text x="240" y="178" fill="#374151">B 2,000 高脂</text>
+<rect x="320" y="22" width="80" height="138" fill="#f87171"/><text x="360" y="16" fill="#7f1d1d" font-weight="700">555 L</text><text x="360" y="178" fill="#374151">C 3,000 過量</text>
+<text x="360" y="80" fill="#fff" font-weight="700">＋50%</text><text x="240" y="110" fill="#fff" font-weight="700">－5%</text>
+</g></svg></div></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">紅喘型 vs 藍腫型</p><table><tbody><tr><th>紅喘 pink puffer</th><td><b>肺氣腫</b>、消瘦、呼吸費力</td></tr><tr><th>藍腫 blue bloater</th><td><b>慢性支氣管炎</b>、發紺、水腫</td></tr></tbody></table></div><div class="pair"><p class="pt">餵太多 vs 餵太少（呼吸衰竭）</p><table><tbody><tr><th>太多</th><td>CO2 ↑、難脫離呼吸器</td></tr><tr><th>太少</th><td>院內感染、呼吸肌無力</td></tr></tbody></table></div><div class="pair"><p class="pt">肺結核 vs COPD 蛋白質</p><table><tbody><tr><th>肺結核</th><td>1.2～1.5 g/kg <b>IBW</b></td></tr><tr><th>COPD</th><td>1.2～1.5 g/kg</td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="pneum"><span class="rt r1">pneum-</span>肺、氣</button><button type="button" class="rchip" data-root="pulmo"><span class="rt r2">pulmo-</span>肺</button><button type="button" class="rchip" data-root="bronch"><span class="rt r3">bronch-</span>支氣管</button><button type="button" class="rchip" data-root="itis"><span class="rt r4">-itis</span>發炎</button><button type="button" class="rchip" data-root="hyper"><span class="rt r5">hyper-</span>過多</button><button type="button" class="rchip" data-root="capnia"><span class="rt r6">-capnia</span>二氧化碳</button><button type="button" class="rchip" data-root="pnea"><span class="rt r7">-pnea</span>呼吸</button><button type="button" class="rchip" data-root="osis"><span class="rt r8">-osis</span>病狀</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>呼吸與營養</h3><dl class="vocab"><div data-w="respiratory quotient" data-roots=""><dt><span class="vw">respiratory quotient</span><button type="button" class="say" aria-label="念 respiratory quotient" data-say="respiratory quotient">🔊</button></dt><dd class="zh">呼吸商</dd><dd class="hint">點一下看中文</dd><dd class="nt">RQ</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="surfactant" data-roots=""><dt><span class="vw">surfactant</span><button type="button" class="say" aria-label="念 surfactant" data-say="surfactant">🔊</button></dt><dd class="zh">表面張力素</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="hypercapnia" data-roots="hyper,capnia"><dt><span class="vw"><span class="rt r5">hyper</span><span class="rt r6">capnia</span></span><button type="button" class="say" aria-label="念 hypercapnia" data-say="hypercapnia">🔊</button></dt><dd class="zh">高碳酸血症</dd><dd class="hint">點一下看中文</dd><dd class="nt">CO2 太高</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="dyspnea" data-roots="pnea"><dt><span class="vw">dys<span class="rt r7">pnea</span></span><button type="button" class="say" aria-label="念 dyspnea" data-say="dyspnea">🔊</button></dt><dd class="zh">呼吸困難</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="pulmonary cachexia" data-roots="pulmo"><dt><span class="vw"><span class="rt r2">pulmo</span>nary cachexia</span><button type="button" class="say" aria-label="念 pulmonary cachexia" data-say="pulmonary cachexia">🔊</button></dt><dd class="zh">肺惡病質</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>疾病</h3><dl class="vocab"><div data-w="pneumonia" data-roots="pneum"><dt><span class="vw"><span class="rt r1">pneum</span>onia</span><button type="button" class="say" aria-label="念 pneumonia" data-say="pneumonia">🔊</button></dt><dd class="zh">肺炎</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="aspiration pneumonia" data-roots="pneum"><dt><span class="vw">aspiration <span class="rt r1">pneum</span>onia</span><button type="button" class="say" aria-label="念 aspiration pneumonia" data-say="aspiration pneumonia">🔊</button></dt><dd class="zh">吸入性肺炎</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="tuberculosis" data-roots="osis"><dt><span class="vw">tubercul<span class="rt r8">osis</span></span><button type="button" class="say" aria-label="念 tuberculosis" data-say="tuberculosis">🔊</button></dt><dd class="zh">肺結核</dd><dd class="hint">點一下看中文</dd><dd class="nt">TB</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="chronic obstructive pulmonary disease" data-roots="pulmo"><dt><span class="vw">chronic obstructive <span class="rt r2">pulmo</span>nary disease</span><button type="button" class="say" aria-label="念 chronic obstructive pulmonary disease" data-say="chronic obstructive pulmonary disease">🔊</button></dt><dd class="zh">慢性阻塞性肺病</dd><dd class="hint">點一下看中文</dd><dd class="nt">COPD</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="emphysema" data-roots=""><dt><span class="vw">emphysema</span><button type="button" class="say" aria-label="念 emphysema" data-say="emphysema">🔊</button></dt><dd class="zh">肺氣腫</dd><dd class="hint">點一下看中文</dd><dd class="nt">紅喘型</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="chronic bronchitis" data-roots="bronch,itis"><dt><span class="vw">chronic <span class="rt r3">bronch</span><span class="rt r4">itis</span></span><button type="button" class="say" aria-label="念 chronic bronchitis" data-say="chronic bronchitis">🔊</button></dt><dd class="zh">慢性支氣管炎</dd><dd class="hint">點一下看中文</dd><dd class="nt">藍腫型</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="asthma" data-roots=""><dt><span class="vw">asthma</span><button type="button" class="say" aria-label="念 asthma" data-say="asthma">🔊</button></dt><dd class="zh">氣喘</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cystic fibrosis" data-roots="osis"><dt><span class="vw">cystic fibr<span class="rt r8">osis</span></span><button type="button" class="say" aria-label="念 cystic fibrosis" data-say="cystic fibrosis">🔊</button></dt><dd class="zh">囊性纖維化</dd><dd class="hint">點一下看中文</dd><dd class="nt">CF</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="bronchopulmonary dysplasia" data-roots="bronch,pulmo"><dt><span class="vw"><span class="rt r3">bronch</span>o<span class="rt r2">pulmo</span>nary dysplasia</span><button type="button" class="say" aria-label="念 bronchopulmonary dysplasia" data-say="bronchopulmonary dysplasia">🔊</button></dt><dd class="zh">支氣管肺發育不良</dd><dd class="hint">點一下看中文</dd><dd class="nt">BPD；維生素 A</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="acute respiratory distress syndrome" data-roots=""><dt><span class="vw">acute respiratory distress syndrome</span><button type="button" class="say" aria-label="念 acute respiratory distress syndrome" data-say="acute respiratory distress syndrome">🔊</button></dt><dd class="zh">急性呼吸窘迫症候群</dd><dd class="hint">點一下看中文</dd><dd class="nt">ARDS</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch10.html">← 回到第 10 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 10 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "COPD 何者錯誤？", "o": ["呼吸耗能增加", "體重下降預後差", "提高醣類可減輕呼吸負擔", "少量多餐"], "x": ["對", "對", "RQ 最高", "對"], "a": 2, "e": "", "c": "卡 1　互相拖累與呼吸商", "t": "國考 105"}, {"s": "RQ 大於 1 表示？", "o": ["以脂肪為燃料", "飢餓", "脂肪新生、熱量過多", "酮酸中毒"], "x": ["0.7", "", "對", ""], "a": 2, "e": "", "c": "卡 1　互相拖累與呼吸商", "t": ""}, {"s": "對肺病病人 CO2 影響最大的是？", "o": ["醣類比例略高", "總熱量過多", "蛋白質略高", "脂肪略低"], "x": ["只差約 5%", "多 1,000 kcal 多約 50%", "", ""], "a": 1, "e": "", "c": "卡 1　互相拖累與呼吸商", "t": ""}, {"s": "低血磷對呼吸的影響？", "o": ["呼吸肌更有力", "呼吸肌無力、難脫離呼吸器", "增加 2,3-DPG", "降低 CO2"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　互相拖累與呼吸商", "t": ""}, {"s": "治療與預防 BPD 較重要的維生素？", "o": ["B1", "維生素 A", "K", "B12"], "x": ["", "呼吸道上皮", "", ""], "a": 1, "e": "", "c": "卡 2　營養素和肺的代謝", "t": "國考 104"}, {"s": "長期類固醇的氣喘病人應補充？", "o": ["鉀", "鈣", "鐵", "B12"], "x": ["", "骨質流失", "", ""], "a": 1, "e": "", "c": "卡 2　營養素和肺的代謝", "t": "國考 112"}, {"s": "兒童氣喘何者錯誤？", "o": ["肥胖加重", "避免過敏原", "補 ω-6 可降低喘鳴", "類固醇注意骨質"], "x": ["對", "對", "ω-6 促發炎", "對"], "a": 2, "e": "", "c": "卡 2　營養素和肺的代謝", "t": "國考 110"}, {"s": "肺的代謝功能何者錯誤？", "o": ["轉換血管收縮素", "分解緩激肽", "清除部分血清素", "腎上腺素與組織胺幾乎完全被清除"], "x": ["對", "對", "對", "錯"], "a": 3, "e": "", "c": "卡 2　營養素和肺的代謝", "t": "國考 108"}, {"s": "肺結核蛋白質建議？", "o": ["0.6～0.8", "0.8～1.0", "1.2～1.5 g/kg IBW", "2.5～3.0"], "x": ["", "111 年判錯", "對", ""], "a": 2, "e": "", "c": "卡 3　肺結核", "t": "國考 110"}, {"s": "肺結核營養何者錯誤？", "o": ["蛋白質增加", "注意維生素礦物質", "熱量 25～30 kcal/kg 即可", "INH 補 B6"], "x": ["對", "對", "應 35～40", "對"], "a": 2, "e": "", "c": "卡 3　肺結核", "t": "國考 108"}, {"s": "服用 INH 最需補充？", "o": ["C", "B6", "K", "A"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 3　肺結核", "t": ""}, {"s": "COPD 呼吸耗能約為正常幾倍？", "o": ["2", "5", "10", "20"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 4　COPD", "t": "國考 109"}, {"s": "COPD 何者錯誤？", "o": ["營養不良常見", "體重下降是預後指標", "急性惡化 leptin 常降低", "類固醇造成肌肉流失"], "x": ["對", "對", "是升高", "對"], "a": 2, "e": "", "c": "卡 4　COPD", "t": "國考 107"}, {"s": "晚期 COPD 何者錯誤？", "o": ["呼吸困難", "體重下降", "肺心症", "腹水"], "x": ["", "", "", "不典型"], "a": 3, "e": "", "c": "卡 4　COPD", "t": "國考 110"}, {"s": "COPD 用餐建議何者不適當？", "o": ["少量多餐", "餐前休息", "一餐吃飽、喝大碗湯", "避產氣"], "x": ["", "", "頂到橫膈", ""], "a": 2, "e": "", "c": "卡 4　COPD", "t": ""}, {"s": "有支氣管過度反應的疾病？", "o": ["氣喘", "肺結核", "肺氣腫", "肺炎"], "x": ["對", "", "", ""], "a": 0, "e": "", "c": "卡 5　氣喘、囊性纖維化", "t": "國考 105"}, {"s": "囊性纖維化何者錯誤？", "o": ["熱量 120～150%", "補胰臟酶", "補脂溶性維生素", "常高血鈉，要限鈉"], "x": ["對", "對", "對", "汗流失鈉"], "a": 3, "e": "", "c": "卡 5　氣喘、囊性纖維化", "t": "國考 112"}, {"s": "囊性纖維化的腸胃問題？", "o": ["便秘", "脂肪吸收不良和脂肪痢", "高胃酸", "乳糖不耐"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　氣喘、囊性纖維化", "t": "國考 109"}, {"s": "ARDS 營養不足會造成？", "o": ["高血糖", "脂肪肝", "院內感染", "高碳酸"], "x": ["太多才會", "太多才會", "對", "太多才會"], "a": 2, "e": "", "c": "卡 6　呼吸衰竭與 ARDS", "t": "國考 111"}, {"s": "限水的呼吸器病人配方？", "o": ["0.5 kcal/mL", "1.0 大量灌", "1.5～2.0 kcal/mL", "葡萄糖水"], "x": ["", "水太多", "對", ""], "a": 2, "e": "", "c": "卡 6　呼吸衰竭與 ARDS", "t": ""}, {"s": "呼吸衰竭是否常規用高脂低醣配方？", "o": ["一定要", "不需常規，避免過度餵食才是重點", "只能無脂", "只能純醣"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 6　呼吸衰竭與 ARDS", "t": ""}];
+const KEY="dtcard10";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

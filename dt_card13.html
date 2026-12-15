@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>膳療｜第 13 章 小兒科｜記憶卡</title>
+<meta name="claude:search" content="膳療｜第 13 章 小兒科 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>膳療｜第 13 章 小兒科</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">評估</a><a href="#p2">需要量與代謝異常</a><a href="#p3">早產兒</a><a href="#p4">副食品</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做題目。詳細說明請看導讀頁的第 13 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：兒童正在長大，<b>生長曲線就是最好的營養指標</b>；每公斤需要量最高；早產兒<b>什麼都缺</b>要母乳加強化劑；副食品<b>4～6 個月、先補鐵、一次一種</b>。</p>
+<h3 class="gh">4 段、7 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 評估</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　生長曲線與矯正年齡">卡 1 生長曲線與矯正年齡</button><button type="button" class="go" data-go="卡 2　特殊兒童">卡 2 特殊兒童</button></div></li><li><div class="rt"><b>② 需要量與代謝異常</b></div><div class="rc"><button type="button" class="go" data-go="卡 3　嬰幼兒需要量">卡 3 嬰幼兒需要量</button><button type="button" class="go" data-go="卡 4　先天代謝異常">卡 4 先天代謝異常</button></div></li><li><div class="rt"><b>③ 早產兒</b></div><div class="rc"><button type="button" class="go" data-go="卡 5　早產兒的特性">卡 5 早產兒的特性</button><button type="button" class="go" data-go="卡 6　早產兒餵食">卡 6 早產兒餵食</button></div></li><li><div class="rt"><b>④ 副食品</b></div><div class="rc"><button type="button" class="go" data-go="卡 7　副食品添加">卡 7 副食品添加</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>生長曲線、百分位、矯正年齡、身長</th><td><button type="button" class="go" data-go="卡 1　生長曲線與矯正年齡">卡 1</button></td></tr><tr><th>腦性麻痺、唐氏症、棕色脂肪、青少年高血壓</th><td><button type="button" class="go" data-go="卡 2　特殊兒童">卡 2</button></td></tr><tr><th>100 kcal/kg、水分、維生素 D</th><td><button type="button" class="go" data-go="卡 3　嬰幼兒需要量">卡 3</button></td></tr><tr><th>PKU、半乳糖血症、楓糖尿症、肝醣儲積症</th><td><button type="button" class="go" data-go="卡 4　先天代謝異常">卡 4</button></td></tr><tr><th>ELBW、第三孕期、NEC</th><td><button type="button" class="go" data-go="卡 5　早產兒的特性">卡 5</button></td></tr><tr><th>母乳強化劑、微量灌食、3.5～4.0 g/kg</th><td><button type="button" class="go" data-go="卡 6　早產兒餵食">卡 6</button></td></tr><tr><th>副食品、蜂蜜、米精、鮮奶</th><td><button type="button" class="go" data-go="卡 7　副食品添加">卡 7</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「不需要配合低蛋白食物的先天代謝異常？」</b><ol class="howto"><li>關鍵字「先天代謝異常」 → 卡 4</li><li>PKU、MSUD、尿素循環都和<b>胺基酸</b>有關 → 要限蛋白</li><li>半乳糖血症是<b>醣</b>的問題 → 不需低蛋白（109 年）</li></ol><b>這一章的大陷阱</b>：唐氏症熱量依身高；腦性麻痺不常食慾增加；GSD I 不是限醣；半乳糖血症不限蛋白；新生兒靠棕色脂肪產熱；長牙不是開始副食品的條件。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 190">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="10" width="225" height="80" rx="12" fill="#e0e7ff"/><text x="122" y="32" fill="#312e81" font-weight="700">13.1 營養評估</text><text x="122" y="52" fill="#312e81" font-size="11">生長曲線、百分位、矯正年齡</text><text x="122" y="70" fill="#312e81" font-size="11">生化、臨床、營養史、家庭環境</text>
+<rect x="245" y="10" width="225" height="80" rx="12" fill="#bbf7d0"/><text x="357" y="32" fill="#14532d" font-weight="700">13.2 營養需求</text><text x="357" y="52" fill="#14532d" font-size="11">每公斤熱量、蛋白質、水分最高</text><text x="357" y="70" fill="#14532d" font-size="11">先天代謝異常、發展障礙</text>
+<rect x="10" y="100" width="225" height="80" rx="12" fill="#fecaca"/><text x="122" y="122" fill="#7f1d1d" font-weight="700">13.3 低出生體重兒</text><text x="122" y="142" fill="#7f1d1d" font-size="11">儲存少、器官未成熟、需求最高</text><text x="122" y="160" fill="#7f1d1d" font-size="11">靜脈 → 微量灌食 → 母乳強化</text>
+<rect x="245" y="100" width="225" height="80" rx="12" fill="#fde68a"/><text x="357" y="122" fill="#78350f" font-weight="700">13.4 副食品添加</text><text x="357" y="142" fill="#78350f" font-size="11">4～6 個月開始、先高鐵食物</text><text x="357" y="160" fill="#78350f" font-size="11">一次一種、質地漸進、不加鹽糖蜂蜜</text>
+</g></svg></div>
+<h2 id="p1">① 評估</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　生長曲線與矯正年齡">卡 1　生長曲線與矯正年齡</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>比喻</th><td>生長曲線像<b>跑道</b>：沿著自己的跑道跑就好，<b>跨了兩條線</b>才要擔心</td></tr><tr><th>曲線</th><td>0～5 歲用 <b>WHO 標準</b></td></tr><tr><th>警訊</th><td>向下跨越<b>兩條主要百分位線</b> → 生長遲緩</td></tr><tr><th>慢性 vs 急性</th><td>年齡別身高低＝<b>慢性</b>；身高別體重低＝<b>急性</b></td></tr><tr><th>測量</th><td><b>2 歲以下躺著量身長</b>；頭圍到 2～3 歲</td></tr><tr><th>矯正年齡</th><td>實際年齡 －（40 － 出生週數），用到 2～3 歲</td></tr><tr><th>速度</th><td>體重 4～6 個月<b>加倍</b>、1 歲 <b>3 倍</b></td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 500 230">
+<g font-size="12">
+<line x1="40" y1="200" x2="460" y2="200" stroke="#374151"/><line x1="40" y1="20" x2="40" y2="200" stroke="#374151"/>
+<path d="M40 180C150 130 300 80 460 50" stroke="#d1d5db" stroke-width="2" fill="none"/><text x="462" y="48" fill="#6b7280" font-size="10">97th</text>
+<path d="M40 190C150 150 300 110 460 85" stroke="#d1d5db" stroke-width="2" fill="none"/><text x="462" y="84" fill="#6b7280" font-size="10">85th</text>
+<path d="M40 195C150 165 300 130 460 110" stroke="#9ca3af" stroke-width="2" fill="none"/><text x="462" y="110" fill="#6b7280" font-size="10">50th</text>
+<path d="M40 198C150 178 300 150 460 135" stroke="#d1d5db" stroke-width="2" fill="none"/><text x="462" y="136" fill="#6b7280" font-size="10">15th</text>
+<path d="M40 199C150 188 300 170 460 160" stroke="#d1d5db" stroke-width="2" fill="none"/><text x="462" y="160" fill="#6b7280" font-size="10">3rd</text>
+<path d="M60 190C150 160 300 125 440 108" stroke="#16a34a" stroke-width="3" fill="none"/><text x="80" y="60" fill="#16a34a">綠：寶寶 A 沿 50th 穩定成長</text>
+<path d="M60 188C120 165 180 150 240 150S360 160 440 156" stroke="#dc2626" stroke-width="3" fill="none"/><text x="80" y="80" fill="#dc2626">紅：寶寶 B 向下跨越兩條線 → 生長遲緩</text>
+<text x="250" y="218" text-anchor="middle" fill="#374151">年齡（月）</text><text x="18" y="110" fill="#374151" transform="rotate(-90 18 110)" text-anchor="middle">體重</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　特殊兒童">卡 2　特殊兒童</h3></div><div class="pane ptext"><table class="card"><tr><th>腦性麻痺</th><td><b>口腔運動障礙</b> <span class="q">104 年</span>；吞嚥、嗆、逆流、便秘；<b>食慾增加不常見</b> <span class="q">112 年</span></td></tr><tr><th>唐氏症</th><td>代謝低易胖；熱量<b>依身高</b>（依體重是錯的） <span class="q">112 年</span></td></tr><tr><th>青少年高血壓</th><td>多是<b>原發性</b> <span class="q">109 年</span></td></tr><tr><th>新生兒產熱</th><td><b>棕色脂肪</b>（白色脂肪產熱是錯的） <span class="q">109 年</span></td></tr><tr><th>慢性病童</th><td>CKD 熱量蛋白<b>＝DRI</b> <span class="q">106 年</span>；CF 篩糖尿病 <span class="q">107 年</span></td></tr></table></div></div><h2 id="p2">② 需要量與代謝異常</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　嬰幼兒需要量">卡 3　嬰幼兒需要量</h3></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>0～6 月 100 / 2.3；7～12 月 90 / 2.1</b>（kcal / g 蛋白，每公斤）</td></tr><tr><th>水分</th><td><b>100／50／20</b>：前 10 kg 每公斤 100 mL，次 10 kg 50 mL，其餘 20 mL</td></tr><tr><th>脂肪</th><td>2 歲以下<b>不限脂肪</b></td></tr><tr><th>母乳寶寶</th><td>出生起補 <b>維生素 D 400 IU</b></td></tr><tr><th>奶粉</th><td>依比例沖泡；太稀 → 熱量不足、低血鈉</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　先天代謝異常">卡 4　先天代謝異常</h3></div><div class="pane ptext"><table class="card"><tr><th>PKU</th><td><b>限苯丙胺酸、補酪胺酸</b> <span class="q">110 年</span>；不用阿斯巴甜</td></tr><tr><th>半乳糖血症</th><td><b>終身無乳糖</b>、黃豆配方；<b>不需低蛋白</b> <span class="q">109 年</span></td></tr><tr><th>MSUD</th><td>限<b>支鏈胺基酸</b></td></tr><tr><th>GSD I</th><td><b>頻繁進食、生玉米澱粉</b>；限醣是錯的 <span class="q">111 年</span></td></tr><tr><th>口訣</th><td><b>PKU 補酪、乳糖血症斷奶、楓糖限支鏈、肝醣症多吃</b></td></tr></table></div></div><h2 id="p3">③ 早產兒</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　早產兒的特性">卡 5　早產兒的特性</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>分類</th><td>LBW ＜ 2,500、VLBW ＜ 1,500、<b>ELBW ＜ 1,000 g</b> <span class="q">110 年</span>；早產 ＜ 37 週</td></tr><tr><th>儲存少</th><td><b>第三孕期</b>才存鐵、鈣磷、脂肪、肝醣、E、DHA</td></tr><tr><th>不成熟</th><td>吸吞呼協調 <b>32～34 週</b>；乳糖酶、膽鹽少；腎臟弱</td></tr><tr><th>併發症</th><td>NEC（母乳降低）、BPD、代謝性骨病（磷低 ALP 高）</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 220">
+<g font-size="12" text-anchor="middle">
+<rect x="20" y="30" width="110" height="40" fill="#fca5a5"/><text x="75" y="48" fill="#7f1d1d" font-weight="700">ELBW</text><text x="75" y="64" fill="#7f1d1d" font-size="11">＜ 1,000 g</text>
+<rect x="130" y="30" width="110" height="40" fill="#fdba74"/><text x="185" y="48" fill="#7c2d12" font-weight="700">VLBW</text><text x="185" y="64" fill="#7c2d12" font-size="11">＜ 1,500 g</text>
+<rect x="240" y="30" width="110" height="40" fill="#fde68a"/><text x="295" y="48" fill="#78350f" font-weight="700">LBW</text><text x="295" y="64" fill="#78350f" font-size="11">＜ 2,500 g</text>
+<rect x="350" y="30" width="110" height="40" fill="#bbf7d0"/><text x="405" y="48" fill="#14532d" font-weight="700">正常</text><text x="405" y="64" fill="#14532d" font-size="11">≥ 2,500 g</text>
+<text x="240" y="20" fill="#374151">出生體重 →</text>
+<line x1="40" y1="190" x2="460" y2="190" stroke="#374151"/>
+<path d="M40 186C150 184 230 175 290 150S400 80 460 60" stroke="#2563eb" stroke-width="3" fill="none"/>
+<text x="120" y="206" fill="#374151" font-size="11">24 週</text><text x="260" y="206" fill="#374151" font-size="11">28 週（第三孕期開始）</text><text x="440" y="206" fill="#374151" font-size="11">40 週</text>
+<text x="150" y="112" fill="#1e3a8a" font-size="11">第三孕期：鐵、鈣、磷、脂肪、肝醣、</text><text x="150" y="128" fill="#1e3a8a" font-size="11">維生素 A、E、DHA 大量累積</text>
+<text x="140" y="170" fill="#dc2626" font-size="11">越早出生 → 儲存越少</text>
+</g></svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 6　早產兒餵食">卡 6　早產兒餵食</h3></div><div class="pane ptext"><table class="card"><tr><th>目標</th><td>接近子宮內生長 <b>15～20 g/kg/天</b></td></tr><tr><th>需要量</th><td>熱量 <b>110～135 kcal/kg</b>、蛋白 <b>3.5～4.0 g/kg</b>、水 150～180 mL/kg</td></tr><tr><th>母乳</th><td>首選，但要加<b>母乳強化劑</b>（蛋白、鈣、磷、熱量）</td></tr><tr><th>階段</th><td>靜脈（<b>第一天給胺基酸</b>）→ <b>微量灌食</b> → 每天加 20～30 mL/kg</td></tr><tr><th>途徑</th><td>＜ 32～34 週口胃管；之後練習吸吮</td></tr></table></div></div><h2 id="p4">④ 副食品</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 7　副食品添加">卡 7　副食品添加</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>口訣</th><td><b>4～6 個月、先補鐵、一次一種看 3～5 天、由稀到稠由細到粗</b></td></tr><tr><th>準備好</th><td>頭頸穩、扶著能坐、<b>舌頭推出反射消失</b>、有興趣（長牙不是條件）</td></tr><tr><th>第一種</th><td><b>鐵強化米精、肉泥</b></td></tr><tr><th>質地</th><td>泥狀 → 碎末（7～9 月）→ 小丁手指食物（10～12 月）→ 家常軟食</td></tr><tr><th>1 歲前不要</th><td><b>蜂蜜</b>（肉毒桿菌）、<b>鮮奶當主食</b>、鹽糖、果汁</td></tr><tr><th>易噎</th><td>4 歲前整顆堅果、葡萄、果凍</td></tr></table></div><div class="pane ppic"><div class="fig"><svg xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,Microsoft JhengHei,sans-serif" viewBox="0 0 480 180">
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="40" width="105" height="80" rx="12" fill="#fef3c7"/><text x="62" y="62" fill="#78350f" font-weight="700">4～6 月</text><text x="62" y="82" fill="#78350f">泥狀</text><text x="62" y="102" fill="#78350f" font-size="11">十倍粥、米精</text>
+<rect x="125" y="40" width="105" height="80" rx="12" fill="#fde68a"/><text x="177" y="62" fill="#78350f" font-weight="700">7～9 月</text><text x="177" y="82" fill="#78350f">碎末、壓泥</text><text x="177" y="102" fill="#78350f" font-size="11">七倍粥、肉末</text>
+<rect x="240" y="40" width="105" height="80" rx="12" fill="#fbbf24"/><text x="292" y="62" fill="#78350f" font-weight="700">10～12 月</text><text x="292" y="82" fill="#78350f">小丁、手指食物</text><text x="292" y="102" fill="#78350f" font-size="11">五倍粥、軟飯</text>
+<rect x="355" y="40" width="115" height="80" rx="12" fill="#f59e0b"/><text x="412" y="62" fill="#fff" font-weight="700">1 歲以上</text><text x="412" y="82" fill="#fff">家常軟食</text><text x="412" y="102" fill="#fff" font-size="11">切小、少調味</text>
+<text x="240" y="24" fill="#374151">先高鐵食物（米精、肉泥）→ 一次一種、觀察 3～5 天</text>
+<text x="240" y="150" fill="#dc2626">1 歲前：不吃蜂蜜、鮮奶不當主食、不加鹽糖、不喝果汁</text>
+<text x="240" y="170" fill="#374151" font-size="11">4 歲前避免整顆堅果、葡萄、果凍等易噎食物</text>
+</g></svg></div></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">慢性 vs 急性營養不良</p><table><tbody><tr><th>慢性 stunting</th><td><b>年齡別身高</b>低</td></tr><tr><th>急性 wasting</th><td><b>身高別體重</b>低</td></tr></tbody></table></div><div class="pair"><p class="pt">足月兒 vs 早產兒蛋白質</p><table><tbody><tr><th>足月</th><td>約 2.0～2.3 g/kg</td></tr><tr><th>早產</th><td><b>3.5～4.0 g/kg</b></td></tr></tbody></table></div><div class="pair"><p class="pt">PKU vs 半乳糖血症</p><table><tbody><tr><th>PKU</th><td>胺基酸問題 → <b>限苯丙胺酸、補酪胺酸</b></td></tr><tr><th>半乳糖血症</th><td>醣問題 → <b>無乳糖、不限蛋白</b></td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="pre"><span class="rt r1">pre-</span>之前</button><button type="button" class="rchip" data-root="neo"><span class="rt r2">neo-</span>新</button><button type="button" class="rchip" data-root="natal"><span class="rt r3">-natal</span>出生</button><button type="button" class="rchip" data-root="uria"><span class="rt r4">-uria</span>尿中</button><button type="button" class="rchip" data-root="emia"><span class="rt r5">-emia</span>血中</button><button type="button" class="rchip" data-root="entero"><span class="rt r6">entero-</span>腸</button><button type="button" class="rchip" data-root="itis"><span class="rt r7">-itis</span>發炎</button><button type="button" class="rchip" data-root="galacto"><span class="rt r8">galacto</span>乳</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>評估與需要量</h3><dl class="vocab"><div data-w="growth chart" data-roots=""><dt><span class="vw">growth chart</span><button type="button" class="say" aria-label="念 growth chart" data-say="growth chart">🔊</button></dt><dd class="zh">生長曲線</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="percentile" data-roots=""><dt><span class="vw">percentile</span><button type="button" class="say" aria-label="念 percentile" data-say="percentile">🔊</button></dt><dd class="zh">百分位</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="corrected age" data-roots=""><dt><span class="vw">corrected age</span><button type="button" class="say" aria-label="念 corrected age" data-say="corrected age">🔊</button></dt><dd class="zh">矯正年齡</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="failure to thrive" data-roots=""><dt><span class="vw">failure to thrive</span><button type="button" class="say" aria-label="念 failure to thrive" data-say="failure to thrive">🔊</button></dt><dd class="zh">生長遲緩</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cerebral palsy" data-roots=""><dt><span class="vw">cerebral palsy</span><button type="button" class="say" aria-label="念 cerebral palsy" data-say="cerebral palsy">🔊</button></dt><dd class="zh">腦性麻痺</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="Down syndrome" data-roots=""><dt><span class="vw">Down syndrome</span><button type="button" class="say" aria-label="念 Down syndrome" data-say="Down syndrome">🔊</button></dt><dd class="zh">唐氏症</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>代謝異常</h3><dl class="vocab"><div data-w="phenylketonuria" data-roots="uria"><dt><span class="vw">phenylketon<span class="rt r4">uria</span></span><button type="button" class="say" aria-label="念 phenylketonuria" data-say="phenylketonuria">🔊</button></dt><dd class="zh">苯酮尿症</dd><dd class="hint">點一下看中文</dd><dd class="nt">PKU</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="galactosemia" data-roots="galacto,emia"><dt><span class="vw"><span class="rt r8">galacto</span>s<span class="rt r5">emia</span></span><button type="button" class="say" aria-label="念 galactosemia" data-say="galactosemia">🔊</button></dt><dd class="zh">半乳糖血症</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="maple syrup urine disease" data-roots=""><dt><span class="vw">maple syrup urine disease</span><button type="button" class="say" aria-label="念 maple syrup urine disease" data-say="maple syrup urine disease">🔊</button></dt><dd class="zh">楓糖尿症</dd><dd class="hint">點一下看中文</dd><dd class="nt">MSUD</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="glycogen storage disease" data-roots=""><dt><span class="vw">glycogen storage disease</span><button type="button" class="say" aria-label="念 glycogen storage disease" data-say="glycogen storage disease">🔊</button></dt><dd class="zh">肝醣儲積症</dd><dd class="hint">點一下看中文</dd><dd class="nt">GSD</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>早產兒與副食品</h3><dl class="vocab"><div data-w="preterm infant" data-roots="pre"><dt><span class="vw"><span class="rt r1">pre</span>term infant</span><button type="button" class="say" aria-label="念 preterm infant" data-say="preterm infant">🔊</button></dt><dd class="zh">早產兒</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="neonate" data-roots="neo"><dt><span class="vw"><span class="rt r2">neo</span>nate</span><button type="button" class="say" aria-label="念 neonate" data-say="neonate">🔊</button></dt><dd class="zh">新生兒</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="low birth weight" data-roots=""><dt><span class="vw">low birth weight</span><button type="button" class="say" aria-label="念 low birth weight" data-say="low birth weight">🔊</button></dt><dd class="zh">低出生體重</dd><dd class="hint">點一下看中文</dd><dd class="nt">LBW</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="necrotizing enterocolitis" data-roots="entero,itis"><dt><span class="vw">necrotizing <span class="rt r6">entero</span>col<span class="rt r7">itis</span></span><button type="button" class="say" aria-label="念 necrotizing enterocolitis" data-say="necrotizing enterocolitis">🔊</button></dt><dd class="zh">壞死性腸炎</dd><dd class="hint">點一下看中文</dd><dd class="nt">NEC</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="human milk fortifier" data-roots=""><dt><span class="vw">human milk fortifier</span><button type="button" class="say" aria-label="念 human milk fortifier" data-say="human milk fortifier">🔊</button></dt><dd class="zh">母乳強化劑</dd><dd class="hint">點一下看中文</dd><dd class="nt">HMF</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="trophic feeding" data-roots=""><dt><span class="vw">trophic feeding</span><button type="button" class="say" aria-label="念 trophic feeding" data-say="trophic feeding">🔊</button></dt><dd class="zh">微量灌食</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="complementary food" data-roots=""><dt><span class="vw">complementary food</span><button type="button" class="say" aria-label="念 complementary food" data-say="complementary food">🔊</button></dt><dd class="zh">副食品</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="botulism" data-roots=""><dt><span class="vw">botulism</span><button type="button" class="say" aria-label="念 botulism" data-say="botulism">🔊</button></dt><dd class="zh">肉毒桿菌中毒</dd><dd class="hint">點一下看中文</dd><dd class="nt">1 歲前不吃蜂蜜</dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="dt_ch13.html">← 回到第 13 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>膳食療養學・第 13 章記憶卡｜依導讀內容與國考 104～114 年題目整理；如有出入以課本與老師為準</footer>
+</div>
+<script>
+const Q=[{"s": "判讀生長曲線最需要警覺？", "o": ["一直在 15th", "從 50th 向下跨兩條線", "一直在 85th", "身長 50th"], "x": ["穩定", "對", "", ""], "a": 1, "e": "", "c": "卡 1　生長曲線與矯正年齡", "t": ""}, {"s": "年齡別身高偏低代表？", "o": ["急性營養不良", "慢性營養不良", "肥胖", "脫水"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 1　生長曲線與矯正年齡", "t": ""}, {"s": "32 週出生、實際 6 個月，矯正年齡？", "o": ["6 個月", "5 個月", "4 個月", "2 個月"], "x": ["", "", "早 8 週", ""], "a": 2, "e": "", "c": "卡 1　生長曲線與矯正年齡", "t": ""}, {"s": "影響口腔運動機能發展的障礙？", "o": ["PKU", "唐氏症", "半乳糖血症", "腦性麻痺"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 2　特殊兒童", "t": "國考 104"}, {"s": "腦性麻痺「不常見」的問題？", "o": ["吞嚥困難", "便秘", "逆流", "食慾增加"], "x": ["", "", "", "對"], "a": 3, "e": "", "c": "卡 2　特殊兒童", "t": "國考 112"}, {"s": "唐氏症照護何者錯誤？", "o": ["代謝低易胖", "常甲狀腺低下", "5 歲以上以體重計算熱量", "常便秘"], "x": ["", "", "應依身高", ""], "a": 2, "e": "", "c": "卡 2　特殊兒童", "t": "國考 112"}, {"s": "新生兒產熱主要靠？", "o": ["白色脂肪", "棕色脂肪", "肝醣", "顫抖"], "x": ["109 年判錯", "對", "", ""], "a": 1, "e": "", "c": "卡 2　特殊兒童", "t": "國考 109"}, {"s": "青少年高血壓何者錯誤？", "o": ["和肥胖有關", "評估鈉", "依年齡性別身高判讀", "多數由腎臟或心血管疾病引起"], "x": ["", "", "", "多為原發性"], "a": 3, "e": "", "c": "卡 2　特殊兒童", "t": "國考 109"}, {"s": "0～6 個月每公斤熱量？", "o": ["50", "70", "100 kcal", "150"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 3　嬰幼兒需要量", "t": ""}, {"s": "15 kg 兒童每日水分？", "o": ["750", "1,000", "1,250 mL", "1,500"], "x": ["", "", "1,000＋250", ""], "a": 2, "e": "", "c": "卡 3　嬰幼兒需要量", "t": ""}, {"s": "純母乳哺育寶寶應補？", "o": ["鐵 10 mg", "維生素 D 400 IU", "鈣", "維生素 C"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 3　嬰幼兒需要量", "t": ""}, {"s": "PKU 嬰兒要額外補充？", "o": ["苯丙胺酸", "酪胺酸", "白胺酸", "甲硫胺酸"], "x": ["要限", "對", "", ""], "a": 1, "e": "", "c": "卡 4　先天代謝異常", "t": "國考 110"}, {"s": "不需低蛋白的先天代謝異常？", "o": ["PKU", "MSUD", "尿素循環", "半乳糖血症"], "x": ["", "", "", "醣的問題"], "a": 3, "e": "", "c": "卡 4　先天代謝異常", "t": "國考 109"}, {"s": "先天代謝異常飲食何者錯誤？", "o": ["PKU 限苯丙胺酸", "半乳糖血症不吃乳品", "MSUD 限支鏈", "GSD I 要限醣"], "x": ["", "", "", "應頻繁進食"], "a": 3, "e": "", "c": "卡 4　先天代謝異常", "t": "國考 111"}, {"s": "ELBW 出生體重？", "o": ["＜ 2,500", "＜ 1,500", "＜ 1,000 g", "＜ 500"], "x": ["LBW", "VLBW", "對", ""], "a": 2, "e": "", "c": "卡 5　早產兒的特性", "t": "國考 110"}, {"s": "早產兒容易缺鐵鈣磷，主因？", "o": ["母乳完全沒有", "第三孕期才大量儲存", "吸收太快", "排出太少"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 5　早產兒的特性", "t": ""}, {"s": "早產兒吸吞呼協調成熟約？", "o": ["24～26 週", "28 週", "32～34 週", "40 週"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 5　早產兒的特性", "t": ""}, {"s": "早產兒蛋白質需求？", "o": ["1.0～1.5", "2.0～2.3", "3.5～4.0 g/kg", "6.0"], "x": ["", "足月", "對", ""], "a": 2, "e": "", "c": "卡 6　早產兒餵食", "t": ""}, {"s": "早產兒單純母乳不足，要加？", "o": ["果汁", "米精", "母乳強化劑", "鮮奶"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 6　早產兒餵食", "t": ""}, {"s": "早產兒靜脈營養胺基酸何時開始？", "o": ["1 週後", "出生第一天", "恢復出生體重後", "2 週後"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 6　早產兒餵食", "t": ""}, {"s": "開始副食品的徵象何者錯誤？", "o": ["頭頸穩", "扶著能坐", "推舌反射消失", "長出 4 顆牙"], "x": ["", "", "", "不是條件"], "a": 3, "e": "", "c": "卡 7　副食品添加", "t": ""}, {"s": "第一種副食品最好選？", "o": ["果汁", "鐵強化米精或肉泥", "蜂蜜水", "鮮奶"], "x": ["", "對", "", ""], "a": 1, "e": "", "c": "卡 7　副食品添加", "t": ""}, {"s": "1 歲前不給蜂蜜的原因？", "o": ["太甜", "易過敏", "肉毒桿菌孢子", "含鐵太多"], "x": ["", "", "對", ""], "a": 2, "e": "", "c": "卡 7　副食品添加", "t": ""}, {"s": "副食品原則何者錯誤？", "o": ["一次一種", "觀察 3～5 天", "由稀到稠", "加鹽糖讓寶寶愛吃"], "x": ["", "", "", "不加"], "a": 3, "e": "", "c": "卡 7　副食品添加", "t": ""}];
+const KEY="dtcard13";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>

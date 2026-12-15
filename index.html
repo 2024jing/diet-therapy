@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>膳食療養學 逐章導讀</title><meta name="claude:search" content="依《膳食療養學》六版修訂版 14 章排列的讀書導讀目錄。每章有分節講解、圖解、國考出題分析、重點整理、名詞小卡與互動自我檢測。綠色標題列加白色卡片的手機閱讀版型，類似課本講義和考前複習網站。"><link rel="stylesheet" href="dt.css">
+<style>.chl a{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px 14px;margin:10px 0;color:#1f2937;text-decoration:none}
+.chl .n{background:#166534;color:#fff;border-radius:8px;min-width:36px;text-align:center;font-weight:700}.chl .p{margin-left:auto;color:#6b7280;font-size:14px;white-space:nowrap}
+.chl a.todo{opacity:.45;pointer-events:none}
+.more a{display:block;color:#2563eb;text-decoration:none;padding:4px 0}</style></head>
+<body><header><div class="book">《膳食療養學》六版修訂版（高美丁 總校閱）</div><h1>逐章導讀</h1><div class="en">Nutrition and Diet Therapy — Study Guide</div></header>
+<main>
+<div class="legend">依課本目錄排 14 章，<b>架構和內容依課本章節完整整理</b>；老師投影片強調的地方標 ★，課本內文還沒拍照的小節先用醫院衛教、臨床指引和營養師國考題補齊，並標出來源。目前全書 14 章已完成。<br>每章都有：本章地圖、分節講解、圖解、停下來想一想、重點整理、投影片疑義、互動自我檢測。</div>
+<div class="chl" id="chl"></div>
+<div class="legend more"><b>相關練習</b>
+<a href="https://claude.ai/artifact/RqHoNMJ28vF9GZFuMuxPbu" target="_blank" rel="noopener">📝 膳療期中測驗（第 1、2 章逐頁 78 題）</a>
+<a href="https://claude.ai/artifact/A2dWDjZhKFrrBTDcyFFt2F" target="_blank" rel="noopener">📄 膳食療養 第一、二章重點整理（文件版）</a>
+</div>
+</main>
+<script src="dt_core.js"></script>
+<script>
+const pages=["1-1","2-1","3-1","4-1","5-1","6-1","7-1","8-1","9-1","10-1","11-1","12-1","13-1","14-1"];
+document.getElementById('chl').innerHTML=FOX_CH.map((t,i)=>{const k=i+1,f=`dt_ch${String(k).padStart(2,'0')}.html`,d=FOX_DONE.includes(k);
+ return `<a href="${f}" class="${d?'':'todo'}"><span class="n">${k}</span><span>${t}</span><span class="p">${d?'書 '+pages[i]:'製作中'}</span></a>`}).join('');
+</script></body></html>

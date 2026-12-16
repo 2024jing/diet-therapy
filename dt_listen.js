@@ -4,8 +4,8 @@
   if(window.foxListen)return;
   const ss=window.speechSynthesis;
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  const SEL='h2,h3,h4,p,li,.lead>div,.lead,.oneline,.think,.warn,.eg,.nut,.note,figcaption,.path .step,.path .arr,tr,dd,dt,.bio>summary .one,details.stop>summary,details.stop>div,.gap,.formula,.doubt,.exambox';
-  const SKIP='nav,#quizsec,#biosum,svg,.en,.chnav,.modebar,#lisbar,.tblhint,.secbtn,script,style,header,footer';
+  const SEL='.ansb,h2,h3,h4,p,li,.lead>div,.lead,.oneline,.think,.warn,.eg,.nut,.note,figcaption,.path .step,.path .arr,tr,dd,dt,.bio>summary .one,details.stop>summary,details.stop>div,.gap,.formula,.doubt,.exambox';
+  const SKIP='.mini,.lablink,.exlink,.exctx,#quiz,.chtest,nav,#quizsec,#biosum,svg,.en,.chnav,.modebar,#lisbar,.tblhint,.secbtn,script,style,header,footer';
   let segs=[],cur=-1,state='off',rate=1,voice=null,micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,cont=true,gapT=null,asked=false,voiceName='',wake=null;
   try{rate=+localStorage.getItem('foxLisRate')||1;micOn=localStorage.getItem('foxLisMic')!=='0';cont=localStorage.getItem('foxLisCont')!=='0';voiceName=localStorage.getItem('foxLisVoice')||'';}catch(_){}
 
@@ -33,7 +33,7 @@
     t=t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/([「])\s*，/g,'$1').replace(/，\s*，/g,'，').replace(/^，/,'');
     return t.replace(/\s+/g,' ').replace(/([，。；：、])\s*[，、]/g,'$1').replace(/\s+([，。；：、）」])/g,'$1').replace(/（\s*）/g,'').replace(/^[，、\s]+/,'').trim();
   };
-  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
+  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
     c.querySelectorAll('br').forEach(b=>b.replaceWith('。'));return c.textContent;};
   const vis=el=>!!(el.offsetParent||el.getClientRects().length)&&getComputedStyle(el).visibility!=='hidden';
   const segText=el=>{
@@ -76,11 +76,11 @@
   const collect=()=>{h3n=0;
     const main=document.querySelector('main');if(!main)return [];
     const enTbl=new Set([...main.querySelectorAll('table')].filter(t=>{const x=t.textContent.replace(/\s/g,'');const a=(x.match(/[A-Za-z]/g)||[]).length;return x.length&&a/x.length>.3;}));
-    const all=[...main.querySelectorAll(SEL)].filter(el=>!el.closest(SKIP)&&vis(el)&&!(el.closest('table')&&enTbl.has(el.closest('table'))));
+    const all=[...main.querySelectorAll(SEL)].filter(el=>!el.closest(SKIP)&&(vis(el)||(el.classList.contains('ansb')&&vis(el.closest('details'))))&&!(el.closest('table')&&enTbl.has(el.closest('table'))));
     const set=new Set(all);
     return all.filter(el=>{for(const d of el.querySelectorAll(SEL))if(set.has(d)&&d!==el)return false;  // 只取最內層
       if(el.tagName!=='TR'&&el.closest('tr'))return false; return true;})
-      .map(el=>{const sg=sig(el);const sc=window.FOX_LIS&&FOX_LIS[sg];return {el,sig:sg,script:!!sc,text:sc!=null?sc:segText(el)};}).filter(s=>s.text&&s.text.replace(/[【】：，。\s]/g,'').length>1)
+      .map(el=>{const sg=sig(el);const sc=window.FOX_LIS&&FOX_LIS[sg];return {el,sig:sg,script:!!sc,text:sc!=null?sc:(el.classList.contains('ansb')?'解答。':'')+segText(el)};}).filter(s=>s.text&&s.text.replace(/[【】：，。\s]/g,'').length>1)
       .map((sg,i,arr)=>{sg.text=((sg.script?'':opener(sg,arr[i-1]))+sg.text).replace(/，\s*([。；：！？、])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/，\s*$/,'。').replace(/([。！？])\s*。+/g,'$1').replace(/(變成\s*){2,}/g,'變成 ').replace(/變成\s+(分解成|變成|形成|轉成|生成)/g,'$1');return sg;});
   };
   /* 口語連接詞：讓段落之間接得順 */
@@ -136,6 +136,7 @@
     cur=i;mark();state='speaking';ui();savePos();
     speak(segs[cur].text,()=>{
       if(cont){const nx=segs[cur+1];const isH=x=>x&&x.el&&/^H[234]$/.test(x.el.tagName);
+        const inT=x=>x&&x.el&&x.el.closest&&x.el.closest('section.tail');if(nx&&inT(nx)&&!inT(segs[cur])){state='card';ui();speak('這一章的正文和重點整理念完了。後面是膳療實驗和國考題，想聽的話按下一節。',()=>{state='wait';ui('正文念完了。按 ⏭ 聽膳療實驗與國考題，或按 ✕ 結束。');});return;}
         gapT=setTimeout(()=>{gapT=null;if(state==='speaking')play(cur+1);},isH(nx)?1100:isH(segs[cur])?650:450);}
       else{state='wait';ui();listen();}});};
   /* 打斷：停下來聽一句話；連續模式下沒聽到指令就自動接著念 */

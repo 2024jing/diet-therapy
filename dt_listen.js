@@ -13,7 +13,7 @@
   const MAP=[[/Na⁺\/K⁺/g,'鈉鉀'],[/H⁺\/K⁺/g,'氫鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/HCO₃⁻/g,'碳酸氫根'],[/H₂CO₃/g,'碳酸'],[/H⁺/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/FADH₂/g,'FADH2'],
     [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/O₂/g,'氧氣'],[/PO₂/g,'氧分壓'],[/PCO₂/g,'二氧化碳分壓'],[/NH₃/g,'氨'],[/NH₄⁺/g,'銨離子'],
     [/mg\/dL/g,'毫克每公合'],[/mmHg/g,'毫米汞柱'],[/mL\/min/g,'毫升每分鐘'],[/kcal/g,'大卡'],[/μg|µg/g,'微克'],[/\bmg\b/g,'毫克'],[/\bmL\b/g,'毫升'],[/\bkg\b/g,'公斤'],
-    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/≥/g,'大於等於'],[/≤/g,'小於等於'],[/＞|>/g,'大於'],[/＜|</g,'小於'],
+    [/⇌/g,'可逆變成'],[/→/g,'，接著'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/≥/g,'大於等於'],[/≤/g,'小於等於'],[/＞|>/g,'大於'],[/＜|</g,'小於'],
     [/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×\s*(\d)/g,'乘以$1'],[/(\d)\s*[×x]\s*(\d)/g,'$1乘$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋|\+/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/vs\.?/gi,'相對於'],
     [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/κ/g,'卡帕'],[/ω/g,'歐米伽'],
     [/[₀-₉]/g,c=>'0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,c=>'0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]],[/[⁺⁻]/g,''],
@@ -33,6 +33,14 @@
     t=t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/([「])\s*，/g,'$1').replace(/，\s*，/g,'，').replace(/^，/,'');
     return t.replace(/\s+/g,' ').replace(/([，。；：、])\s*[，、]/g,'$1').replace(/\s+([，。；：、）」])/g,'$1').replace(/（\s*）/g,'').replace(/^[，、\s]+/,'').trim();
   };
+  const NOLAB=/^(補充|備註|說明|其他|註|附註|重點|特點|考點|提醒|記法|例子|舉例|臨床意義|意義|備考)$/;
+  const rowSay=(vs,labels)=>{const cl=v=>(v||'').replace(/[，。；\s]+$/,'');const name=cl(vs[0]);let out='',lab1=true;
+    vs.slice(1).forEach((v,j)=>{v=cl(v);if(!v||/^[-—–－✕×]$/.test(v))return;const L=cl(labels[j+1]);
+      if(!L||vs.length<=2){out+=(out?'；':(name?name+'，':''))+v;return;}
+      if(NOLAB.test(L)){out+=(out?'。':(name?name+'，':''))+v;return;}
+      const lb=/^(作用|功能)$/.test(L)?'主要'+L:L;
+      if(lab1&&!out){out=(name?name+'的':'')+lb+'是'+v;lab1=false;}else out+=(out?'，':'')+lb+'是'+v;});
+    return (out||name)+'。';};
   const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.sp2,.web,.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
     c.querySelectorAll('br').forEach(b=>b.replaceWith('。'));return c.textContent;};
   const vis=el=>!!(el.offsetParent||el.getClientRects().length)&&getComputedStyle(el).visibility!=='hidden';
@@ -45,7 +53,7 @@
       const t=el.closest('table');const hdr=t&&t.querySelector('tr.thdr');const labels=hdr?[...hdr.cells].map(c=>say(plain(c))):[];
       const allTh=cs.every(c=>c.tagName==='TH');if(allTh&&!hdr)return '';
       const first=!el.previousElementSibling||el.previousElementSibling.classList.contains('thdr')||el.previousElementSibling.classList.contains('tcap');
-      return (first&&!el.classList.contains('tcap')?'我們用表格整理一下。':'')+cs.map((c,i)=>{const v=say(plain(c));if(!v)return '';if(i===0)return v+'，';return (labels[i]&&cs.length>2?labels[i]+'是':'')+v+'。';}).join('');
+      return (first&&!el.classList.contains('tcap')?'我們用表格整理一下。':'')+rowSay(cs.map(c=>say(plain(c))),labels);
     }
     if(tag==='H2'){const no=el.querySelector('.no');const c=el.cloneNode(true);c.querySelector('.no')?.remove();const ti=say(plain(c)).replace(/\s*[A-Za-z][\x00-\x7F]*$/,'');
       if(/本章地圖/.test(ti))return '';
@@ -81,8 +89,9 @@
     return all.filter(el=>{for(const d of el.querySelectorAll(SEL))if(set.has(d)&&d!==el)return false;  // 只取最內層
       if(el.tagName!=='TR'&&el.closest('tr'))return false; return true;})
       .map(el=>{const sg=sig(el);const sc=window.FOX_LIS&&FOX_LIS[sg];return {el,sig:sg,script:!!sc,text:sc!=null?sc:(el.classList.contains('ansb')?'解答。':'')+segText(el)};}).filter(s=>s.text&&s.text.replace(/[【】：，。\s]/g,'').length>1)
-      .map((sg,i,arr)=>{sg.text=((sg.script?'':opener(sg,arr[i-1]))+sg.text).replace(/，\s*([。；：！？、])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/，\s*$/,'。').replace(/([。！？])\s*。+/g,'$1').replace(/(變成\s*){2,}/g,'變成 ').replace(/變成\s+(分解成|變成|形成|轉成|生成)/g,'$1');return sg;});
+      .map((sg,i,arr)=>{sg.text=((sg.script?'':opener(sg,arr[i-1]))+sg.text).replace(/，\s*([。；：！？、])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/，\s*$/,'。').replace(/([。！？])\s*。+/g,'$1').replace(/(變成\s*){2,}/g,'變成 ').replace(/(接著\s*，?\s*){2,}/g,'接著').replace(/變成\s+(分解成|變成|形成|轉成|生成)/g,'$1');return sg;});
   };
+  window.__lisCollect=()=>{const L=window.FOX_LIS;window.FOX_LIS=null;const r=collect().map(x=>({sig:x.sig,tag:x.el.tagName,cls:x.el.className,sec:(x.el.closest('section')||{}).id||'',text:x.text}));window.FOX_LIS=L;return r;};
   /* 口語連接詞：讓段落之間接得順 */
   const NUM='一二三四五六七八九十';let pn=0;
   const CONN=/^(但|而|所以|因此|因為|另外|此外|也|這|那|例如|比如|同樣|相反|不過|然而|其實|如果|當|在|先|再|接著|最後|第|好，|我們|跟|回到|舉個|這邊|這裡|有個|老師|先想|簡單講|特別)/;
@@ -95,10 +104,9 @@
       return ['再來，','另外，','還有，'][k%3];}
     if(el.matches('p.core'))return '先講重點，';
     if(el.tagName==='P'&&prev&&prev.el.tagName==='P'&&!CONN.test(t)&&!/^[^，。]{1,8}[：:]/.test(t)){
-      const o=['那，','接著，','','我們再來看，','','也就是說，'][pn++%6];
-      return o==='也就是說，'&&!/[是為]/.test(t.slice(0,20))?'':o;}
+      return ['','接著，','','','再來，',''][pn++%6];}
     if(el.tagName==='TR'&&!t.startsWith('我們用表格')&&!el.classList.contains('tcap')){const rows=[...el.parentElement.children].filter(r=>!r.classList.contains('thdr')&&!r.classList.contains('tcap'));
-      const k=rows.indexOf(el);if(k===rows.length-1&&rows.length>2)return '最後是，';if(k>0)return ['再來是，','接著是，','還有，'][k%3];}
+      const k=rows.indexOf(el);if(k===rows.length-1&&rows.length>2)return '最後，';}
     return '';};
 
   /* ---------- 說話 ---------- */

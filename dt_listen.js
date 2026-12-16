@@ -33,7 +33,7 @@
     t=t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/([「])\s*，/g,'$1').replace(/，\s*，/g,'，').replace(/^，/,'');
     return t.replace(/\s+/g,' ').replace(/([，。；：、])\s*[，、]/g,'$1').replace(/\s+([，。；：、）」])/g,'$1').replace(/（\s*）/g,'').replace(/^[，、\s]+/,'').trim();
   };
-  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
+  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.sp2,.web,.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
     c.querySelectorAll('br').forEach(b=>b.replaceWith('。'));return c.textContent;};
   const vis=el=>!!(el.offsetParent||el.getClientRects().length)&&getComputedStyle(el).visibility!=='hidden';
   const segText=el=>{
@@ -72,7 +72,7 @@
     [/^記法[:：]/,'有個好記的方法，'],[/^數字提醒[:：]/,'數字要記一下，'],[/^特別注意[:：]|^注意[:：]/,'特別注意喔，'],[/^算算看[:：]/,'我們來算算看，'],[/^補充[:：]/,'補充一下，'],[/^生理上的意義[:：]/,'這在生理上的意義是，']];
   const talk=t=>{for(const [a,b] of TALK)if(a.test(t))return t.replace(a,b);return t;};
   let h3n=0;
-  const sig=el=>{const t=el.textContent.replace(/\s+/g,'');return t.slice(0,24)+'|'+t.length;};
+  const sig=el=>{const t=el.textContent.replace(/🔊/g,'').replace(/\s+/g,'');return t.slice(0,24)+'|'+t.length;};
   const collect=()=>{h3n=0;
     const main=document.querySelector('main');if(!main)return [];
     const enTbl=new Set([...main.querySelectorAll('table')].filter(t=>{const x=t.textContent.replace(/\s/g,'');const a=(x.match(/[A-Za-z]/g)||[]).length;return x.length&&a/x.length>.3;}));
@@ -107,21 +107,23 @@
     return [...tw.sort((a,b)=>good(a)-good(b)),...other.sort((a,b)=>good(a)-good(b))];};
   const pickVoice=()=>{const z=zhVoices();voice=(voiceName&&z.find(x=>x.name===voiceName))||z[0]||null;};
   if(ss){pickVoice();ss.addEventListener?ss.addEventListener('voiceschanged',pickVoice):(ss.onvoiceschanged=pickVoice);}
-  const chunks0=t=>{const out=[];t.replace(/([。！？；，])[。，\s]+/g,'$1').split(/(?<=[。！？；])/).forEach(p=>{p=p.trim();if(!p||!/[\u4e00-\u9fffA-Za-z0-9]/.test(p))return;while(p.length>110){let k=p.lastIndexOf('，',110);if(k<40)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1);}if(p)out.push(p);});return out;};
+  const zhFix=t=>{for(const [a,b] of window.ZH_FIX||[])t=t.replace(a,b);return t;};
+  const chunks0=t=>{const out=[];t.replace(/([。！？；，])[。，\s]+/g,'$1').split(/(?<=[。！？；])/).forEach(p=>{p=p.trim();if(!p||!/[\u4e00-\u9fffA-Za-z0-9]/.test(p))return;while(p.length>120){let k=p.lastIndexOf('，',120);if(k<40)k=120;out.push(p.slice(0,k+1));p=p.slice(k+1);}if(p)out.push(p);});const m=[];out.forEach(p=>{if(m.length&&m[m.length-1].length+p.length<=90)m[m.length-1]+=p;else m.push(p);});return m;};
   /* 英文（DNA、ATP、omega 3）拆出來，用英文聲音、放慢念；縮寫一個字母一個字母念 */
   const EN_RE=/[A-Za-z][A-Za-z0-9'\-]*(?:\s+[A-Za-z0-9][A-Za-z0-9'\-]*)*/g;
   const spellEn=w=>w.split(/\s+/).map(x=>{const up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x;}).join(' ');
-  const splitEn=(c,em)=>{const out=[];let last=0;c.replace(EN_RE,(m,i)=>{if(m.replace(/[^A-Za-z0-9]/g,'').length<2)return m;if(i>last)out.push({t:c.slice(last,i),em});out.push({t:spellEn(m),em,en:true});last=i+m.length;return m;});
+  const zhAbbr=w=>w;
+  const splitEn=(c,em)=>{const out=[];let last=0;const isW=m=>/[a-z]{3,}/.test(m)&&(/^[a-z]/.test(m)||/\s/.test(m.trim()));c.replace(EN_RE,(m,i)=>{if(!isW(m))return m;if(i>last)out.push({t:c.slice(last,i),em});out.push({t:m,raw:m,em,en:true});last=i+m.length;return m;});
     if(last<c.length)out.push({t:c.slice(last),em});return out.filter(x=>x.t.trim()&&(x.en||/[\u4e00-\u9fff0-9]/.test(x.t)));};
-  const chunks=t=>{const out=[];t.split(/(⟦[^⟧]*⟧)/).forEach(p=>{if(!p)return;
-      if(p.startsWith('⟦')){const x=p.slice(1,-1).trim();if(/[\u4e00-\u9fffA-Za-z0-9]/.test(x))chunks0(x).forEach(c=>out.push(...splitEn(c,true)));}
-      else chunks0(p.replace(/[⟦⟧]/g,'')).forEach(c=>out.push(...splitEn(c,false)));});return out;};
+  const chunks=t=>{const out=[];chunks0(zhFix(t.replace(/[⟦⟧]/g,''))).forEach(c=>out.push(...splitEn(c,false)));return out.filter(x=>x.en||/[\u4e00-\u9fff0-9A-Za-z]/.test(x.t));};
   let enV=null;const pickEn=()=>{const v=(ss&&ss.getVoices())||[];enV=v.find(x=>/^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name))||v.find(x=>/^en[-_]US/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;};
   const speak=(text,done)=>{stopRec();ss.cancel();queue=chunks(text);afterSpeak=done;next();};
   const next=()=>{if(!queue.length){const d=afterSpeak;afterSpeak=null;d&&d();return;}
-    const it=queue.shift();const u=new SpeechSynthesisUtterance(it.t.replace(/、/g,'，'));if(it.en){if(!enV)pickEn();}const useEn=it.en&&enV;
-    u.lang=useEn?enV.lang:(voice?voice.lang:'zh-TW');u.rate=it.en?Math.max(.6,rate*.9):(it.em?Math.max(.6,rate*.86):rate);u.pitch=it.em?1.15:1;u.volume=1;if(useEn)u.voice=enV;else if(it.en&&voice)u.text=it.t.split(' ').join('，');if(!useEn&&voice)u.voice=voice;
-    u.onend=()=>{if(state==='speaking'||state==='card')setTimeout(()=>{if(state==='speaking'||state==='card')next();},120);};u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')tip('語音播放失敗（'+e.error+'），請改用手機的 Chrome 開啟。');};
+    const it=queue.shift();const go=()=>{if(state==='speaking'||state==='card')next();};
+    if(it.en&&window.enClip&&!it.noMp3&&!window.__noMp3){const src=enClip(it.raw);if(src){try{const A=window.__lisA||(window.__lisA=new Audio());A.onended=()=>setTimeout(go,20);A.onerror=()=>{queue.unshift(Object.assign({},it,{noMp3:1}));setTimeout(go,0);};A.src=src;const p=A.play();if(p&&p.catch)p.catch(()=>{window.__noMp3=1;A.onerror=null;queue.unshift(Object.assign({},it,{noMp3:1}));setTimeout(go,0);});return;}catch(_){}}}
+    const u=new SpeechSynthesisUtterance(it.en?it.t:it.t.replace(/、/g,'，'));if(it.en){if(!enV)pickEn();}const useEn=it.en&&enV;
+    u.lang=useEn?enV.lang:(voice?voice.lang:'zh-TW');u.rate=it.en?Math.max(.6,rate*.92):rate;u.pitch=1;u.volume=1;if(useEn)u.voice=enV;if(!useEn&&voice)u.voice=voice;
+    u.onend=()=>{if(state==='speaking'||state==='card')setTimeout(go,queue.length&&(it.en||queue[0].en)?10:60);};u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')tip('語音播放失敗（'+e.error+'），請改用手機的 Chrome 開啟。');};
     window._lisU=u;ss.speak(u);};
 
   /* ---------- 流程 ---------- */
@@ -255,7 +257,8 @@
   const lockOff=()=>{try{wake&&wake.release();}catch(_){}wake=null;};
   const stop=()=>{if(textSave){try{document.querySelector('#glsheet.show,.glsheet.show')?.classList.remove('show');}catch(_){}}textSave=null;lockOff();clearGap();state='off';stopRec();ss&&ss.cancel();queue=[];document.querySelectorAll('.lisnow').forEach(x=>x.classList.remove('lisnow'));
     if(bar){bar.remove();bar=null;}document.body.classList.remove('listening');};
-  const loadPy=()=>{if(window.FOX_PY)return;const sc=document.createElement('script');sc.src='dt_py.js';document.head.appendChild(sc);};
+  const loadEnAud=()=>{try{window.enAudLoad&&enAudLoad();}catch(_){}};
+  const loadPy=()=>{loadEnAud();if(window.FOX_PY)return;const sc=document.createElement('script');sc.src='dt_py.js';document.head.appendChild(sc);};
   const chNo=(location.pathname.match(/dt_ch(\d+)/)||[])[1];
   const loadScript=cb=>{if(!chNo||window.FOX_LIS_CH===chNo)return cb();const sc=document.createElement('script');sc.src='dt_lis_'+chNo+'.js';
     sc.onload=()=>{window.FOX_LIS_CH=chNo;cb();};sc.onerror=()=>{window.FOX_LIS_CH=chNo;cb();};document.head.appendChild(sc);};

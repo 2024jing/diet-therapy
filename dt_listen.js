@@ -41,16 +41,16 @@
       const lb=/^(作用|功能)$/.test(L)?'主要'+L:L;
       if(lab1&&!out){out=(name?name+'的':'')+lb+'是'+v;lab1=false;}else out+=(out?'，':'')+lb+'是'+v;});
     return (out||name)+'。';};
-  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.sp2,.web,.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
+  const plain=el=>{const c=el.cloneNode(true);c.querySelectorAll('.key').forEach(x=>{x.prepend('⟦');x.append('⟧');});c.querySelectorAll('.dup,.sp2,.web,.en,.h3en,i.en-term,svg,.tblhint,sup,.lv,.lvkey,.sayi').forEach(x=>x.remove());c.querySelectorAll('.src').forEach(x=>x.remove());c.querySelectorAll('.add').forEach(x=>x.remove());c.querySelectorAll('.sup').forEach(x=>x.textContent='（補充）');
     c.querySelectorAll('br').forEach(b=>b.replaceWith('。'));return c.textContent;};
   const vis=el=>!!(el.offsetParent||el.getClientRects().length)&&getComputedStyle(el).visibility!=='hidden';
   const segText=el=>{
     const tag=el.tagName;
     if(tag==='TR'){
       if(el.classList.contains('thdr'))return '';
-      const cs=[...el.cells];if(!cs.length)return '';
+      const cs=[...el.cells].filter(c=>!c.classList.contains('dup'));if(!cs.length)return '';
       if(cs.length===1)return (el.classList.contains('tcap')?'這張表整理的是，':'')+say(plain(cs[0]));
-      const t=el.closest('table');const hdr=t&&t.querySelector('tr.thdr');const labels=hdr?[...hdr.cells].map(c=>say(plain(c))):[];
+      const t=el.closest('table');const hdr=t&&t.querySelector('tr.thdr');const labels=hdr?[...hdr.cells].map(c=>say(plain(c)).replace(/[（(][^）)]*[）)]/g,'').trim()):[];
       const allTh=cs.every(c=>c.tagName==='TH');if(allTh&&!hdr)return '';
       const first=!el.previousElementSibling||el.previousElementSibling.classList.contains('thdr')||el.previousElementSibling.classList.contains('tcap');
       return (first&&!el.classList.contains('tcap')?'我們用表格整理一下。':'')+rowSay(cs.map(c=>say(plain(c))),labels);
@@ -80,7 +80,7 @@
     [/^記法[:：]/,'有個好記的方法，'],[/^數字提醒[:：]/,'數字要記一下，'],[/^特別注意[:：]|^注意[:：]/,'特別注意喔，'],[/^算算看[:：]/,'我們來算算看，'],[/^補充[:：]/,'補充一下，'],[/^生理上的意義[:：]/,'這在生理上的意義是，']];
   const talk=t=>{for(const [a,b] of TALK)if(a.test(t))return t.replace(a,b);return t;};
   let h3n=0;
-  const sig=el=>{const t=el.textContent.replace(/🔊/g,'').replace(/\s+/g,'');return t.slice(0,24)+'|'+t.length;};
+  const sig=el=>{let x=el;if(el.querySelector&&el.querySelector('.dup')){x=el.cloneNode(true);x.querySelectorAll('.dup').forEach(d=>d.remove());}const t=x.textContent.replace(/🔊/g,'').replace(/\s+/g,'');return t.slice(0,24)+'|'+t.length;};
   const collect=()=>{h3n=0;
     const main=document.querySelector('main');if(!main)return [];
     const enTbl=new Set([...main.querySelectorAll('table')].filter(t=>{const x=t.textContent.replace(/\s/g,'');const a=(x.match(/[A-Za-z]/g)||[]).length;return x.length&&a/x.length>.3;}));

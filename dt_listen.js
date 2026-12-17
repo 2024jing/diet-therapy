@@ -83,7 +83,7 @@
   const sig=el=>{let x=el;if(el.querySelector&&el.querySelector('.dup')){x=el.cloneNode(true);x.querySelectorAll('.dup').forEach(d=>d.remove());}const t=x.textContent.replace(/🔊/g,'').replace(/\s+/g,'');return t.slice(0,24)+'|'+t.length;};
   const collect=()=>{h3n=0;
     const main=document.querySelector('main');if(!main)return [];
-    const enTbl=new Set([...main.querySelectorAll('table')].filter(t=>{const x=t.textContent.replace(/\s/g,'');const a=(x.match(/[A-Za-z]/g)||[]).length;return x.length&&a/x.length>.3;}));
+    const enTbl=new Set([...main.querySelectorAll('table')].filter(t=>{const x=t.textContent.replace(/\s/g,'');const a=(x.match(/[A-Za-z]/g)||[]).length;return x.length&&a/x.length>.7;}));
     const all=[...main.querySelectorAll(SEL)].filter(el=>!el.closest(SKIP)&&(vis(el)||(el.classList.contains('ansb')&&vis(el.closest('details'))))&&!(el.closest('table')&&enTbl.has(el.closest('table'))));
     const set=new Set(all);
     return all.filter(el=>{for(const d of el.querySelectorAll(SEL))if(set.has(d)&&d!==el)return false;  // 只取最內層
